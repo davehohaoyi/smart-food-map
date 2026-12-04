@@ -6,693 +6,76 @@
       "lng": 103.873012,
       "rating": 3,
       "wait": 5,
-      "diningSpot": "Hawker",
+      "diningSpot": "hawker",
       "cuisine": "Chinese Food",
-      "dish": "Prawn Noodle",
-      "foodType": "Noodle",
-      "diet": "Any",
+      "dish": "prawn noodle",
+      "foodType": "noodle",
+      "diet": "any",
       "price": 2,
-      "tag":[
-        "local favourite"
-        ],
-      "moreInfo": "https://lifeengrg.blogspot.com/p/home.html#finance",
       "imgs": [
-        "https://blogger.googleusercontent.com/img/a/AVvXsEge-As2SnFOqXRFjT5LAuYn0TXzv7LcnrKicrRk24a1jNR5vz_djwtPHcUPNlhtrKPv7f_ruK7F2lSqVavJC_H_Hhq7HWl-g0pzRCSaTmWm1ljL2zkygozkAWiV3xe0rGpIiTRIDowUGLrYgiRWFhsnuaxz4jode-ZnRkPAnSQN6Chwlfeg9VUq5XwZnbM"
-      ],
+        "https://blogger.googleusercontent.com/img/a/AVvXsEge-As2SnFOqXRFjT5LAuYn0TXzv7LcnrKicrRk24a1jNR5vz_djwtPHcUPNlhtrKPv7f_ruK7F2lSqVavJC_H_Hhq7HWl-g0pzRCSaTmWm1ljL2zkygozkAWiV3xe0rGpIiTRIDowUGLrYgiRWFhsnuaxz4jode-ZnRkPAnSQN6Chwlfeg9VUq5XwZnbM",
+        "https://blogger.googleusercontent.com/img/a/AVvXsEgyiznl39QNYPUZen2Y4_QJd7NF8HdenU1PsNYNodLufTt2vGmYsoAY1ZeGZLljlifXykLcR8ZPhjlX-bKKVBwinHRHMFVklX9d-xLFGOd2qxpCeHSIJPRKdp-F9jU2_1dR4yR2jkHu4gM8VxRycSa4E6FLAqDf5W50Jfn7CU9ux68VxHdROzlpzpcBQNQ"
       "address": "235 Jalan Kayu, S(799459)",
       "phone": "8920 4175",
       "openHours": {
         "Mon": ["07:00", "16:00"],
-        "Tue": "Closed",
-        "Wed": ["07:00", "16:00"],
-        "Thu": ["07:00", "16:00"],
-        "Fri": ["07:00", "16:00"],
-        "Sat": ["07:00", "16:00"],
-        "Sun": ["07:00", "16:00"]
+        "Tue": "closed",
+        "Wed": ["09:00", "21:00"],
+        "Thu": ["09:00", "21:00"],
+        "Fri": ["09:00", "21:00"],
+        "Sat": ["09:00", "21:00"],
+        "Sun": "closed"
       }
     },
-
     {
       "name": "Carrot Cubes",
       "lat": 1.375677,
       "lng": 103.900883,
       "rating": 4,
       "wait": 5,
-      "diningSpot": "Hawker",
+      "diningSpot": "coffeeShop",
       "cuisine": "Chinese Food",
-      "dish": "Carrot Cake",
-      "foodType": "Rice Cake",
-      "diet": "Any",
+      "dish": "carrot cake",
+      "diet": "any",
       "price": 2,
-      "facebook": "https://www.facebook.com/carrotcubes/",
-      "tag":[
-        "local favourite",
-        "breakfast"
-        ],
-      "imgs": [
-        "https://blogger.googleusercontent.com/img/a/AVvXsEgyiznl39QNYPUZen2Y4_QJd7NF8HdenU1PsNYNodLufTt2vGmYsoAY1ZeGZLljlifXykLcR8ZPhjlX-bKKVBwinHRHMFVklX9d-xLFGOd2qxpCeHSIJPRKdp-F9jU2_1dR4yR2jkHu4gM8VxRycSa4E6FLAqDf5W50Jfn7CU9ux68VxHdROzlpzpcBQNQ"
-      ],
-      "address": "475 Upper Serangoon Crescent, Rong Yuan Coffeeshop, S(531475)",
+      "img": "https://blogger.googleusercontent.com/img/a/AVvXsEgyiznl39QNYPUZen2Y4_QJd7NF8HdenU1PsNYNodLufTt2vGmYsoAY1ZeGZLljlifXykLcR8ZPhjlX-bKKVBwinHRHMFVklX9d-xLFGOd2qxpCeHSIJPRKdp-F9jU2_1dR4yR2jkHu4gM8VxRycSa4E6FLAqDf5W50Jfn7CU9ux68VxHdROzlpzpcBQNQ",
       "phone": "9188 7670",
+      "address": "475 Upper Serangoon Crescent, Rong Yuan Coffeeshop, S(531475)",
+      "facebook": "https://www.facebook.com/carrotcubes/",
       "openHours": {
-        "Mon": "Closed",
+        "Mon": "closed",
         "Tue": ["07:00", "14:45"],
         "Wed": ["07:00", "14:45"],
         "Thu": ["07:00", "14:45"],
         "Fri": ["07:00", "14:45"],
-        "Sat": ["07:00", "14:45"],
-        "Sun": ["07:00", "14:45"]
+        "Sat": ["10:30", "15:00"],
+        "Sun": ["10:30", "15:00"]
       }
     },
-
     {
       "name": "Chey Sua Carrot Cake, 青山菜头粿",
-      "lat": 1.338100,
+      "lat": 1.3381,
       "lng": 103.844727,
-      "rating": 4,
+      "rating": 5,
       "wait": 5,
-      "diningSpot": "Hawker",
+      "diningSpot": "hawker",
       "cuisine": "Chinese Food",
-      "dish": "Carrot Cake",
-      "foodType": "Rice Cake",
-      "diet": "Any",
+      "dish": "carrot cake",
+      "diet": "any",
       "price": 2,
-      "facebook": "https://www.facebook.com/p/Chey-Sua-Carrot-Cake-100057385842875/?locale=zh_CN",
-      "tag":[
-        "local favourite",
-        "breakfast"
-        ],
-      "imgs": [
-        "https://blogger.googleusercontent.com/img/a/AVvXsEguLEZ4-XQMjip8o9pTEMh9P_JIkLR7c7e0rqSj7_j5U3H9md7LwP1xnCLzGHyi71RtVlB1ZxQI1QssAWJxnysu5gb-hDJXG3-a3gXaq4sQ0sv8ppopdWMPbv42g2wPB7pztGip_WNeHXm7Ztec0JLkzT9rFccjaRYfoZ2usxv_RZfvUQj7ha2CBeXcnX8"
-      ],
-      "address": "127 Toa Payoh Lor 1, Mkt & Food Cente, #02-30, S310127)",
-      "phone": "-",
+      "img": "https://blogger.googleusercontent.com/img/a/AVvXsEhJKI4BR0xR85geG73Zb1JXJpKXObJVspIbKDA9hUSFuda60xiuxHUZKxp6XvSrsC_gIMs1hyInD1MpZIkMnstQgj8zzDbfRcFHMBErfWsl5YBLmAo7Ke8LE1oFGddFJnf4dg1mGDeuqv7n7p1fT3y-thoQAM8UQQgMoxqz4eeDOLRwLJy4FGKLBHMmThE=w480-h640",
+      "phone": "9188 7670",
+      "address": "127 Toa Payoh Lor 1, Mkt & Food Centre, #02-30, S310127)",
+      "facebook": "https://www.facebook.com/p/Chey-Sua-Carrot-Cake-100057385842875/",
       "openHours": {
-        "Mon": "Closed",
-        "Tue": "Closed",
+        "Mon": "closed",
+        "Tue": "closed",
         "Wed": ["06:30", "13:00"],
         "Thu": ["06:30", "13:00"],
         "Fri": ["06:30", "13:00"],
-        "Sat": ["06:30", "13:00"],
-        "Sun": ["06:30", "13:00"]
-      }
-    },
-    
-
-
-    {
-      "name": "Fresh Frog Porridge",
-      "lat": 1.312264,
-      "lng": 103.876540,
-      "rating": 5,
-      "wait": 5,
-      "diningSpot": "Coffee Shop",
-      "cuisine": "Chinese Food",
-      "dish": "Frog Porridge",
-      "foodType": "-",
-      "diet": "Any",
-      "price": 3,
-      "website": "https://geylanglor9.com/",
-      "facebook": "https://www.facebook.com/geylanglor9/",
-      "tag":[
-        "dinner"
-        ],
-      "imgs": [
-        "https://blogger.googleusercontent.com/img/a/AVvXsEgLu_rYgNLlhcib7Dhwk77vq4fUtAInH5taYQbdBbtPSYr1BfnGKXOmgn7nwdOMSxiop3RytktiyjXPO7TntoZKaQe4Z0V9yI3MQkclMHB-5AEjxFMqQtyPryDLw-bptvvvm1tNcXnF8mH6CyiOi3A9pKaMZdNWjArnqyW1p_NKqMj0G8ZbWP6OpiQgpyw",
-        "https://blogger.googleusercontent.com/img/a/AVvXsEi1qvtyGn7Mnwj6jpxRIg9MdCMzmjg0i3B6yKqt0GGUCf5Q0rj3vg9DgL4BjgBBKRuvfq5SsqkGbBKOXrq4lSBNdAytqW5meMJTbsj0fACE3ppkrxaaG4wqFZed-zI7KTl9XitsTXTKUv-xsH5TkUACTtUE1jQPa5bIGjBSL9C209KrAaD0dewKP8JiKcI=w480-h640",
-        "https://blogger.googleusercontent.com/img/a/AVvXsEiH06rXXbxgdImaSG66-ahhU4GJiIjIlUUbRPk7Lra34OQxgDklLLzua_vdTJlOMMm2VMmNQBJndJsQ5C7gQC_WNQrwyhMuoyIco85Awhx2ZSIgNJB9LGDKiKtxuD8t_zJgXpuyJAP2yzCCpF9IMp556JZxxsx9Vchjoz1Zquoo2EvjPCG9nsxw7UWdJsw",
-        "https://blogger.googleusercontent.com/img/a/AVvXsEg5mabYCqW2nDxqugb14ZjMIGGv5ZgNVbPM4McLBvX_dA4IYjOxrnEwhLWxiLuMEJLMm9-IJrZQgwhYlEWMRFp0xfKOS8UE_Aj3w0ewmEc4ZTSfxM6JIi-UOkxBvmAKAEX_YlDjR_8g3uPwxnzK139mJe7siIMdGzyc0KQu853BTshQcgh8jmWsLxDPbCc"
-      ],
-      "address": "491 Jurong West Ave 1, #01-173, Singapore 640491",
-      "phone": "-",
-      "openHours": {
-        "Mon": ["12:30", "03:45"],
-        "Tue": "Closed",
-        "Wed": ["12:30", "03:45"],
-        "Thu": ["12:30", "03:45"],
-        "Fri": ["12:30", "03:45"],
-        "Sat": ["12:30", "03:45"],
-        "Sun": ["12:30", "03:45"]
-      }
-    },
-    
-    
-    {
-      "name": "Gimee Face (491 Jurong West Ave 1)",
-      "lat": 1.349558,
-      "lng": 103.726632,
-      "rating": 4,
-      "wait": 5,
-      "diningSpot": "Coffee Shop",
-      "cuisine": "Chinese Food",
-      "dish": "Bak Chor Mee",
-      "foodType": "Noodle",
-      "diet": "Any",
-      "price": 2,
-      "facebook": "https://www.facebook.com/GimeeFace",
-      "tag":[
-        ""
-        ],
-      "imgs": [
-        "https://blogger.googleusercontent.com/img/a/AVvXsEimTdcR83S54HFtAQDRZFruSbDzjWDzKv8Kt6axGIhqf1aDNZ_IO-By9ISKNe77k-rbqOnp1zRliNrdrzRa74xSTait0_GsehCVmtc85wQ42pMwu5X8es5QawtkjA-CLoxjdeBRVRY0R4fvfBXzJtWgamtQEWzZ-JlZNVndYnu_sLLGhyq-MRxOh1Rbnzw"
-      ],
-      "address": "491 Jurong West Ave 1, #01-173, S(640491)",
-      "phone": "-",
-      "openHours": {
-        "Mon": ["00:00", "23:59"],
-        "Tue": ["00:00", "23:59"],
-        "Wed": ["00:00", "23:59"],
-        "Thu": ["00:00", "23:59"],
-        "Fri": ["00:00", "23:59"],
-        "Sat": ["00:00", "23:59"],
-        "Sun": ["00:00", "23:59"]
-      }
-    },
-    
-    {
-      "name": "Famous Eunos Bak Chor Mee (Eunos)",
-      "lat": 1.320068,
-      "lng": 103.903586,
-      "rating": 5,
-      "wait": 5,
-      "diningSpot": "Coffee Shop",
-      "cuisine": "Chinese Food",
-      "dish": "Bak Chor Mee",
-      "foodType": "Noodle",
-      "diet": "Any",
-      "price": 1,
-      "facebook": "https://www.facebook.com/famouseunosbakchormee/",
-      "tag":[
-        ""
-        ],
-      "imgs": [
-        "https://blogger.googleusercontent.com/img/a/AVvXsEgozmjPO8vnM3oCRuaCg9E7dESv1m_BrF0g4OhpwrvvFA5VKiFZ_r_jyT_D-zlNa9Yyquau-R7_Xr3RPTaykw7X7DOBZie1hLJci4xiFjbrfvx36Z-MIQdeaNQMBphJtISgCWFawHHbJj5p53uopdOEVN0ohMtR6qAgNNJTcmOMO3AWIH0kk7iecZxTrTA",
-        "https://blogger.googleusercontent.com/img/a/AVvXsEgclyVjrUkpktgYz8AEVSAkO7gWORnzY1qWgZx-Cu8mrq094H1p0BUjN7HUhAeu5kpm3ErUNLTwMdUK6ki67Id5eRYqdF4IemEaRgdRwgObBEli_v9OlD0aZxqJdnbd5XRL_J_uQ63CnNl4lR94Xe7Kry_8RulGhcdkRtbfMam_Gv0s5CNprggouLfZ6Qs"
-      ],
-      "address": "7 Eunos Crescent, Hong Lee Coffee Shop, S(400007)",
-      "phone": "-",
-      "openHours": {
-        "Mon": ["06:00", "19:30"],
-        "Tue": ["06:00", "19:30"],
-        "Wed": ["06:00", "19:30"],
-        "Thu": ["06:00", "19:30"],
-        "Fri": ["06:00", "19:30"],
-        "Sat": ["06:00", "19:30"],
-        "Sun": ["06:00", "19:30"]
-      }
-    },
-    
-    {
-      "name": "Do & Me Chicken Cutlet",
-      "lat": 1.422716,
-      "lng": 103.84030,
-      "rating": 4,
-      "wait": 5,
-      "diningSpot": "Coffee Shop",
-      "cuisine": "Western Food",
-      "dish": [
-        "Chicken Chop",
-        "Chicken Cutlet"
-      ],
-      "foodType": "",
-      "diet": "Any",
-      "price": 2,
-      "imgs": [
-        "https://blogger.googleusercontent.com/img/a/AVvXsEi02nEsaxhK3lha9yR6h3PntI_n-0j8LyW1O_VzBsi-mW926DhFm17X8ILgGbmjsUymWPoH8DCl_XgtYUvIjz3p8QvL6QeUhy1kKHdOIrb8AI5yQlpD3alPY6SYPTEwRnotKitA3evcXNnIWlwMApgoABPTfwAJ7OqJ8Y9YVVivUiV7bL765WG4Tk08pH8"
-      ],
-      "address": "654 Yishun Ave 4, S(760654)",
-      "phone": "-",
-      "openHours": {
-        "Mon": ["11:00", "22:00"],
-        "Tue": ["11:00", "22:00"],
-        "Wed": ["11:00", "22:00"],
-        "Thu": "Closed",
-        "Fri": ["11:00", "22:00"],
-        "Sat": ["11:00", "22:00"],
-        "Sun": ["11:00", "22:00"]
-      }
-    },
-    
-    {
-      "name": "Golden Rooster (Toa Payoh)",
-      "lat": 1.334564,
-      "lng": 103.849678,
-      "rating": 3,
-      "wait": 5,
-      "diningSpot": "Coffee Shop",
-      "cuisine": "Western Food",
-      "dish": "",
-      "foodType": "",
-      "diet": "Any",
-      "price": 2,
-      "imgs": [
-        "https://blogger.googleusercontent.com/img/a/AVvXsEi02nEsaxhK3lha9yR6h3PntI_n-0j8LyW1O_VzBsi-mW926DhFm17X8ILgGbmjsUymWPoH8DCl_XgtYUvIjz3p8QvL6QeUhy1kKHdOIrb8AI5yQlpD3alPY6SYPTEwRnotKitA3evcXNnIWlwMApgoABPTfwAJ7OqJ8Y9YVVivUiV7bL765WG4Tk08pH8"
-      ],
-      "address": "78C Toa Payoh Central, #01-77, S(313078)",
-      "phone": "-",
-      "openHours": {
-        "Mon": ["11:30", "01:00"],
-        "Tue": ["11:30", "01:00"],
-        "Wed": ["11:30", "01:00"],
-        "Thu": ["11:30", "01:00"],
-        "Fri": ["11:30", "01:00"],
-        "Sat": ["11:30", "01:00"],
-        "Sun": ["11:30", "01:00"]
-      }
-    },
-    
-    {
-      "name": "No 1 Western Food",
-      "lat": 1.297448,
-      "lng": 103.805623,
-      "rating": 5,
-      "wait": 5,
-      "diningSpot": "Hawker",
-      "cuisine": "Western Food",
-      "dish": "",
-      "foodType": "",
-      "diet": "Any",
-      "price": 2,
-      "imgs": [
-        "https://blogger.googleusercontent.com/img/a/AVvXsEjtqgGkQ-Nxk186XtTH9peEp-e7GjkTShenx5k-KoYTiYMxQp1eVv7dByu2cjzwupKJe9nnDarKvScfFglW7EZQ2fZeGQKOl-OM2hIwWho-2fww3ejU0KgCoqy38MSAd7q68f6vUE5dHrfMEOXVUnQ6k85MJBw3bpzsqIK31gC6P_5nrRBsYO7hX3df43w=w480-h640"
-      ],
-      "address": "38A Margaret Dr, Margaret Dr Food Centre, #02-30, S(142038)",
-      "phone": "8474 3930",
-      "openHours": {
-        "Mon": ["11:00", "19:00"],
-        "Tue": ["11:00", "19:00"],
-        "Wed": "Closed",
-        "Thu": "Closed",
-        "Fri": ["11:00", "19:00"],
-        "Sat": ["11:00", "19:00"],
-        "Sun": ["11:00", "19:00"]
-      }
-    },
-    
-    {
-      "name": "Apollo Western Food",
-      "lat": 1.354101,
-      "lng": 103.89009,
-      "rating": 4,
-      "wait": 5,
-      "diningSpot": "Hawker",
-      "cuisine": "Western Food",
-      "dish": "",
-      "foodType": "",
-      "diet": "Any",
-      "price": 2,
-      "imgs": [
-        "https://blogger.googleusercontent.com/img/a/AVvXsEgNjWe4zwuPtN54jXGvvoa1eW7d5EPx2C1cvXNJLumokr2W02xo4Jh4qhKDwwVIktMYVKtYUFgxCvSKl3fLVewbRJAbETjPUbX07-WedZJRwNLAU2xDZMtbqQgZ5JFBGMllqrBkADIoNkKpPBmaTqzdOay2AmjqlAC8YPgtDi3XygcNNRDWnoczOWGUjRw=w480-h640",
-        "https://blogger.googleusercontent.com/img/a/AVvXsEj763zIHphBlyb34rC9d2i3fWyNwc9aD6_wdil-hccGaXSiPoYV7CoNob5iWb2fTfjKD0CS5CTdtVJiL0uRnHeGmKAv-nKkpaX9paSFsQvo1xTpUmgKgK7_2EvXbE610y_wkAWCL1_9f8jLpJtppPxVNfawWTqxZycH7gK5WWQujSNIyiW3Vs_syvwkww4",
-        "https://blogger.googleusercontent.com/img/a/AVvXsEhLHpY6VRIbjQPkVkAgEqkA4fpm_t6WxFEPuu4g5OYtOdVTw2scybw-OEBlwSQpCxW2S8m5PBlmsozZR6z_gBe-9q1InHoAOU3qFpuCWByo5vVaL44I0C_mEbhNCbaFTultR3h1w-3OUH3DMGH_pRFTRG-wPgpC6ypjXKpCGJJoQ4b_FzYJ2dEgBPg_vRc=w480-h640",
-        "https://blogger.googleusercontent.com/img/a/AVvXsEh2RK1YGdiZRUrUXZs1SYRAZxL33pPiAR4GiYYVLgdBak_AWrEt5RCPOwcBQYolAXrBKiaLALunpFUezdFhJB1pPNZrMX5Dy1JtVA9T_wgn6zQrbhUqd6XeiUew9K1JKN-CVDmo9c7hxmSGc531x_lJuPe8Z_ErENmi3lyaYUoOiTyg-oijIRNDNUiJkKA=w480-h640"
-      ],
-      "address": "105 Hougang Ave 1, Hainanese Village Ctr, #02-32, S530105)",
-      "phone": "-",
-      "openHours": {
-        "Mon": "Closed",
-        "Tue": "Closed",
-        "Wed": ["12:00", "20:15"],
-        "Thu": ["12:00", "20:15"],
-        "Fri": ["12:00", "20:15"],
-        "Sat": ["11:00", "19:00"],
-        "Sun": ["11:00", "19:00"]
-      }
-    },
-    
-    {
-      "name": "Nic & Tom Eatery - 少年食堂",
-      "lat": 1.281620,
-      "lng": 103.844572,
-      "rating": 5,
-      "wait": 5,
-      "diningSpot": "Restaurant",
-      "cuisine": "Western Food",
-      "dish": "",
-      "foodType": "",
-      "diet": "Any",
-      "price": 3,
-      "imgs": [
-        "https://blogger.googleusercontent.com/img/a/AVvXsEiRuwPrK0l3p6VdB7Cv62VOL6i9vwdyBbwOr3apEZ9Ra6xatb6ylIqz0fClyNWdMuD4djTlH8BF6-dT2SUhyM0M-zzQY0cxQsfNcIAy4QNCFMZwud9tBSVXIL2bGkcnDXc2lKU3VJO5qCeZ2k1F2UC8g3_hj-nj1NdsrudBQsWn1Z78hjgslNcMkrRW4J8"
-      ],
-      "address": "6 Sago Street, S(059011)",
-      "phone": "9138 9696",
-      "facebook": "https://www.facebook.com/nictomeatery",
-      "openHours": {
-        "Mon": "Closed",
-        "Tue": "Closed",
-        "Wed": ["10:30", "22:30"],
-        "Thu": ["10:30", "22:30"],
-        "Fri": ["10:30", "22:30"],
-        "Sat": ["10:30", "22:30"],
-        "Sun": ["10:30", "22:30"]
-      }
-    },
-    
-    {
-      "name": "Chindamani indian food Food Stall (Serangoon)",
-      "lat": 1.369785,
-      "lng": 103.873321,
-      "rating": 5,
-      "wait": 5,
-      "diningSpot": "Coffee Shop",
-      "cuisine": "Indian Food",
-      "dish": "Prata",
-      "foodType": "",
-      "diet": "Any",
-      "price": 2,
-      "imgs": [
-        "https://blogger.googleusercontent.com/img/a/AVvXsEhWzJVqfzn2z2J6RYFQWoweoY6f-_LxklKVBBD5B_ZblH9XIDhXla5Wq-MSKjjtiS0FUzaX4CbS2ZV2aPHy3O3UQ3Y275stQfP8AsfKNBX7_aKZ7m2QX77Ao7CfcB30dOlxhu7tjI2tvJOn4ll6WWGcnxFLbDdFr-ocACyk9AKPzgWq4LnlUyM2Gz_Yc_k=w480-h640"
-      ],
-      "address": "151A Serangoon North Ave 1, #01-81, S(551151)",
-      "phone": "-",
-      "facebook": "https://www.facebook.com/profile.php?id=100063722283440&locale=en_GB#",
-      "openHours": {
-        "Mon": ["06:00", "21:00"],
-        "Tue": ["06:00", "21:00"],
-        "Wed": ["06:00", "21:00"],
-        "Thu": ["06:00", "21:00"],
-        "Fri": ["06:00", "21:00"],
-        "Sat": ["06:00", "21:00"],
-        "Sun": ["06:00", "21:00"]
-      }
-    },
-    
-    {
-      "name": "The Roti Prata House",
-      "lat": 1.353804,
-      "lng": 103.834196,
-      "rating": 5,
-      "wait": 5,
-      "diningSpot": "Coffee Shop",
-      "cuisine": "Indian Food",
-      "dish": "Prata",
-      "foodType": "",
-      "diet": "Any",
-      "price": 2,
-      "imgs": [
-        "https://blogger.googleusercontent.com/img/a/AVvXsEiplW6X2kjMpyxZ0L5tztRB4P9gZDBddMtikRGrA3mGXYdOxK8FuIyft-xZuwMUVvSMdNGiI8EZhY9c1po9YB_AKoDIOGfMsVi0XoUVgX5p4W7hb9HCJXi3CMQywfDMzJkyx2KijelMG4g8GbV7VrFVSihIGS72TGJLMIM5ORO-q6MDR4_Q7Fsv4EwYYGA=w480-h640"
-      ],
-      "address": "246M Upper Thomson Rd, S(574370)",
-      "phone": "9138 9696",
-      "website": "https://therotipratahouse.sg/",
-      "openHours": {
-        "Mon": ["07:00", "02:00"],
-        "Tue": ["07:00", "02:00"],
-        "Wed": ["07:00", "02:00"],
-        "Thu": ["07:00", "02:00"],
-        "Fri": ["07:00", "02:00"],
-        "Sat": ["07:00", "02:00"],
-        "Sun": ["07:00", "02:00"]
-      }
-    },
-    
-    {
-      "name": "Springleaf Prata",
-      "lat": 1.315710,
-      "lng": 103.757656,
-      "rating": 5,
-      "wait": 5,
-      "diningSpot": "Coffee Shop",
-      "cuisine": "Indian Food",
-      "dish": "Prata",
-      "foodType": "",
-      "diet": "Any",
-      "price": 2,
-      "imgs": [
-        "https://blogger.googleusercontent.com/img/a/AVvXsEgGCd4o6sAfd-N-eHeUIe_hV0YM4I7xfq8vYWy3CHHTS5vAcAZ_wnsByhq7KuGgtSJ7Qb9OUQOwxnGwt_ro0gibGlOJXo4yIutaYH8NufGUFhvkK2EWhOH3JliqSgWSoAS5eu9sMUJy3SShQ4vnNiiJnOe882RH3U2_ICYuwx4fcbvb3CLDyQIFsMMAQA4=w480-h640"
-      ],
-      "address": "1 West Coast Dr, 01-108/109, NEWest, S(128020)",
-      "phone": "6996 4962",
-      "website": "https://spplace.com/",
-      "openHours": {
-        "Mon": ["00:00", "23:59"],
-        "Tue": ["00:00", "23:59"],
-        "Wed": ["00:00", "23:59"],
-        "Thu": ["00:00", "23:59"],
-        "Fri": ["00:00", "23:59"],
-        "Sat": ["00:00", "23:59"],
-        "Sun": ["00:00", "23:59"]
-      }
-    },
-    
-    {
-      "name": "Casuarina Prata",
-      "lat": 1.330386,
-      "lng": 103.875377,
-      "rating": 5,
-      "wait": 5,
-      "diningSpot": "Coffee Shop",
-      "cuisine": "Indian Food",
-      "dish": "Prata",
-      "foodType": "",
-      "diet": "Any",
-      "price": 2,
-      "imgs": [
-        "https://blogger.googleusercontent.com/img/a/AVvXsEgHOtZX1xhi6TKOVEgBWzSL2g-5ToAVfz2YTBh2jA8EtOdPYValtH-26_FwbVQQ21loCIIKgfzTFg4hU_aSppCYRapdisX0QF--1mxuhkctYxUNMZ1bS4UaGbj7ce9Bl71HmI4_I2kegMX9aUioJMgVqEMMbeYK7XfZO95fnPfN_CGjFJclQbHR100uAhs=w480-h640"
-      ],
-      "address": "187 Macpherson Road S(348545)",
-      "phone": "6285 9001",
-      "website": "https://casuarinacatering.com/",
-      "openHours": {
-        "Mon": ["10:00", "23:00"],
-        "Tue": ["10:00", "23:00"],
-        "Wed": ["10:00", "23:00"],
-        "Thu": ["10:00", "23:00"],
-        "Fri": ["10:00", "00:00"],
-        "Sat": ["08:00", "00:00"],
-        "Sun": ["08:00", "00:00"]
-      }
-    },
-    
-    {
-      "name": "Chong Pang Nasi Lemak",
-      "lat": 1.428008,
-      "lng": 103.827489,
-      "rating": 5,
-      "wait": 5,
-      "diningSpot": "Coffee Shop",
-      "cuisine": "Chinese Food",
-      "dish": "Nasi Lemak",
-      "foodType": "Rice",
-      "diet": "Any",
-      "price": 2,
-      "imgs": [
-        "https://blogger.googleusercontent.com/img/a/AVvXsEhXFDpQQYdS5TNJrkMSycxwJeikd73SiX08_JbLOqytMd0_TcKwPughmj5k8nckliY4Qy_8f5Ma6FzcDFn3zqhcEJUOeS_hpoPD2DocOZOMlBuGQVTS5IHefkXyUeSKmxGeOLfn_Zt602dMhPaUeZZQtzkirDHB5zt8doMSlP3cEt33cfDW2v-UTdaIez0=w480-h640",
-        "https://blogger.googleusercontent.com/img/a/AVvXsEjSeWSxp1rJnGeG47n2PYF3AXF3_4TtWYPjPe3MELFBw8u2hy2eh4H8-ccf1D3W8JsB8PNaZw9x6q7fumNjQK7JnKQY0wG_0uUpmBLn7vH200Tmdwj9BfYjYh6HLJkEDGRkTCTOFtUeWznQG4xKI4AQOEw3EIIGiRVAVSynYwc-x-md7Fee22bGz4kNtg8=w480-h640"
-      ],
-      "address": "447 Sembawang Rd, S(758404)",
-      "phone": "-",
-      "openHours": {
-        "Mon": [
-          ["00:00", "06:00"],
-          ["17:00", "23:59"]
-        ],
-        "Tue": [
-          ["00:00", "06:00"],
-          ["17:00", "23:59"]
-        ],
-        "Wed": [
-          ["00:00", "06:00"],
-          ["17:00", "23:59"]
-        ],
-        "Thu": [
-          ["00:00", "06:00"],
-          ["17:00", "23:59"]
-        ],
-        "Fri": [
-          ["00:00", "06:00"],
-          ["17:00", "23:59"]
-        ],
-        "Sat": [
-          ["00:00", "06:00"],
-          ["17:00", "23:59"]
-        ],
-        "Sun": [
-          ["00:00", "06:00"],
-          ["17:00", "23:59"]
-        ]
-      }
-    },
-    
-    {
-      "name": "Xiang Feng Nasi Lemak",
-      "lat": 1.345696,
-      "lng": 103.713077,
-      "rating": 5,
-      "wait": 5,
-      "diningSpot": "Hawker",
-      "cuisine": "Chinese Food",
-      "dish": "Nasi Lemak",
-      "foodType": "Rice",
-      "diet": "Any",
-      "price": 2,
-      "imgs": [
-        "https://blogger.googleusercontent.com/img/a/AVvXsEhXFDpQQYdS5TNJrkMSycxwJeikd73SiX08_JbLOqytMd0_TcKwPughmj5k8nckliY4Qy_8f5Ma6FzcDFn3zqhcEJUOeS_hpoPD2DocOZOMlBuGQVTS5IHefkXyUeSKmxGeOLfn_Zt602dMhPaUeZZQtzkirDHB5zt8doMSlP3cEt33cfDW2v-UTdaIez0=w480-h640",
-        "https://blogger.googleusercontent.com/img/a/AVvXsEjSeWSxp1rJnGeG47n2PYF3AXF3_4TtWYPjPe3MELFBw8u2hy2eh4H8-ccf1D3W8JsB8PNaZw9x6q7fumNjQK7JnKQY0wG_0uUpmBLn7vH200Tmdwj9BfYjYh6HLJkEDGRkTCTOFtUeWznQG4xKI4AQOEw3EIIGiRVAVSynYwc-x-md7Fee22bGz4kNtg8=w480-h640"
-      ],
-      "address": "221B Boon Lay Pl, #01-126, S(642221)",
-      "phone": "9786 7919",
-      "facebook": "https://www.facebook.com/xiangfengnasilemak/",
-      "openHours": {
-        "Mon": ["07:30", "14:30"],
-        "Tue": ["07:30", "14:30"],
-        "Wed": ["07:30", "14:30"],
-        "Thu": ["07:30", "14:30"],
-        "Fri": ["07:30", "14:30"],
-        "Sat": "Closed",
-        "Sun": ["07:30", "14:30"]
-      }
-    },
-    
-    {
-      "name": "Boon Lay Power Nasi Lemak",
-      "lat": 1.345696,
-      "lng": 103.71300,
-      "rating": 5,
-      "wait": 5,
-      "diningSpot": "Hawker",
-      "cuisine": "Malay Food",
-      "dish": "Nasi Lemak",
-      "foodType": "Rice",
-      "diet": "Any",
-      "price": 2,
-      "imgs": [
-        "https://blogger.googleusercontent.com/img/a/AVvXsEjeimiUWXEhWLHvpMJXRyaS3cCZObVqfo_8v0VqhNzB2i6OWckUI0KB2K7Oxm53z_J50b_VaR7ZXt_TrngxXvbW94woMS0ldIddS1H3Y8cyz_2fDWVIExlCQwf1KHH7TexQo7RMD9aI1N4YAtUWuu9N-DY8da2wTbMGUpSm351CSOFjBjnSqNaI3kVHK2w=w480-h640",
-        "https://blogger.googleusercontent.com/img/a/AVvXsEicR9b08eEsRSQBxp6g0l-N_7Ks_rz5UwS5yVzmAWZutuIlGZWkieCeUthLRb6GOsmG59rGfs_0GapDePR0LKq5EA_9-W0NgrjqNLZ-BErsmrDvQaYJxjLnonyvYAboGeN5PNrxX5QmfGiEwaRcvTsf_MlFVXt4XTchiGmRomQTXkho6wQeiC88kL6pedw=w640-h480",
-        "https://blogger.googleusercontent.com/img/a/AVvXsEgLce5es6cM66RI8i2gEpjWH6Q4MvNkNeAyforKWK9d2QJvHYuQ-A4zenxHrFn4yZrJYm8LIEQ-3ZKQJF8mXeDcKTUBG6HpKseFHQwek-9tQNvzGobcqHkQ7-C9D7-AM5fdQaajT2DvxOrGRA88quAMKQm30hLJZae-YTeSmFw5tZHz35mDvV1JUTzybhM=w480-h640"
-      ],
-      "address": "221B Boon Lay Pl, #01-106, S(642221)",
-      "phone": "-",
-      "website": "https://powernasilemak.oddle.me/en_SG",
-      "openHours": {
-        "Mon": ["07:00", "03:30"],
-        "Tue": ["07:00", "03:30"],
-        "Wed": ["07:00", "03:30"],
-        "Thu": ["07:00", "03:30"],
-        "Fri": ["07:00", "03:30"],
-        "Sat": ["07:00", "03:30"],
-        "Sun": ["07:00", "03:30"]
-      }
-    },
-    
-    {
-      "name": "Tong Kee Chicken Rice",
-      "lat": 1.297448,
-      "lng": 103.80555,
-      "rating": 5,
-      "wait": 5,
-      "diningSpot": "Hawker",
-      "cuisine": "Chinese Food",
-      "dish": "Chicken Rice",
-      "foodType": "Rice",
-      "diet": "Any",
-      "price": 2,
-      "imgs": [
-        "https://blogger.googleusercontent.com/img/a/AVvXsEjeimiUWXEhWLHvpMJXRyaS3cCZObVqfo_8v0VqhNzB2i6OWckUI0KB2K7Oxm53z_J50b_VaR7ZXt_TrngxXvbW94woMS0ldIddS1H3Y8cyz_2fDWVIExlCQwf1KHH7TexQo7RMD9aI1N4YAtUWuu9N-DY8da2wTbMGUpSm351CSOFjBjnSqNaI3kVHK2w=w480-h640",
-        "https://blogger.googleusercontent.com/img/a/AVvXsEicR9b08eEsRSQBxp6g0l-N_7Ks_rz5UwS5yVzmAWZutuIlGZWkieCeUthLRb6GOsmG59rGfs_0GapDePR0LKq5EA_9-W0NgrjqNLZ-BErsmrDvQaYJxjLnonyvYAboGeN5PNrxX5QmfGiEwaRcvTsf_MlFVXt4XTchiGmRomQTXkho6wQeiC88kL6pedw=w640-h480",
-        "https://blogger.googleusercontent.com/img/a/AVvXsEgLce5es6cM66RI8i2gEpjWH6Q4MvNkNeAyforKWK9d2QJvHYuQ-A4zenxHrFn4yZrJYm8LIEQ-3ZKQJF8mXeDcKTUBG6HpKseFHQwek-9tQNvzGobcqHkQ7-C9D7-AM5fdQaajT2DvxOrGRA88quAMKQm30hLJZae-YTeSmFw5tZHz35mDvV1JUTzybhM=w480-h640"
-      ],
-      "address": "221B Boon Lay Pl, #01-106, S(642221)",
-      "phone": "-",
-      "website": "https://powernasilemak.oddle.me/en_SG",
-      "openHours": {
-        "Mon": ["07:00", "03:30"],
-        "Tue": ["07:00", "03:30"],
-        "Wed": ["07:00", "03:30"],
-        "Thu": ["07:00", "03:30"],
-        "Fri": ["07:00", "03:30"],
-        "Sat": ["07:00", "03:30"],
-        "Sun": ["07:00", "03:30"]
-      }
-    },
-    
-    {
-      "name": "Delicious Boneless Chicken Rice",
-      "lat": 1.304743,
-      "lng": 103.901457,
-      "rating": 5,
-      "wait": 5,
-      "diningSpot": "Coffee Shop",
-      "cuisine": "Chinese Food",
-      "dish": "Chicken Rice",
-      "foodType": "Rice",
-      "diet": "Any",
-      "price": 2,
-      "imgs": [
-        "https://blogger.googleusercontent.com/img/a/AVvXsEjWgQgdWDLoInE_RQy3gYua7rwjc1lXGa8ug7FlNtJdHslry6wwdUSfV_h-a-Ms17IQ-D2FDcb_EpxtEuGHGgTO12AK50SbzEpl1GKM-qR2AdCm57zyrfAU-O5YJx2SfwrcVheB-veW1MHMHCmbwWCPjHtmOh7InyGnQZFXmX4s5me1oMCIU8-0twYhI4Y",
-        "https://blogger.googleusercontent.com/img/a/AVvXsEi5hYtsBu4iVr6BbxV6GYTJS2gXE94_BSkwccnx1lsAQJTuKRECoJ6Viwcnvy1WnlpUmNlROHZIm6wdMEsHxjjlPbwb8WKhmlSh3HAU5wOhXKa-4sOWEmXuUYuCDO6jPmiZk679mtiFE18QRjzI3F0bEBjNi0vKVkNE4ZJR5l0Tidvp_B91VQs8B7Sl-iU=w640-h480",
-        "https://blogger.googleusercontent.com/img/a/AVvXsEirGlwQGXYjzA_v3k7jJdzajR8lxB491RUkt0TXxKDPq9qHDo0F_XGC9jl9zzhbb2M0wH8DJZs3d20Udxezxmca6zFSscqtrFhoImPbGzEcO2g532Kdo0Cf0PgV6nAsPY-xuVaZPAKrDGsog8fJQX8kPSgsiLA0ZmwhbBo2813tCAQCh8fZDeoPTspdz5k=w480-h640"
-      ],
-      "address": "865 Mountbatten Rd, Katong Shopping Centre, #B1-8587, S437844",
-      "phone": "9826 5197",
-      "openHours": {
-        "Mon": "Closed",
-        "Tue": ["11:00", "19:00"],
-        "Wed": ["11:00", "19:00"],
-        "Thu": ["11:00", "19:00"],
-        "Fri": ["11:00", "19:00"],
-        "Sat": ["11:00", "19:00"],
-        "Sun": ["11:00", "19:00"]
-      }
-    },
-    
-    {
-      "name": "Hup Hong Chicken Rice",
-      "lat": 1.343440,
-      "lng": 103.738142,
-      "rating": 5,
-      "wait": 5,
-      "diningSpot": "Coffee Shop",
-      "cuisine": "Chinese Food",
-      "dish": "Chicken Rice",
-      "foodType": "Rice",
-      "diet": "Any",
-      "price": 2,
-      "imgs": [
-        "https://blogger.googleusercontent.com/img/a/AVvXsEi_Dyxeum6nqSv2QHyQSLxCaztSwHVM0V4_hVLmilpe2xm7QeXgQKw6HV1e-lkik2cfbwDPKXB0dXJeR_LbSIUy367ALa7rXi1j7EBSAovD1Rpe1y8ZFcl8HKSDq8ycS5rUNFe3j3VN14gt3CgLqSIjHEOkSwDDX8JA-vWTLeWHhJmxbIyTbPJYyVzcz2Y"
-      ],
-      "address": "865254 Jurong East St 24, Yuhua Village Market & Food Centre, #01-51, S(600254)",
-      "phone": "-",
-      "openHours": {
-        "Mon": "Closed",
-        "Tue": ["10:30", "17:30"],
-        "Wed": ["10:30", "17:30"],
-        "Thu": ["10:30", "17:30"],
-        "Fri": ["10:30", "17:30"],
-        "Sat": ["10:30", "17:30"],
-        "Sun": ["10:30", "17:30"]
-      }
-    },
-    
-    {
-      "name": "Margaret Dr Sin Kee Chicken Rice",
-      "lat": 1.307296,
-      "lng": 103.793460,
-      "rating": 4,
-      "wait": 10,
-      "diningSpot": "Coffee Shop",
-      "cuisine": "Chinese Food",
-      "dish": "Chicken Rice",
-      "foodType": "Rice",
-      "diet": "Any",
-      "price": 2,
-      "imgs": [
-        "https://blogger.googleusercontent.com/img/a/AVvXsEgwhrkKqBldReFxSHZhgtrb0Km6vM_3njDHEzAtxhYo4hPGQtNRVcbD7Ptl-9EaulAQIUo9DcTpUyew7krXqaPM2wz83d8ubeybYHX9viXltoP1sman3QzyPd3zGwz4d-BfASuH8TIvZ50wR6xe-DNtgcUczJ_NGOEhyXNfLrFNdKpX2Mji6geeEK3IJtw=w480-h640"
-      ],
-      "address": "40 Holland Drive, #01-39, S(270040)",
-      "phone": "8428 7865",
-      "openHours": {
-        "Mon": "Closed",
-        "Tue": ["11:00", "20:00"],
-        "Wed": ["11:00", "20:00"],
-        "Thu": ["11:00", "20:00"],
-        "Fri": ["11:00", "20:00"],
-        "Sat": ["11:00", "20:00"],
-        "Sun": ["11:00", "20:00"]
+        "Sat": ["10:30", "15:00"],
+        "Sun": ["10:30", "15:00"]
       }
     }
-    
-    
   ]
 }
