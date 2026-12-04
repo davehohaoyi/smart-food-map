@@ -16,33 +16,18 @@
             "price": 1,
             "imgs": [
                 "https://blogger.googleusercontent.com/img/a/AVvXsEh8iIuqIeLupdzoAj8strcyELsWyw5wS9fAn3c3U_eSSv51pD_liCzrdA2sKkaYLKWkoSLYFj42eW7zTwK9i90dZgr5z-YNLKIpBjoNPMKB0qhaDMwiCABtwVIptecHwHuTUeVwuJ4bz-zcYDaU3tj1c1tflb4SutFFvjieFgsxXpJ0cNje7ocfRgfaDIg=w480-h640",
-                "https://blogger.googleusercontent.com/img/a/AVvXsEhGoWCnoY8kCIwbLAui5lVC89GhpKUkRhFL4n2GXGLJc2z0Un-vOW0wIhvTu7q3xsnQvb-v-IFaO4wRllX0s7aJBDIezxdts5Rg5apQzw4pFBq5HJWRw6QCrUPy-wRpmP1IesVT9IO1AYlIlme4C3vfejUE526Srmg81z4SuoLIMr7G1IsKB3URJS7z7o8=w480-h6400"
+                "https://blogger.googleusercontent.com/img/a/AVvXsEhGoWCnoY8kCIwbLAui5lVC89GhpKUkRhFL4n2GXGLJc2z0Un-vOW0wIhvTu7q3xsnQvb-v-IFaO4wRllX0s7aJBDIezxdts5Rg5apQzw4pFBq5HJWRw6QCrUPy-wRpmP1IesVT9IO1AYlIlme4C3vfejUE526Srmg81z4SuoLIMr7G1IsKB3URJS7z7o8=w480-h640"
             ],
             "address": "30 Seng Poh Rd, Tiong Bahru Market, #02-23, S(168898)",
             "phone": "-",
             "openHours": {
                 "Mon": "Closed",
-                "Tue": [
-                    "07:00",
-                    "13:45"
-                ],
+                "Tue": ["07:00", "13:45"],
                 "Wed": "Closed",
-                "Thu": [
-                    "07:00",
-                    "13:45"
-                ],
-                "Fri": [
-                    "07:00",
-                    "13:45"
-                ],
-                "Sat": [
-                    "07:00",
-                    "13:45"
-                ],
-                "Sun": [
-                    "07:00",
-                    "13:45"
-                ]
+                "Thu": ["07:00", "13:45"],
+                "Fri": ["07:00", "13:45"],
+                "Sat": ["07:00", "13:45"],
+                "Sun": ["07:00", "13:45"]
             }
         },
         {
@@ -65,30 +50,13 @@
             "address": "70 Zion Rd, Zion Riverside Food Centre, #01-17, S(247792)",
             "phone": "+65 9868 5507",
             "openHours": {
-                "Mon": [
-                    "12:30",
-                    "21:00"
-                ],
+                "Mon": ["12:30", "21:00"],
                 "Tue": "Closed",
-                "Wed": [
-                    "09:00",
-                    "15:00"
-                ],
-                "Thu": [
-                    "09:00",
-                    "15:00"
-                ],
-                "Fri": [
-                    "09:00",
-                    "15:00"
-                ],
-                "Sat": [
-                    "09:00",
-                    "15:00"
-                ],
-                "Sun": [
-                    "Closed"
-                ]
+                "Wed": ["09:00", "15:00"],
+                "Thu": ["09:00", "15:00"],
+                "Fri": ["09:00", "15:00"],
+                "Sat": ["09:00", "15:00"],
+                "Sun": "Closed"
             }
         },
         {
@@ -114,31 +82,16 @@
                 "https://blogger.googleusercontent.com/img/a/AVvXsEhLHpY6VRIbjQPkVkAgEqkA4fpm_t6WxFEPuu4g5OYtOdVTw2scybw-OEBlwSQpCxW2S8m5PBlmsozZR6z_gBe-9q1InHoAOU3qFpuCWByo5vVaL44I0C_mEbhNCbaFTultR3h1w-3OUH3DMGH_pRFTRG-wPgpC6ypjXKpCGJJoQ4b_FzYJ2dEgBPg_vRc=w480-h640",
                 "https://blogger.googleusercontent.com/img/a/AVvXsEh2RK1YGdiZRUrUXZs1SYRAZxL33pPiAR4GiYYVLgdBak_AWrEt5RCPOwcBQYolAXrBKiaLALunpFUezdFhJB1pPNZrMX5Dy1JtVA9T_wgn6zQrbhUqd6XeiUew9K1JKN-CVDmo9c7hxmSGc531x_lJuPe8Z_ErENmi3lyaYUoOiTyg-oijIRNDNUiJkKA=w480-h640"
             ],
-            "address": "105 Hougang Ave 1, Hainanese Village Ctr, #02-32, S530105)",
+            "address": "105 Hougang Ave 1, Hainanese Village Centre, #02-32, S(530105)",
             "phone": "-",
             "openHours": {
                 "Mon": "Closed",
                 "Tue": "Closed",
-                "Wed": [
-                    "12:00",
-                    "20:15"
-                ],
-                "Thu": [
-                    "12:00",
-                    "20:15"
-                ],
-                "Fri": [
-                    "12:00",
-                    "20:15"
-                ],
-                "Sat": [
-                    "11:00",
-                    "19:00"
-                ],
-                "Sun": [
-                    "11:00",
-                    "19:00"
-                ]
+                "Wed": ["12:00", "20:15"],
+                "Thu": ["12:00", "20:15"],
+                "Fri": ["12:00", "20:15"],
+                "Sat": ["11:00", "19:00"],
+                "Sun": ["11:00", "19:00"]
             }
         },
         {
@@ -165,31 +118,13 @@
             "address": "235 Jalan Kayu, S(799459)",
             "phone": "+65 8920 4175",
             "openHours": {
-                "Mon": [
-                    "07:00",
-                    "16:00"
-                ],
+                "Mon": ["07:00", "16:00"],
                 "Tue": "Closed",
-                "Wed": [
-                    "07:00",
-                    "16:00"
-                ],
-                "Thu": [
-                    "07:00",
-                    "16:00"
-                ],
-                "Fri": [
-                    "07:00",
-                    "16:00"
-                ],
-                "Sat": [
-                    "07:00",
-                    "16:00"
-                ],
-                "Sun": [
-                    "07:00",
-                    "16:00"
-                ]
+                "Wed": ["07:00", "16:00"],
+                "Thu": ["07:00", "16:00"],
+                "Fri": ["07:00", "16:00"],
+                "Sat": ["07:00", "16:00"],
+                "Sun": ["07:00", "16:00"]
             }
         },
         {
@@ -198,7 +133,7 @@
             "country": "Singapore",
             "lat": 1.345696,
             "lng": 103.713,
-            "rating": 5,
+            "rating": 4,
             "wait": 5,
             "diningSpot": "Hawker",
             "cuisine": "Malay Food",
@@ -218,34 +153,13 @@
             "phone": "-",
             "website": "https://powernasilemak.oddle.me/en_SG",
             "openHours": {
-                "Mon": [
-                    "07:00",
-                    "03:30"
-                ],
-                "Tue": [
-                    "07:00",
-                    "03:30"
-                ],
-                "Wed": [
-                    "07:00",
-                    "03:30"
-                ],
-                "Thu": [
-                    "07:00",
-                    "03:30"
-                ],
-                "Fri": [
-                    "07:00",
-                    "03:30"
-                ],
-                "Sat": [
-                    "07:00",
-                    "03:30"
-                ],
-                "Sun": [
-                    "07:00",
-                    "03:30"
-                ]
+                "Mon": ["07:00", "03:30"],
+                "Tue": ["07:00", "03:30"],
+                "Wed": ["07:00", "03:30"],
+                "Thu": ["07:00", "03:30"],
+                "Fri": ["07:00", "03:30"],
+                "Sat": ["07:00", "03:30"],
+                "Sun": ["07:00", "03:30"]
             }
         },
         {
@@ -274,30 +188,12 @@
             "phone": "+65 9188 7670",
             "openHours": {
                 "Mon": "Closed",
-                "Tue": [
-                    "07:00",
-                    "14:45"
-                ],
-                "Wed": [
-                    "07:00",
-                    "14:45"
-                ],
-                "Thu": [
-                    "07:00",
-                    "14:45"
-                ],
-                "Fri": [
-                    "07:00",
-                    "14:45"
-                ],
-                "Sat": [
-                    "07:00",
-                    "14:45"
-                ],
-                "Sun": [
-                    "07:00",
-                    "14:45"
-                ]
+                "Tue": ["07:00", "14:45"],
+                "Wed": ["07:00", "14:45"],
+                "Thu": ["07:00", "14:45"],
+                "Fri": ["07:00", "14:45"],
+                "Sat": ["07:00", "14:45"],
+                "Sun": ["07:00", "14:45"]
             }
         },
         {
@@ -306,7 +202,7 @@
             "country": "Singapore",
             "lat": 1.330386,
             "lng": 103.875377,
-            "rating": 5,
+            "rating": 4,
             "wait": 5,
             "diningSpot": "Coffee Shop",
             "cuisine": "Indian Food",
@@ -320,38 +216,17 @@
             "imgs": [
                 "https://blogger.googleusercontent.com/img/a/AVvXsEgHOtZX1xhi6TKOVEgBWzSL2g-5ToAVfz2YTBh2jA8EtOdPYValtH-26_FwbVQQ21loCIIKgfzTFg4hU_aSppCYRapdisX0QF--1mxuhkctYxUNMZ1bS4UaGbj7ce9Bl71HmI4_I2kegMX9aUioJMgVqEMMbeYK7XfZO95fnPfN_CGjFJclQbHR100uAhs=w480-h640"
             ],
-            "address": "187 Macpherson Road S(348545)",
+            "address": "187 Macpherson Road, S(348545)",
             "phone": "+65 6285 9001",
             "website": "https://casuarinacatering.com/",
             "openHours": {
-                "Mon": [
-                    "10:00",
-                    "23:00"
-                ],
-                "Tue": [
-                    "10:00",
-                    "23:00"
-                ],
-                "Wed": [
-                    "10:00",
-                    "23:00"
-                ],
-                "Thu": [
-                    "10:00",
-                    "23:00"
-                ],
-                "Fri": [
-                    "10:00",
-                    "00:00"
-                ],
-                "Sat": [
-                    "08:00",
-                    "00:00"
-                ],
-                "Sun": [
-                    "08:00",
-                    "00:00"
-                ]
+                "Mon": ["10:00", "23:00"],
+                "Tue": ["10:00", "23:00"],
+                "Wed": ["10:00", "23:00"],
+                "Thu": ["10:00", "23:00"],
+                "Fri": ["10:00", "00:00"],
+                "Sat": ["08:00", "00:00"],
+                "Sun": ["08:00", "00:00"]
             }
         },
         {
@@ -371,69 +246,15 @@
             "imgs": [
                 "https://blogger.googleusercontent.com/img/a/AVvXsEgf4ocUvgFv5UEcASxNE3tPqdZdijPmolOupxNCuUbdPOZ5YiI0Ewi4D3YhOaylRnC8CVan19oSEzA3hdwqzDwr9UQ8H9uRKUPaT4U9n4IXORJqGKNT_pn6Vq8-P4cp89Xk4kigP-SjB5fujDyyCE2JUVLN2lGx3CDp0fDanwDo2Tv33_SRRDuqm_uQ1t8=w480-h640"
             ],
-            "address": "8A Beo Crescent Mkt, Beo Crescent Market, #01-71, S169982",
+            "address": "8A Beo Crescent, Beo Crescent Market, #01-71, S(169982)",
             "phone": "-",
             "openHours": {
-                "Mon": [
-                    [
-                        "10:00",
-                        "15:00"
-                    ],
-                    [
-                        "16:30",
-                        "21:00"
-                    ]
-                ],
-                "Tue": [
-                    [
-                        "10:00",
-                        "15:00"
-                    ],
-                    [
-                        "16:30",
-                        "21:00"
-                    ]
-                ],
-                "Wed": [
-                    [
-                        "10:00",
-                        "15:00"
-                    ],
-                    [
-                        "16:30",
-                        "21:00"
-                    ]
-                ],
-                "Thu": [
-                    [
-                        "10:00",
-                        "15:00"
-                    ],
-                    [
-                        "16:30",
-                        "21:00"
-                    ]
-                ],
-                "Fri": [
-                    [
-                        "10:00",
-                        "15:00"
-                    ],
-                    [
-                        "16:30",
-                        "21:00"
-                    ]
-                ],
-                "Sat": [
-                    [
-                        "10:00",
-                        "15:00"
-                    ],
-                    [
-                        "16:30",
-                        "21:00"
-                    ]
-                ],
+                "Mon": [["10:00", "15:00"], ["16:30", "21:00"]],
+                "Tue": [["10:00", "15:00"], ["16:30", "21:00"]],
+                "Wed": [["10:00", "15:00"], ["16:30", "21:00"]],
+                "Thu": [["10:00", "15:00"], ["16:30", "21:00"]],
+                "Fri": [["10:00", "15:00"], ["16:30", "21:00"]],
+                "Sat": [["10:00", "15:00"], ["16:30", "21:00"]],
                 "Sun": "Closed"
             }
         },
@@ -459,40 +280,25 @@
             "imgs": [
                 "https://blogger.googleusercontent.com/img/a/AVvXsEguLEZ4-XQMjip8o9pTEMh9P_JIkLR7c7e0rqSj7_j5U3H9md7LwP1xnCLzGHyi71RtVlB1ZxQI1QssAWJxnysu5gb-hDJXG3-a3gXaq4sQ0sv8ppopdWMPbv42g2wPB7pztGip_WNeHXm7Ztec0JLkzT9rFccjaRYfoZ2usxv_RZfvUQj7ha2CBeXcnX8"
             ],
-            "address": "127 Toa Payoh Lor 1, Mkt & Food Cente, #02-30, S310127)",
+            "address": "127 Toa Payoh Lor 1, Market & Food Centre, #02-30, S(310127)",
             "phone": "-",
             "openHours": {
                 "Mon": "Closed",
                 "Tue": "Closed",
-                "Wed": [
-                    "06:30",
-                    "13:00"
-                ],
-                "Thu": [
-                    "06:30",
-                    "13:00"
-                ],
-                "Fri": [
-                    "06:30",
-                    "13:00"
-                ],
-                "Sat": [
-                    "06:30",
-                    "13:00"
-                ],
-                "Sun": [
-                    "06:30",
-                    "13:00"
-                ]
+                "Wed": ["06:30", "13:00"],
+                "Thu": ["06:30", "13:00"],
+                "Fri": ["06:30", "13:00"],
+                "Sat": ["06:30", "13:00"],
+                "Sun": ["06:30", "13:00"]
             }
         },
         {
             "FoodID": "CHINDAMANI-INDIAN-FOOD-FOOD-STALL-SERANGOON",
-            "name": "Chindamani indian food Food Stall (Serangoon)",
+            "name": "Chindamani Indian Food Stall (Serangoon)",
             "country": "Singapore",
             "lat": 1.369785,
             "lng": 103.873321,
-            "rating": 5,
+            "rating": 4,
             "wait": 5,
             "diningSpot": "Coffee Shop",
             "cuisine": "Indian Food",
@@ -505,36 +311,15 @@
             ],
             "address": "151A Serangoon North Ave 1, #01-81, S(551151)",
             "phone": "-",
-            "facebook": "https://www.facebook.com/profile.php?id=100063722283440&locale=en_GB#",
+            "facebook": "https://www.facebook.com/profile.php?id=100063722283440&locale=en_GB",
             "openHours": {
-                "Mon": [
-                    "06:00",
-                    "21:00"
-                ],
-                "Tue": [
-                    "06:00",
-                    "21:00"
-                ],
-                "Wed": [
-                    "06:00",
-                    "21:00"
-                ],
-                "Thu": [
-                    "06:00",
-                    "21:00"
-                ],
-                "Fri": [
-                    "06:00",
-                    "21:00"
-                ],
-                "Sat": [
-                    "06:00",
-                    "21:00"
-                ],
-                "Sun": [
-                    "06:00",
-                    "21:00"
-                ]
+                "Mon": ["06:00", "21:00"],
+                "Tue": ["06:00", "21:00"],
+                "Wed": ["06:00", "21:00"],
+                "Thu": ["06:00", "21:00"],
+                "Fri": ["06:00", "21:00"],
+                "Sat": ["06:00", "21:00"],
+                "Sun": ["06:00", "21:00"]
             }
         },
         {
@@ -543,7 +328,7 @@
             "country": "Singapore",
             "lat": 1.428008,
             "lng": 103.827489,
-            "rating": 5,
+            "rating": 4,
             "wait": 5,
             "diningSpot": "Coffee Shop",
             "cuisine": "Chinese Food",
@@ -561,76 +346,13 @@
             "address": "447 Sembawang Rd, S(758404)",
             "phone": "-",
             "openHours": {
-                "Mon": [
-                    [
-                        "00:00",
-                        "06:00"
-                    ],
-                    [
-                        "17:00",
-                        "23:59"
-                    ]
-                ],
-                "Tue": [
-                    [
-                        "00:00",
-                        "06:00"
-                    ],
-                    [
-                        "17:00",
-                        "23:59"
-                    ]
-                ],
-                "Wed": [
-                    [
-                        "00:00",
-                        "06:00"
-                    ],
-                    [
-                        "17:00",
-                        "23:59"
-                    ]
-                ],
-                "Thu": [
-                    [
-                        "00:00",
-                        "06:00"
-                    ],
-                    [
-                        "17:00",
-                        "23:59"
-                    ]
-                ],
-                "Fri": [
-                    [
-                        "00:00",
-                        "06:00"
-                    ],
-                    [
-                        "17:00",
-                        "23:59"
-                    ]
-                ],
-                "Sat": [
-                    [
-                        "00:00",
-                        "06:00"
-                    ],
-                    [
-                        "17:00",
-                        "23:59"
-                    ]
-                ],
-                "Sun": [
-                    [
-                        "00:00",
-                        "06:00"
-                    ],
-                    [
-                        "17:00",
-                        "23:59"
-                    ]
-                ]
+                "Mon": [["00:00", "06:00"], ["17:00", "23:59"]],
+                "Tue": [["00:00", "06:00"], ["17:00", "23:59"]],
+                "Wed": [["00:00", "06:00"], ["17:00", "23:59"]],
+                "Thu": [["00:00", "06:00"], ["17:00", "23:59"]],
+                "Fri": [["00:00", "06:00"], ["17:00", "23:59"]],
+                "Sat": [["00:00", "06:00"], ["17:00", "23:59"]],
+                "Sun": [["00:00", "06:00"], ["17:00", "23:59"]]
             }
         },
         {
@@ -639,7 +361,7 @@
             "country": "Singapore",
             "lat": 1.304743,
             "lng": 103.901457,
-            "rating": 5,
+            "rating": 4,
             "wait": 5,
             "diningSpot": "Coffee Shop",
             "cuisine": "Chinese Food",
@@ -647,40 +369,25 @@
             "foodType": "Rice",
             "diet": "Any",
             "price": 2,
+            "tag": [
+                "Hidden Gem"
+            ],
             "moreInfo": "https://lifeengrg.blogspot.com/2026/07/delicious-boneless-chicken-rice-in.html",
             "imgs": [
                 "https://blogger.googleusercontent.com/img/a/AVvXsEjWgQgdWDLoInE_RQy3gYua7rwjc1lXGa8ug7FlNtJdHslry6wwdUSfV_h-a-Ms17IQ-D2FDcb_EpxtEuGHGgTO12AK50SbzEpl1GKM-qR2AdCm57zyrfAU-O5YJx2SfwrcVheB-veW1MHMHCmbwWCPjHtmOh7InyGnQZFXmX4s5me1oMCIU8-0twYhI4Y",
                 "https://blogger.googleusercontent.com/img/a/AVvXsEi5hYtsBu4iVr6BbxV6GYTJS2gXE94_BSkwccnx1lsAQJTuKRECoJ6Viwcnvy1WnlpUmNlROHZIm6wdMEsHxjjlPbwb8WKhmlSh3HAU5wOhXKa-4sOWEmXuUYuCDO6jPmiZk679mtiFE18QRjzI3F0bEBjNi0vKVkNE4ZJR5l0Tidvp_B91VQs8B7Sl-iU=w640-h480",
                 "https://blogger.googleusercontent.com/img/a/AVvXsEirGlwQGXYjzA_v3k7jJdzajR8lxB491RUkt0TXxKDPq9qHDo0F_XGC9jl9zzhbb2M0wH8DJZs3d20Udxezxmca6zFSscqtrFhoImPbGzEcO2g532Kdo0Cf0PgV6nAsPY-xuVaZPAKrDGsog8fJQX8kPSgsiLA0ZmwhbBo2813tCAQCh8fZDeoPTspdz5k=w480-h640"
             ],
-            "address": "865 Mountbatten Rd, Katong Shopping Centre, #B1-8587, S437844",
+            "address": "865 Mountbatten Rd, Katong Shopping Centre, #B1-85/87, S(437844)",
             "phone": "+65 9826 5197",
             "openHours": {
                 "Mon": "Closed",
-                "Tue": [
-                    "11:00",
-                    "19:00"
-                ],
-                "Wed": [
-                    "11:00",
-                    "19:00"
-                ],
-                "Thu": [
-                    "11:00",
-                    "19:00"
-                ],
-                "Fri": [
-                    "11:00",
-                    "19:00"
-                ],
-                "Sat": [
-                    "11:00",
-                    "19:00"
-                ],
-                "Sun": [
-                    "11:00",
-                    "19:00"
-                ]
+                "Tue": ["11:00", "19:00"],
+                "Wed": ["11:00", "19:00"],
+                "Thu": ["11:00", "19:00"],
+                "Fri": ["11:00", "19:00"],
+                "Sat": ["11:00", "19:00"],
+                "Sun": ["11:00", "19:00"]
             }
         },
         {
@@ -707,31 +414,13 @@
             "address": "654 Yishun Ave 4, S(760654)",
             "phone": "-",
             "openHours": {
-                "Mon": [
-                    "11:00",
-                    "22:00"
-                ],
-                "Tue": [
-                    "11:00",
-                    "22:00"
-                ],
-                "Wed": [
-                    "11:00",
-                    "22:00"
-                ],
+                "Mon": ["11:00", "22:00"],
+                "Tue": ["11:00", "22:00"],
+                "Wed": ["11:00", "22:00"],
                 "Thu": "Closed",
-                "Fri": [
-                    "11:00",
-                    "22:00"
-                ],
-                "Sat": [
-                    "11:00",
-                    "22:00"
-                ],
-                "Sun": [
-                    "11:00",
-                    "22:00"
-                ]
+                "Fri": ["11:00", "22:00"],
+                "Sat": ["11:00", "22:00"],
+                "Sun": ["11:00", "22:00"]
             }
         },
         {
@@ -740,7 +429,7 @@
             "country": "Singapore",
             "lat": 1.320068,
             "lng": 103.903586,
-            "rating": 5,
+            "rating": 4,
             "wait": 5,
             "diningSpot": "Coffee Shop",
             "cuisine": "Chinese Food",
@@ -748,6 +437,9 @@
             "foodType": "Noodle",
             "diet": "Any",
             "price": 1,
+            "tag": [
+                "Hidden Gem"
+            ],
             "facebook": "https://www.facebook.com/famouseunosbakchormee/",
             "moreInfo": "https://lifeengrg.blogspot.com/2026/07/famous-eunos-bak-chor-mee-eunos.html",
             "imgs": [
@@ -757,34 +449,48 @@
             "address": "7 Eunos Crescent, Hong Lee Coffee Shop, S(400007)",
             "phone": "-",
             "openHours": {
-                "Mon": [
-                    "06:00",
-                    "19:30"
-                ],
-                "Tue": [
-                    "06:00",
-                    "19:30"
-                ],
-                "Wed": [
-                    "06:00",
-                    "19:30"
-                ],
-                "Thu": [
-                    "06:00",
-                    "19:30"
-                ],
-                "Fri": [
-                    "06:00",
-                    "19:30"
-                ],
-                "Sat": [
-                    "06:00",
-                    "19:30"
-                ],
-                "Sun": [
-                    "06:00",
-                    "19:30"
-                ]
+                "Mon": ["06:00", "19:30"],
+                "Tue": ["06:00", "19:30"],
+                "Wed": ["06:00", "19:30"],
+                "Thu": ["06:00", "19:30"],
+                "Fri": ["06:00", "19:30"],
+                "Sat": ["06:00", "19:30"],
+                "Sun": ["06:00", "19:30"]
+            }
+        },
+        {
+            "FoodID": "KOK-KEE",
+            "name": "Kok Kee Wanton Noodle",
+            "country": "Singapore",
+            "lat": 1.312528,
+            "lng": 103.85996,
+            "rating": 4,
+            "wait": 10,
+            "diningSpot": "Coffee Shop",
+            "cuisine": "Chinese Food",
+            "dish": "Wanton Noodle",
+            "foodType": "Noodle",
+            "diet": "Any",
+            "price": 2,
+            "tag": [
+                "Hidden Gem"
+            ],
+            "website": "https://kokkeewontonnoodle.com.sg/",
+            "imgs": [
+                "https://blogger.googleusercontent.com/img/a/AVvXsEh9QKUZ8Q3c9XucHQdsn21jraICnqOPSuxr87EbAnzc_eD-uT2tMlH7gSwf4Gp_dfm3FKv6AfYdc2sHktGyTOWUdDnzscXpY-MODNwk-GY6LlrOaLHGLsEIbgfJxr_WHDzat3Pz_6HSoZyQ6Eoxs5gnWSWhew1EUzwc-nV0UAALvfMRNtdl-ldFiJ8UTW8=w480-h640",
+                "https://blogger.googleusercontent.com/img/a/AVvXsEiHKDDO5pILZnQB9SS_tt7eZdQpEC2ecufRQJJgEQ5toHuevQpgMsgg7Ev9a5t9-39eFDsSOt46_r0YJt45VREKAjqlB5J7AH9b4rvMqNm3R0asCcL-BEYC-lBjpg6rhVfu0c_OfRAz1C4Cou7mYpU_ONKa3wZdqVGzwtPQAPWV18rniHHxb3y4IvDdDKk=w480-h640",
+                "https://blogger.googleusercontent.com/img/a/AVvXsEhV0A36On1rFOU93xX2KiCrzJKXui5Jzm8cAovAy33FjyCYYv3ZFYkh3tsHFYkWGjeSlezVXEfRjn8HraxzqTBcSOsvqTdkkguCCc05GwIjz-MBNfA1b7emtQOrwsmym3eXxwq4rvW105U5bV-7MUK4D0GEXxUaj3JRjj9496fXH0iYCaSdp8fvgqekn0A"
+            ],
+            "address": "30 Foch Rd, Bistro 8, #01-02, S(209276)",
+            "phone": "+65 8940 3543",
+            "openHours": {
+                "Mon": ["09:00", "21:30"],
+                "Tue": ["09:00", "21:30"],
+                "Wed": ["09:00", "21:30"],
+                "Thu": ["09:00", "21:30"],
+                "Fri": ["09:00", "21:30"],
+                "Sat": ["09:00", "21:30"],
+                "Sun": ["09:00", "21:30"]
             }
         },
         {
@@ -793,40 +499,31 @@
             "country": "Singapore",
             "lat": 1.335654,
             "lng": 103.744401,
-            "rating": 5,
-            "wait": 10,
+            "rating": 4,
+            "wait": 5,
             "diningSpot": "Coffee Shop",
             "cuisine": "Chinese Food",
             "dish": "Lor Mee",
             "foodType": "Noodle",
             "diet": "Any",
             "price": 2,
+            "tag": [
+                "Hidden Gem"
+            ],
             "facebook": "https://www.facebook.com/yewteefengzhendevannair/",
             "imgs": [
-                "https://blogger.googleusercontent.com/img/a/AVvXsEiLqt4mPnRgrnYGVt8-vrCXpKBTs6G8qheAAV9iBX7n8hmdSMVy8eVdhEHGUzloj3EI6jil8GECOg8XYkRV4Mw1I7x7aI8aiVAy7shTm36BsK0bE7ac7AahJLF9UXRkIciZjZiVsQtuiumK0AxAfwnWw4Ex2BAqDSEYjujQMTI-O8NoLAF_28USArNFJHo=w480-h640",
+                "https://blogger.googleusercontent.com/img/a/AVvXsEiLqt4mPnRgrnYGVt8-vrCXpKBTs6G8qheAAV9iBX7n8hmdSMVy8eVdhEHGUzloj3EI6jil8GECOg8XYkRV4Mw1I7x7aI8aiVAy7shTm36BsK0AxAfwnWw4Ex2BAq4DSEYjujQMTI-O8NoLAF_28USArNFJHo=w480-h640",
                 "https://blogger.googleusercontent.com/img/a/AVvXsEg33HmiC1V9V7tdJRBQwAXXkuLgHKaOL4vU7XbVJRriFfy6X1C9vpF1B_OqEvKLfXqDB254mrmE0FJJi5_QaDZcuqwZMx2lLY5MD6fv3qc8kQcScXua10BvY3IBjYxaYBdEHcRcjtBcuz2MTHRMxbqdHHNNeClJpuw4qsljywEeMfV3zTpRlkzfmt4OVMQ=w480-h640",
-                "https://blogger.googleusercontent.com/img/a/AVvXsEiyd074b8zopYoZmNvbrzbPjtAWd38KBcgc2i4hNpali1WVF45rCnzcSksI59zQ5awtSodvSefbgCjf5WyUb9uLL-6PqFtxiq6xiC7bt6B1gFOCjc5dqoO9HgbLLbnmEgl1nmV4AVZ3brDPRMx1nRCA1qGGofV1sdf6EsXMIm3g0MvVTE6Q4MIk7HFpIuQ=w480-h640"
+                "https://blogger.googleusercontent.com/img/a/AVvXsEiyd074b8zopYoZmNvbrzbPjtAWd38KBcgc2i4hNpali1WVF45rCnzcSksI59zQ5awtSodvSefbgCjf5WyUb9uLL-6PqFtxiq6xiC7bt6B1nFGOcjc5dqoO9HgbLLbnmEgl1nmV4AVZ3brDPRMx1nRCA1qGGofV1sdf6EsXMIm3g0MvVTE6Q4MIk7HFpIuQ=w480-h640"
             ],
             "address": "80 Jurong East Street 21, Devan Nair Institute, #01-05, S(609607)",
             "phone": "+65 9450 8541",
             "openHours": {
-                "Mon": [
-                    "07:30",
-                    "14:00"
-                ],
-                "Tue": [
-                    "07:30",
-                    "14:00"
-                ],
+                "Mon": ["07:30", "14:00"],
+                "Tue": ["07:30", "14:00"],
                 "Wed": "Closed",
-                "Thu": [
-                    "07:30",
-                    "14:00"
-                ],
-                "Fri": [
-                    "07:30",
-                    "14:00"
-                ],
+                "Thu": ["07:30", "14:00"],
+                "Fri": ["07:30", "14:00"],
                 "Sat": "Closed",
                 "Sun": "Closed"
             }
@@ -837,19 +534,21 @@
             "country": "Singapore",
             "lat": 1.312264,
             "lng": 103.87654,
-            "rating": 5,
+            "rating": 4,
             "wait": 5,
             "diningSpot": "Coffee Shop",
             "cuisine": "Chinese Food",
             "dish": "Frog Porridge",
+            "foodType": "Porridge",
             "diet": "Any",
             "price": 3,
-            "website": "https://geylanglor9.com/",
-            "facebook": "https://www.facebook.com/geylanglor9/",
             "tag": [
+                "Hidden Gem",
                 "Dinner",
                 "Supper"
             ],
+            "website": "https://geylanglor9.com/",
+            "facebook": "https://www.facebook.com/geylanglor9/",
             "imgs": [
                 "https://blogger.googleusercontent.com/img/a/AVvXsEgLu_rYgNLlhcib7Dhwk77vq4fUtAInH5taYQbdBbtPSYr1BfnGKXOmgn7nwdOMSxiop3RytktiyjXPO7TntoZKaQe4Z0V9yI3MQkclMHB-5AEjxFMqQtyPryDLw-bptvvvm1tNcXnF8mH6CyiOi3A9pKaMZdNWjArnqyW1p_NKqMj0G8ZbWP6OpiQgpyw",
                 "https://blogger.googleusercontent.com/img/a/AVvXsEi1qvtyGn7Mnwj6jpxRIg9MdCMzmjg0i3B6yKqt0GGUCf5Q0rj3vg9DgL4BjgBBKRuvfq5SsqkGbBKOXrq4lSBNdAytqW5meMJTbsj0fACE3ppkrxaaG4wqFZed-zI7KTl9XitsTXTKUv-xsH5TkUACTtUE1jQPa5bIGjBSL9C209KrAaD0dewKP8JiKcI=w480-h640",
@@ -859,34 +558,13 @@
             "address": "235 Geylang Road, Lor 9, S(389294)",
             "phone": "-",
             "openHours": {
-                "Mon": [
-                    "11:00",
-                    "04:00"
-                ],
-                "Tue": [
-                    "11:00",
-                    "04:00"
-                ],
-                "Wed": [
-                    "11:00",
-                    "04:00"
-                ],
-                "Thu": [
-                    "11:00",
-                    "04:00"
-                ],
-                "Fri": [
-                    "11:00",
-                    "04:00"
-                ],
-                "Sat": [
-                    "11:00",
-                    "04:00"
-                ],
-                "Sun": [
-                    "11:00",
-                    "04:00"
-                ]
+                "Mon": ["11:00", "04:00"],
+                "Tue": ["11:00", "04:00"],
+                "Wed": ["11:00", "04:00"],
+                "Thu": ["11:00", "04:00"],
+                "Fri": ["11:00", "04:00"],
+                "Sat": ["11:00", "04:00"],
+                "Sun": ["11:00", "04:00"]
             }
         },
         {
@@ -895,54 +573,35 @@
             "country": "Malaysia",
             "lat": 1.485208,
             "lng": 103.760759,
-            "rating": 5,
+            "rating": 4,
             "wait": 5,
             "diningSpot": "Coffee Shop",
             "cuisine": "Chinese Food",
             "dish": "Frog Porridge",
+            "foodType": "Porridge",
             "diet": "Any",
-            "price": 3,
-            "website": "https://geylanglor9.com/",
-            "facebook": "https://www.facebook.com/geylanglor9/",
+            "price": 2,
             "tag": [
+                "Hidden Gem",
                 "Dinner",
                 "Supper"
             ],
+            "website": "https://geylanglor9.com/",
+            "facebook": "https://www.facebook.com/geylanglor9/",
             "imgs": [
                 "https://blogger.googleusercontent.com/img/a/AVvXsEjIHAGg0VNe6Dr391LfwDhtRw_1NPTHQkdvmSh2K_p6tjs4pibfGWfK7PqD29YbLRnNOSO9PgbYfvIqamoAxQKEOLXj3__tnT7JfeobR46cTKAi6oXPD91dXMtYfLh62styuktojf8f3ZG8lg0TJKhs4XKuKg6Su8sE0gMald19MmMOBcfQgybIT4EYdu0=w480-h640",
                 "https://blogger.googleusercontent.com/img/a/AVvXsEjgRi2dhqd6eiF-7XRkJOVdWwXMI7HHoXS9uu9jhcXzLzheX5mleNyuu00XOzhVEXPj3zCgQa0PuRTkZykRxSjnunnYB5BdoCwQpZbEzMSrOA1yEA6CRLE9zuuFM0B3HqJ1jxs5vWasGPFJw-9UFZY2PX3W7ZGraciwGbJTAHOPe2SHvpr0KurPDpKsvw4"
             ],
-            "address": "12, Jalan Serigala Century Garden, 80250 Johor Bahru, Johor",
+            "address": "12, Jalan Serigala, Century Garden, 80250 Johor Bahru, Johor, Malaysia",
             "phone": "-",
             "openHours": {
-                "Mon": [
-                    "18:00",
-                    "04:00"
-                ],
-                "Tue": [
-                    "18:00",
-                    "04:00"
-                ],
-                "Wed": [
-                    "18:00",
-                    "04:00"
-                ],
-                "Thu": [
-                    "18:00",
-                    "04:00"
-                ],
-                "Fri": [
-                    "18:00",
-                    "04:00"
-                ],
-                "Sat": [
-                    "18:00",
-                    "04:00"
-                ],
-                "Sun": [
-                    "18:00",
-                    "04:00"
-                ]
+                "Mon": ["18:00", "04:00"],
+                "Tue": ["18:00", "04:00"],
+                "Wed": ["18:00", "04:00"],
+                "Thu": ["18:00", "04:00"],
+                "Fri": ["18:00", "04:00"],
+                "Sat": ["18:00", "04:00"],
+                "Sun": ["18:00", "04:00"]
             }
         },
         {
@@ -969,34 +628,13 @@
             "address": "491 Jurong West Ave 1, #01-173, S(640491)",
             "phone": "-",
             "openHours": {
-                "Mon": [
-                    "00:00",
-                    "23:59"
-                ],
-                "Tue": [
-                    "00:00",
-                    "23:59"
-                ],
-                "Wed": [
-                    "00:00",
-                    "23:59"
-                ],
-                "Thu": [
-                    "00:00",
-                    "23:59"
-                ],
-                "Fri": [
-                    "00:00",
-                    "23:59"
-                ],
-                "Sat": [
-                    "00:00",
-                    "23:59"
-                ],
-                "Sun": [
-                    "00:00",
-                    "23:59"
-                ]
+                "Mon": ["00:00", "23:59"],
+                "Tue": ["00:00", "23:59"],
+                "Wed": ["00:00", "23:59"],
+                "Thu": ["00:00", "23:59"],
+                "Fri": ["00:00", "23:59"],
+                "Sat": ["00:00", "23:59"],
+                "Sun": ["00:00", "23:59"]
             }
         },
         {
@@ -1025,34 +663,13 @@
             "address": "78C Toa Payoh Central, #01-77, S(313078)",
             "phone": "-",
             "openHours": {
-                "Mon": [
-                    "11:30",
-                    "01:00"
-                ],
-                "Tue": [
-                    "11:30",
-                    "01:00"
-                ],
-                "Wed": [
-                    "11:30",
-                    "01:00"
-                ],
-                "Thu": [
-                    "11:30",
-                    "01:00"
-                ],
-                "Fri": [
-                    "11:30",
-                    "01:00"
-                ],
-                "Sat": [
-                    "11:30",
-                    "01:00"
-                ],
-                "Sun": [
-                    "11:30",
-                    "01:00"
-                ]
+                "Mon": ["11:30", "01:00"],
+                "Tue": ["11:30", "01:00"],
+                "Wed": ["11:30", "01:00"],
+                "Thu": ["11:30", "01:00"],
+                "Fri": ["11:30", "01:00"],
+                "Sat": ["11:30", "01:00"],
+                "Sun": ["11:30", "01:00"]
             }
         },
         {
@@ -1085,34 +702,13 @@
             "address": "105 Yishun Ring Road, Chong Pang Market & Food Centre, #01-129, S(760105)",
             "phone": "-",
             "openHours": {
-                "Mon": [
-                    "08:30",
-                    "21:00"
-                ],
-                "Tue": [
-                    "08:30",
-                    "21:00"
-                ],
-                "Wed": [
-                    "08:30",
-                    "21:00"
-                ],
-                "Thu": [
-                    "08:30",
-                    "21:00"
-                ],
-                "Fri": [
-                    "08:30",
-                    "21:00"
-                ],
-                "Sat": [
-                    "08:30",
-                    "21:00"
-                ],
-                "Sun": [
-                    "08:30",
-                    "21:00"
-                ]
+                "Mon": ["08:30", "21:00"],
+                "Tue": ["08:30", "21:00"],
+                "Wed": ["08:30", "21:00"],
+                "Thu": ["08:30", "21:00"],
+                "Fri": ["08:30", "21:00"],
+                "Sat": ["08:30", "21:00"],
+                "Sun": ["08:30", "21:00"]
             }
         },
         {
@@ -1121,7 +717,7 @@
             "country": "Singapore",
             "lat": 1.307255,
             "lng": 103.833353,
-            "rating": 5,
+            "rating": 4,
             "wait": 5,
             "diningSpot": "Coffee Shop",
             "cuisine": "Chinese Food",
@@ -1129,43 +725,25 @@
             "foodType": "Rice",
             "diet": "Any",
             "price": 2,
+            "tag": [
+                "Hidden Gem"
+            ],
             "imgs": [
                 "https://blogger.googleusercontent.com/img/a/AVvXsEgHqrCwxXt7pnQXTwGAR7521gGBHFL4UPkfxcbWRbV9RnuN7j9eTuU9ifJoOD8pcIBHG-nFm5k3c_MKI11w2sb-2i3de144tnR8whrEVvChIMiNkRIlZawYCl_HKHLEktOgkIAM_Im2rCwNMZbXrJtjfQXqT-I1tcjPTd75UePWkqO0cn_U1yos0FkBwxw=w480-h640",
                 "https://blogger.googleusercontent.com/img/a/AVvXsEgKIO2xjb_GX5q3d46XmPNAXkm0BFyxPJrn7A1jzHHLJKVVO3BRAZTj4kjRD9bwOo0BNoX0-d35R88zdGSnh8TPoqlE0WdJO4wqM_bRK7dItA6mpO5IwMeKxmGt3cuRBaqjZ3WqwxBudI_VAYrKxOw7zfEXVAyttiNJKz5Fbhpg_y8cx0_JQ0o-Cj4avdc=w480-h640",
                 "https://blogger.googleusercontent.com/img/a/AVvXsEgBg19SPYbTNxypRFCDfhsRxxMgqZ66nDD_9uqa1FEA6ifXL8PZmdU33n8gv2LAPT7xkPmEDtnzmBQCX7xEOAb4q5i1vZq7GLGr1wkppEfkCgOGVJIOdTsDJI1BsLROItRkYwEpiiHnjCFru6V9EcqkyG3OzGWD9hXKTiYiCW5FXJ2-Jwu-0bPqDOJ0IL8=w480-h640"
             ],
-            "address": "14 Scotts Road, Far East Plaza, #05-116, S228213)",
+            "address": "14 Scotts Road, Far East Plaza, #05-116, S(228213)",
             "phone": "+65 6734 0639",
             "facebook": "https://www.facebook.com/HainaneseDelicacySG/",
             "openHours": {
-                "Mon": [
-                    "11:00",
-                    "20:00"
-                ],
-                "Tue": [
-                    "11:00",
-                    "20:00"
-                ],
-                "Wed": [
-                    "11:00",
-                    "20:00"
-                ],
-                "Thu": [
-                    "11:00",
-                    "20:00"
-                ],
-                "Fri": [
-                    "11:00",
-                    "20:00"
-                ],
-                "Sat": [
-                    "11:00",
-                    "20:00"
-                ],
-                "Sun": [
-                    "11:00",
-                    "20:00"
-                ]
+                "Mon": ["11:00", "20:00"],
+                "Tue": ["11:00", "20:00"],
+                "Wed": ["11:00", "20:00"],
+                "Thu": ["11:00", "20:00"],
+                "Fri": ["11:00", "20:00"],
+                "Sat": ["11:00", "20:00"],
+                "Sun": ["11:00", "20:00"]
             }
         },
         {
@@ -1176,7 +754,7 @@
             "lng": 103.738142,
             "rating": 5,
             "wait": 5,
-            "diningSpot": "Coffee Shop",
+            "diningSpot": "Hawker",
             "cuisine": "Chinese Food",
             "dish": "Chicken Rice",
             "foodType": "Rice",
@@ -1185,34 +763,16 @@
             "imgs": [
                 "https://blogger.googleusercontent.com/img/a/AVvXsEi_Dyxeum6nqSv2QHyQSLxCaztSwHVM0V4_hVLmilpe2xm7QeXgQKw6HV1e-lkik2cfbwDPKXB0dXJeR_LbSIUy367ALa7rXi1j7EBSAovD1Rpe1y8ZFcl8HKSDq8ycS5rUNFe3j3VN14gt3CgLqSIjHEOkSwDDX8JA-vWTLeWHhJmxbIyTbPJYyVzcz2Y"
             ],
-            "address": "865254 Jurong East St 24, Yuhua Village Market & Food Centre, #01-51, S(600254)",
+            "address": "254 Jurong East St 24, Yuhua Village Market & Food Centre, #01-51, S(600254)",
             "phone": "-",
             "openHours": {
                 "Mon": "Closed",
-                "Tue": [
-                    "10:30",
-                    "17:30"
-                ],
-                "Wed": [
-                    "10:30",
-                    "17:30"
-                ],
-                "Thu": [
-                    "10:30",
-                    "17:30"
-                ],
-                "Fri": [
-                    "10:30",
-                    "17:30"
-                ],
-                "Sat": [
-                    "10:30",
-                    "17:30"
-                ],
-                "Sun": [
-                    "10:30",
-                    "17:30"
-                ]
+                "Tue": ["10:30", "17:30"],
+                "Wed": ["10:30", "17:30"],
+                "Thu": ["10:30", "17:30"],
+                "Fri": ["10:30", "17:30"],
+                "Sat": ["10:30", "17:30"],
+                "Sun": ["10:30", "17:30"]
             }
         },
         {
@@ -1239,30 +799,12 @@
             "phone": "+65 8428 7865",
             "openHours": {
                 "Mon": "Closed",
-                "Tue": [
-                    "11:00",
-                    "20:00"
-                ],
-                "Wed": [
-                    "11:00",
-                    "20:00"
-                ],
-                "Thu": [
-                    "11:00",
-                    "20:00"
-                ],
-                "Fri": [
-                    "11:00",
-                    "20:00"
-                ],
-                "Sat": [
-                    "11:00",
-                    "20:00"
-                ],
-                "Sun": [
-                    "11:00",
-                    "20:00"
-                ]
+                "Tue": ["11:00", "20:00"],
+                "Wed": ["11:00", "20:00"],
+                "Thu": ["11:00", "20:00"],
+                "Fri": ["11:00", "20:00"],
+                "Sat": ["11:00", "20:00"],
+                "Sun": ["11:00", "20:00"]
             }
         },
         {
@@ -1286,29 +828,12 @@
             "phone": "-",
             "openHours": {
                 "Mon": "Closed",
-                "Tue": [
-                    "09:00",
-                    "15:00"
-                ],
-                "Wed": [
-                    "09:00",
-                    "15:00"
-                ],
-                "Thu": [
-                    "09:00",
-                    "15:00"
-                ],
-                "Fri": [
-                    "09:00",
-                    "15:00"
-                ],
-                "Sat": [
-                    "09:00",
-                    "15:00"
-                ],
-                "Sun": [
-                    "Closed"
-                ]
+                "Tue": ["09:00", "15:00"],
+                "Wed": ["09:00", "15:00"],
+                "Thu": ["09:00", "15:00"],
+                "Fri": ["09:00", "15:00"],
+                "Sat": ["09:00", "15:00"],
+                "Sun": "Closed"
             }
         },
         {
@@ -1317,14 +842,17 @@
             "country": "Singapore",
             "lat": 1.28162,
             "lng": 103.844572,
-            "rating": 5,
+            "rating": 4,
             "wait": 5,
             "diningSpot": "Restaurant",
             "cuisine": "Chinese Food",
             "dish": "Cheese Bee Hoon",
-            "foodType": "",
+            "foodType": "Noodle",
             "diet": "Any",
             "price": 3,
+            "tag": [
+                "Hidden Gem"
+            ],
             "imgs": [
                 "https://blogger.googleusercontent.com/img/a/AVvXsEiRuwPrK0l3p6VdB7Cv62VOL6i9vwdyBbwOr3apEZ9Ra6xatb6ylIqz0fClyNWdMuD4djTlH8BF6-dT2SUhyM0M-zzQY0cxQsfNcIAy4QNCFMZwud9tBSVXIL2bGkcnDXc2lKU3VJO5qCeZ2k1F2UC8g3_hj-nj1NdsrudBQsWn1Z78hjgslNcMkrRW4J8"
             ],
@@ -1334,26 +862,11 @@
             "openHours": {
                 "Mon": "Closed",
                 "Tue": "Closed",
-                "Wed": [
-                    "10:30",
-                    "22:30"
-                ],
-                "Thu": [
-                    "10:30",
-                    "22:30"
-                ],
-                "Fri": [
-                    "10:30",
-                    "22:30"
-                ],
-                "Sat": [
-                    "10:30",
-                    "22:30"
-                ],
-                "Sun": [
-                    "10:30",
-                    "22:30"
-                ]
+                "Wed": ["10:30", "22:30"],
+                "Thu": ["10:30", "22:30"],
+                "Fri": ["10:30", "22:30"],
+                "Sat": ["10:30", "22:30"],
+                "Sun": ["10:30", "22:30"]
             }
         },
         {
@@ -1362,7 +875,7 @@
             "country": "Singapore",
             "lat": 1.297458,
             "lng": 103.804915,
-            "rating": 5,
+            "rating": 4,
             "wait": 5,
             "diningSpot": "Hawker",
             "cuisine": "Western Food",
@@ -1373,34 +886,22 @@
             "foodType": "",
             "diet": "Any",
             "price": 2,
+            "tag": [
+                "Hidden Gem"
+            ],
             "imgs": [
                 "https://blogger.googleusercontent.com/img/a/AVvXsEjtqgGkQ-Nxk186XtTH9peEp-e7GjkTShenx5k-KoYTiYMxQp1eVv7dByu2cjzwupKJe9nnDarKvScfFglW7EZQ2fZeGQKOl-OM2hIwWho-2fww3ejU0KgCoqy38MSAd7q68f6vUE5dHrfMEOXVUnQ6k85MJBw3bpzsqIK31gC6P_5nrRBsYO7hX3df43w=w480-h640"
             ],
             "address": "38A Margaret Dr, Margaret Dr Food Centre, #02-30, S(142038)",
             "phone": "+65 8474 3930",
             "openHours": {
-                "Mon": [
-                    "11:00",
-                    "19:00"
-                ],
-                "Tue": [
-                    "11:00",
-                    "19:00"
-                ],
+                "Mon": ["11:00", "19:00"],
+                "Tue": ["11:00", "19:00"],
                 "Wed": "Closed",
                 "Thu": "Closed",
-                "Fri": [
-                    "11:00",
-                    "19:00"
-                ],
-                "Sat": [
-                    "11:00",
-                    "19:00"
-                ],
-                "Sun": [
-                    "11:00",
-                    "19:00"
-                ]
+                "Fri": ["11:00", "19:00"],
+                "Sat": ["11:00", "19:00"],
+                "Sun": ["11:00", "19:00"]
             }
         },
         {
@@ -1409,7 +910,7 @@
             "country": "Singapore",
             "lat": 1.312857,
             "lng": 103.859696,
-            "rating": 5,
+            "rating": 4,
             "wait": 5,
             "diningSpot": "Hawker",
             "cuisine": "Chinese Food",
@@ -1417,6 +918,9 @@
             "foodType": "Rice",
             "diet": "Any",
             "price": 3,
+            "tag": [
+                "Hidden Gem"
+            ],
             "imgs": [
                 "https://blogger.googleusercontent.com/img/a/AVvXsEj2ZneIGYWRLMMb7kE8FMYMab7Lv9rU17tMXsvERDg2vR8bZ3h1I2Lcl028eQ0jlCMRhZPI5T5myb_QUDh6OjRdQJ871pjtSRowrr9HGD-PymnMnmmE6eixi_Bu4PoonjOL9Snx_vHIkRiQKz4PesMGwBk1HND65fEXkSBNlxlZAZ53tOg67J_9wW0L_oQ=w640-h480",
                 "https://blogger.googleusercontent.com/img/a/AVvXsEguz3jesd0OMaMEv0CiP7Sg0QlJhSydwAdm8_hnBQW_RoLLJaTxnEk-PFMVbsKPf8LJqsNPAPl_geUF1C-MeANoyzN6TfPJ5N4Iih1SsGP3HetJQoHwzNlZ-fKroj1QpQWq5xFzp6spn5ETXjfB1M0r58bpobT1-LYwYAL-n-MjcdX-LuixxY8Dyvzt908=w640-h480",
@@ -1425,35 +929,17 @@
                 "https://blogger.googleusercontent.com/img/a/AVvXsEiKsassz9iY4hw2pgCpQ-5X5jNj0YA8xi0J_VrgGUG1lDGp7vXqV31kVoC2AXLnYFLqTZGV5W4IngfdXyYeHS7DpMp0sVQDhzSac3a6Oy0RLBVeglnTJSNN1J0wr13cnQgJsv7Tc5KPosH9laPyl1UJ9m_T2d7j0op9jcRjAiBqIGptbWeNBjRj_ScxIuE=w640-h362",
                 "https://blogger.googleusercontent.com/img/a/AVvXsEjIcX6O0MvG_ZXpD5Wc3JNzSFe4xfL-Bh1dprghEkMCHULt9gtRQP6XhtZxQOUESyJXfnzBjZ3TZX4oS0WUS6qvh-adN3X3OaYfYJ8sMnnbTgl46iVWf4Ct1lAyVKHtKs7Kz5dcUnXUCctJYLKgDr5IWbeQpUPXs1w4-93rQszy_TjC6fS7rBVpYRLsXOc=w640-h368"
             ],
-            "address": "371 Jln Besar, #01-01, Singapore 208998",
+            "address": "371 Jln Besar, #01-01, S(208998)",
             "phone": "+65 6293 0020",
             "website": "https://www.ponggolnasilemak.com.sg/",
             "openHours": {
-                "Mon": [
-                    "11:00",
-                    "21:00"
-                ],
-                "Tue": [
-                    "11:00",
-                    "21:00"
-                ],
-                "Wed": [
-                    "11:00",
-                    "21:00"
-                ],
+                "Mon": ["11:00", "21:00"],
+                "Tue": ["11:00", "21:00"],
+                "Wed": ["11:00", "21:00"],
                 "Thu": "Closed",
-                "Fri": [
-                    "11:00",
-                    "21:00"
-                ],
-                "Sat": [
-                    "11:00",
-                    "21:00"
-                ],
-                "Sun": [
-                    "11:00",
-                    "21:00"
-                ]
+                "Fri": ["11:00", "21:00"],
+                "Sat": ["11:00", "21:00"],
+                "Sun": ["11:00", "21:00"]
             }
         },
         {
@@ -1469,7 +955,7 @@
             "dish": "Abalone Noodle",
             "foodType": "Noodle",
             "diet": "Any",
-            "facebook": "https://www.facebook.com/ahpiawnoodlehouse/?_rdr",
+            "facebook": "https://www.facebook.com/ahpiawnoodlehouse/",
             "price": 2,
             "tag": [
                 "Supper"
@@ -1481,66 +967,12 @@
             "phone": "+60 12-775 0995",
             "openHours": {
                 "Mon": "Closed",
-                "Tue": [
-                    [
-                        "11:30",
-                        "15:00"
-                    ],
-                    [
-                        "18:00",
-                        "21:30"
-                    ]
-                ],
-                "Wed": [
-                    [
-                        "11:30",
-                        "15:00"
-                    ],
-                    [
-                        "18:00",
-                        "21:30"
-                    ]
-                ],
-                "Thu": [
-                    [
-                        "11:30",
-                        "15:00"
-                    ],
-                    [
-                        "18:00",
-                        "21:30"
-                    ]
-                ],
-                "Fri": [
-                    [
-                        "11:30",
-                        "15:00"
-                    ],
-                    [
-                        "18:00",
-                        "21:30"
-                    ]
-                ],
-                "Sat": [
-                    [
-                        "11:30",
-                        "15:00"
-                    ],
-                    [
-                        "18:00",
-                        "21:30"
-                    ]
-                ],
-                "Sun": [
-                    [
-                        "11:30",
-                        "15:00"
-                    ],
-                    [
-                        "18:00",
-                        "21:30"
-                    ]
-                ]
+                "Tue": [["11:30", "15:00"], ["18:00", "21:30"]],
+                "Wed": [["11:30", "15:00"], ["18:00", "21:30"]],
+                "Thu": [["11:30", "15:00"], ["18:00", "21:30"]],
+                "Fri": [["11:30", "15:00"], ["18:00", "21:30"]],
+                "Sat": [["11:30", "15:00"], ["18:00", "21:30"]],
+                "Sun": [["11:30", "15:00"], ["18:00", "21:30"]]
             }
         },
         {
@@ -1554,43 +986,22 @@
             "diningSpot": "Restaurant",
             "cuisine": "Chinese Food",
             "dish": "Duck Rice",
-            "foodType": "",
+            "foodType": "Rice",
             "diet": "Any",
             "price": 3,
             "imgs": [
                 "https://blogger.googleusercontent.com/img/a/AVvXsEjWGPQ5gYTnPNMCqGXNPrmYNVrFNb4G7Q6SZ0BpElzNFSdmMJVEFHs4TRmzbWYiuFlNcahSTURCcvfbrmmTckcSxSdVHT75Gj-N7EZTS72igmTNEExIjjbTGi7d9KIciNKsuzvSCS0Hin-CrIsO_xYWlRF2ad-AqMTuDXR5D08woY-_VG85TGaR4gttLos=w480-h640"
             ],
-            "address": "KSL City Mall, 33, Jalan Seladang, L2-132, Johor Bahru 80250",
+            "address": "KSL City Mall, 33, Jalan Seladang, L2-132, Johor Bahru 80250, Malaysia",
             "phone": "-",
             "openHours": {
-                "Mon": [
-                    "08:00",
-                    "18:00"
-                ],
-                "Tue": [
-                    "08:00",
-                    "18:00"
-                ],
-                "Wed": [
-                    "08:00",
-                    "18:00"
-                ],
-                "Thu": [
-                    "08:00",
-                    "18:00"
-                ],
-                "Fri": [
-                    "08:00",
-                    "18:00"
-                ],
-                "Sat": [
-                    "08:00",
-                    "18:00"
-                ],
-                "Sun": [
-                    "08:00",
-                    "18:00"
-                ]
+                "Mon": ["08:00", "18:00"],
+                "Tue": ["08:00", "18:00"],
+                "Wed": ["08:00", "18:00"],
+                "Thu": ["08:00", "18:00"],
+                "Fri": ["08:00", "18:00"],
+                "Sat": ["08:00", "18:00"],
+                "Sun": ["08:00", "18:00"]
             }
         },
         {
@@ -1599,11 +1010,12 @@
             "country": "Malaysia",
             "lat": 1.480711,
             "lng": 103.765531,
-            "rating": 5,
+            "rating": 4,
             "wait": 5,
             "diningSpot": "Coffee Shop",
             "cuisine": "Chinese Food",
             "dish": "Tim Sum",
+            "foodType": "",
             "diet": "Any",
             "price": 1,
             "tag": [
@@ -1611,36 +1023,18 @@
             ],
             "imgs": [
                 "https://blogger.googleusercontent.com/img/a/AVvXsEjOhuQstIvzeW5EaXwHoGjLxpp4rFdpxLDwZiQXeV9vq2PpkQz5sysZ1q9f8yJ-m65N_POP596s8Kplg4u1DIsZkjC-lYcc2XJsae5xe0RGBVAvEtEpyfa60vABPNmNIF6uVRc0FAnUCzlQ19-CilvqZN9d6K62_G7PUdhKmpZbTJyK-tc0OB93tx-yTcQ=w480-h640",
-                "https://blogger.googleusercontent.com/img/a/AVvXsEi6RacAWKIA2cBKGMZM4RNJFSu24HguaoV4hDWLl-VKCR6Rxt1oQTKmJvd3geNzU_7AUEWvnW98q4a2y5PVdzKonfA2xK0X8y6zDgXPqUgO5cLvMmK2eMQYtWjY5bU6KGevFAXvfGjEsgvXICIBTqciaqK-W_RsoMRM5L-Qs50YVyzsofeDVcZ6TwriDJM"
+                "https://blogger.googleusercontent.com/img/a/AVvXsEi6RacAWKIA2cBKGMZM4RNJFSu24HguaoV4hDWLl-VKCR6Rxt1oQTKmvd3geNzU_7AUEWvnW98q4a2y5PVdzKonfA2xK0X8y6zDgXPqUgO5cLvMmK2eMQYtWjY5bU6KGevFAXvfGjEsgvXICIBTqciaqK-W_RsoMRM5L-Qs50YVyzsofeDVcZ6TwriDJM"
             ],
             "address": "9, Jalan Maju, Taman Maju Jaya, 80400 Johor Bahru, Johor, Malaysia",
             "phone": "+60 11-6518 9328",
             "openHours": {
-                "Mon": [
-                    "06:00",
-                    "13:00"
-                ],
+                "Mon": ["06:00", "13:00"],
                 "Tue": "Closed",
-                "Wed": [
-                    "06:00",
-                    "13:00"
-                ],
-                "Thu": [
-                    "06:00",
-                    "13:00"
-                ],
-                "Fri": [
-                    "06:00",
-                    "13:00"
-                ],
-                "Sat": [
-                    "06:00",
-                    "13:00"
-                ],
-                "Sun": [
-                    "06:00",
-                    "13:00"
-                ]
+                "Wed": ["06:00", "13:00"],
+                "Thu": ["06:00", "13:00"],
+                "Fri": ["06:00", "13:00"],
+                "Sat": ["06:00", "13:00"],
+                "Sun": ["06:00", "13:00"]
             }
         },
         {
@@ -1649,14 +1043,17 @@
             "country": "Malaysia",
             "lat": 2.250465,
             "lng": 102.288692,
-            "rating": 5,
+            "rating": 4,
             "wait": 5,
             "diningSpot": "Restaurant",
             "cuisine": "Chinese Food",
             "dish": "Cheese Bee Hoon",
-            "foodType": "",
+            "foodType": "Noodle",
             "diet": "Any",
             "price": 3,
+            "tag": [
+                "Hidden Gem"
+            ],
             "imgs": [
                 "https://blogger.googleusercontent.com/img/a/AVvXsEgOw9ZXfzRa-uDJgyvWoW55nhTTflranaRCZwXg3FnXSIxXRJQj_rHomdFIvjF42gLwEixb31jRzGcUy3Z-Vsc1KOP8C6kB-UuNCy9MivUADH4nfy461nfzOpYXPNlWEhf-MTV-gwzjCnQr48Q3LCror0DO8upP2hYH9thFNGICEJQsWxJIkYCylRDHDFQ=w480-h640",
                 "https://blogger.googleusercontent.com/img/a/AVvXsEg4Nv7scXHwjjXGt6k1dXiKUTzCcT_rBekaW2foWyEiO6_KYp336kSVdGo6gK_s1heN9TZj-nVb2DIXSkIYXxZiDrl-sKBHPtAVoF2WsfmhozYbSBr1nAJEtuKvDNDtWk8wWw7erwGS49iuD2wifq2KtS6UyDajeOsmtczS0Dac_2h5bUpyep7HWpS3Z1c=w480-h640",
@@ -1664,32 +1061,17 @@
                 "https://blogger.googleusercontent.com/img/a/AVvXsEjKOWfOXlZNgmbjHP7ew8RIvrVBEqdkaTcXaAVm7YFIdpporSCadBqeqzIZVhQC-LW4_4ZoRdhiDeAUvPi3BlcJFztEQIg596fRHGjrZIi77EU4hGIqg6dWlllhkHTCZrKIabFTNci-W6aSwCNb_fZ0yRqiikm18eg0WvTt1XF71Q3wMT6rFMP917qeUA0=w640-h378",
                 "https://blogger.googleusercontent.com/img/a/AVvXsEjqjaMAvYtaZBuy5xclEz369zBbFuQll2kQy5nFbQXrNsHQ77FuuyZMSnDjJenLsoPZOBW90rwmHNKT5DZ_3NfWu1huMlo85FizZExil_xGenKzpMoOSPFFMwB_hKAQ9qFCfKOM7bSnhbIPdsa-5LtP4Rr-jJiwGkLZ5bPhb9GJ8Hr4H_QW-Yx1bn07jX0"
             ],
-            "address": "28 & 30, Jalan Sri Ramo 3, Taman Muzattor Shah, Air Keroh, 75450",
-            "phone": "+606-231 6601",
+            "address": "28 & 30, Jalan Sri Ramo 3, Taman Muzattor Shah, Air Keroh, 75450, Malaysia",
+            "phone": "+60 6-231 6601",
             "facebook": "https://www.facebook.com/feileeayerkeroh/",
             "openHours": {
                 "Mon": "Closed",
                 "Tue": "Closed",
-                "Wed": [
-                    "10:30",
-                    "22:30"
-                ],
-                "Thu": [
-                    "10:30",
-                    "22:30"
-                ],
-                "Fri": [
-                    "10:30",
-                    "22:30"
-                ],
-                "Sat": [
-                    "10:30",
-                    "22:30"
-                ],
-                "Sun": [
-                    "10:30",
-                    "22:30"
-                ]
+                "Wed": ["10:30", "22:30"],
+                "Thu": ["10:30", "22:30"],
+                "Fri": ["10:30", "22:30"],
+                "Sat": ["10:30", "22:30"],
+                "Sun": ["10:30", "22:30"]
             }
         },
         {
@@ -1698,14 +1080,13 @@
             "country": "Malaysia",
             "lat": 1.486651,
             "lng": 103.769483,
-            "rating": 5,
+            "rating": 4,
             "wait": 5,
             "diningSpot": "Coffee Shop",
             "cuisine": "Chinese Food",
             "dish": "Abalone Noodle",
             "foodType": "Noodle",
             "diet": "Any",
-            "facebook": "https://www.facebook.com/carrotcubes/",
             "price": 2,
             "tag": [
                 "Hidden Gem",
@@ -1714,34 +1095,16 @@
             "imgs": [
                 "https://blogger.googleusercontent.com/img/a/AVvXsEhnL-bcen_eP2fwKZyHYYlr-T5l6OtHAYNO_bygpwM4SqVx0VUa6DEUCo91XcxF5fQQ1KIGPHAtrNxUHtNI_f0eoluTaNlcbW9TOFUKDg0N10_FmkQSZxV4NkQqznYpNZYR24oGdkmgkYxEGb2bT696Q0vEWnPOFDXwY0h_8VGJn5YOpOcswEdWKLNmy_U=w480-h640"
             ],
-            "address": "14 Jalan Kelewang ,Taman Sri Terbau, Johor Bahru, Malaysia)",
+            "address": "14 Jalan Kelewang, Taman Sri Tebrau, Johor Bahru, Malaysia",
             "phone": "+60 13-559 9959",
             "openHours": {
                 "Mon": "Closed",
-                "Tue": [
-                    "00:00",
-                    "23:59"
-                ],
-                "Wed": [
-                    "00:00",
-                    "23:59"
-                ],
-                "Thu": [
-                    "00:00",
-                    "23:59"
-                ],
-                "Fri": [
-                    "00:00",
-                    "23:59"
-                ],
-                "Sat": [
-                    "00:00",
-                    "23:59"
-                ],
-                "Sun": [
-                    "00:00",
-                    "23:59"
-                ]
+                "Tue": ["00:00", "23:59"],
+                "Wed": ["00:00", "23:59"],
+                "Thu": ["00:00", "23:59"],
+                "Fri": ["00:00", "23:59"],
+                "Sat": ["00:00", "23:59"],
+                "Sun": ["00:00", "23:59"]
             }
         },
         {
@@ -1765,38 +1128,17 @@
             "imgs": [
                 "https://blogger.googleusercontent.com/img/a/AVvXsEgGCd4o6sAfd-N-eHeUIe_hV0YM4I7xfq8vYWy3CHHTS5vAcAZ_wnsByhq7KuGgtSJ7Qb9OUQOwxnGwt_ro0gibGlOJXo4yIutaYH8NufGUFhvkK2EWhOH3JliqSgWSoAS5eu9sMUJy3SShQ4vnNiiJnOe882RH3U2_ICYuwx4fcbvb3CLDyQIFsMMAQA4=w480-h640"
             ],
-            "address": "1 West Coast Dr, 01-108/109, NEWest, S(128020)",
+            "address": "1 West Coast Dr, #01-108/109, NEWest, S(128020)",
             "phone": "+65 6996 4962",
             "website": "https://spplace.com/",
             "openHours": {
-                "Mon": [
-                    "00:00",
-                    "23:59"
-                ],
-                "Tue": [
-                    "00:00",
-                    "23:59"
-                ],
-                "Wed": [
-                    "00:00",
-                    "23:59"
-                ],
-                "Thu": [
-                    "00:00",
-                    "23:59"
-                ],
-                "Fri": [
-                    "00:00",
-                    "23:59"
-                ],
-                "Sat": [
-                    "00:00",
-                    "23:59"
-                ],
-                "Sun": [
-                    "00:00",
-                    "23:59"
-                ]
+                "Mon": ["00:00", "23:59"],
+                "Tue": ["00:00", "23:59"],
+                "Wed": ["00:00", "23:59"],
+                "Thu": ["00:00", "23:59"],
+                "Fri": ["00:00", "23:59"],
+                "Sat": ["00:00", "23:59"],
+                "Sun": ["00:00", "23:59"]
             }
         },
         {
@@ -1805,7 +1147,7 @@
             "country": "Singapore",
             "lat": 1.353804,
             "lng": 103.834196,
-            "rating": 5,
+            "rating": 4,
             "wait": 5,
             "diningSpot": "Coffee Shop",
             "cuisine": "Indian Food",
@@ -1814,6 +1156,7 @@
             "diet": "Any",
             "price": 2,
             "tag": [
+                "Hidden Gem",
                 "Supper"
             ],
             "imgs": [
@@ -1824,42 +1167,22 @@
             "phone": "+65 9138 9696",
             "website": "https://therotipratahouse.sg/",
             "openHours": {
-                "Mon": [
-                    "07:00",
-                    "02:00"
-                ],
-                "Tue": [
-                    "07:00",
-                    "02:00"
-                ],
-                "Wed": [
-                    "07:00",
-                    "02:00"
-                ],
-                "Thu": [
-                    "07:00",
-                    "02:00"
-                ],
-                "Fri": [
-                    "07:00",
-                    "02:00"
-                ],
-                "Sat": [
-                    "07:00",
-                    "02:00"
-                ],
-                "Sun": [
-                    "07:00",
-                    "02:00"
-                ]
+                "Mon": ["07:00", "02:00"],
+                "Tue": ["07:00", "02:00"],
+                "Wed": ["07:00", "02:00"],
+                "Thu": ["07:00", "02:00"],
+                "Fri": ["07:00", "02:00"],
+                "Sat": ["07:00", "02:00"],
+                "Sun": ["07:00", "02:00"]
             }
         },
         {
             "FoodID": "TIONG-BAHRU-LOR-MEE",
             "name": "Tiong Bahru Lor Mee",
+            "country": "Singapore",
             "lat": 1.284329,
             "lng": 103.832161,
-            "rating": 5,
+            "rating": 4,
             "wait": 5,
             "diningSpot": "Hawker",
             "cuisine": "Chinese Food",
@@ -1867,6 +1190,9 @@
             "foodType": "Noodle",
             "diet": "Any",
             "price": 1,
+            "tag": [
+                "Hidden Gem"
+            ],
             "imgs": [
                 "https://blogger.googleusercontent.com/img/a/AVvXsEg-nJHFPRtO4Nvm6hHxx4mTWdP-EzT-0HyxfY_nybJpVpnyJFBHUWSwweHLaI7Kvx2ceSfmiJpGw6ucCLFIBoXVEgyOOC3Dr_FIJ0OBfgUutJTwBxvpiEhYLN8NZ7qAX2M4GfBvJ78GZyfGLqxnUDpGudDrFh91bae1oPFlP4ga_WeM8iEcJ5QUjtscU-Q=w480-h640"
             ],
@@ -1874,30 +1200,12 @@
             "phone": "-",
             "openHours": {
                 "Mon": "Closed",
-                "Tue": [
-                    "07:00",
-                    "19:00"
-                ],
-                "Wed": [
-                    "07:00",
-                    "19:00"
-                ],
-                "Thu": [
-                    "07:00",
-                    "19:00"
-                ],
-                "Fri": [
-                    "07:00",
-                    "19:00"
-                ],
-                "Sat": [
-                    "07:00",
-                    "19:00"
-                ],
-                "Sun": [
-                    "07:00",
-                    "19:00"
-                ]
+                "Tue": ["07:00", "19:00"],
+                "Wed": ["07:00", "19:00"],
+                "Thu": ["07:00", "19:00"],
+                "Fri": ["07:00", "19:00"],
+                "Sat": ["07:00", "19:00"],
+                "Sun": ["07:00", "19:00"]
             }
         },
         {
@@ -1906,7 +1214,7 @@
             "country": "Singapore",
             "lat": 1.297458,
             "lng": 103.804915,
-            "rating": 5,
+            "rating": 4,
             "wait": 5,
             "diningSpot": "Hawker",
             "cuisine": "Chinese Food",
@@ -1914,37 +1222,23 @@
             "foodType": "Rice",
             "diet": "Any",
             "price": 2,
-            "imgs": [
-                "https://blogger.googleusercontent.com/img/a/AVvXsEjeimiUWXEhWLHvpMJXRyaS3cCZObVqfo_8v0VqhNzB2i6OWckUI0KB2K7Oxm53z_J50b_VaR7ZXt_TrngxXvbW94woMS0ldIddS1H3Y8cyz_2fDWVIExlCQwf1KHH7TexQo7RMD9aI1N4YAtUWuu9N-DY8da2wTbMGUpSm351CSOFjBjnSqNaI3kVHK2w=w480-h640",
-                "https://blogger.googleusercontent.com/img/a/AVvXsEicR9b08eEsRSQBxp6g0l-N_7Ks_rz5UwS5yVzmAWZutuIlGZWkieCeUthLRb6GOsmG59rGfs_0GapDePR0LKq5EA_9-W0NgrjqNLZ-BErsmrDvQaYJxjLnonyvYAboGeN5PNrxX5QmfGiEwaRcvTsf_MlFVXt4XTchiGmRomQTXkho6wQeiC88kL6pedw=w640-h480",
-                "https://blogger.googleusercontent.com/img/a/AVvXsEgLce5es6cM66RI8i2gEpjWH6Q4MvNkNeAyforKWK9d2QJvHYuQ-A4zenxHrFn4yZrJYm8LIEQ-3ZKQJF8mXeDcKTUBG6HpKseFHQwek-9tQNvzGobcqHkQ7-C9D7-AM5fdQaajT2DvxOrGRA88quAMKQm30hLJZae-YTeSmFw5tZHz35mDvV1JUTzybhM=w480-h640"
+            "tag": [
+                "Hidden Gem"
             ],
-            "address": "221B Boon Lay Pl, #01-106, S(642221)",
+            "imgs": [
+                "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4-2TS8Q-CpUmhLowBAil68vW_AveaNJhxpYF6il6brvvXEEGIL-RMg0FuObQfNoqcvG8cgtMZS7MR0tG5gG7a3SmLCPmCyNdPzbIheOnNQmOBGUu68_P0HVnw7x-TqB07Db5bjkNaoNFVulWWbZ8tEhkyrQZJZn27-ZrN5HNlEPIdYQ/s1600/2026-06-24_11.58.30.jpg",
+                "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKncTYu0pMbnTHFk3WmBu6bIPEH_uRIy6WK_UeDSDSG924pbAzvGMz5evMl8plLAQJD74PM4cH1_qfKfwAwp8g5U_aLIYRbjnEk-_J-kwMTNuXJ-EpMgzzZHQ6JTIqdueiUDwXTl0MzweuFYe6l_cPu_5N9H6W3vWi7TE6kzz9ZMdChw/s1600/2026-06-24_12.04.54.jpg"
+            ],
+            "address": "38A Margaret Dr, Margaret Dr Food Centre, #01-36, S(142038)",
             "phone": "-",
-            "website": "https://powernasilemak.oddle.me/en_SG",
             "openHours": {
                 "Mon": "Closed",
                 "Tue": "Closed",
-                "Wed": [
-                    "09:30",
-                    "19:00"
-                ],
-                "Thu": [
-                    "09:30",
-                    "19:00"
-                ],
-                "Fri": [
-                    "09:30",
-                    "19:00"
-                ],
-                "Sat": [
-                    "09:30",
-                    "19:00"
-                ],
-                "Sun": [
-                    "09:30",
-                    "19:00"
-                ]
+                "Wed": ["09:30", "19:00"],
+                "Thu": ["09:30", "19:00"],
+                "Fri": ["09:30", "19:00"],
+                "Sat": ["09:30", "19:00"],
+                "Sun": ["09:30", "19:00"]
             }
         },
         {
@@ -1971,66 +1265,12 @@
             "phone": "-",
             "openHours": {
                 "Mon": "Closed",
-                "Tue": [
-                    [
-                        "11:00",
-                        "14:30"
-                    ],
-                    [
-                        "17:00",
-                        "21:30"
-                    ]
-                ],
-                "Wed": [
-                    [
-                        "11:00",
-                        "14:30"
-                    ],
-                    [
-                        "17:00",
-                        "21:30"
-                    ]
-                ],
-                "Thu": [
-                    [
-                        "11:00",
-                        "14:30"
-                    ],
-                    [
-                        "17:00",
-                        "21:30"
-                    ]
-                ],
-                "Fri": [
-                    [
-                        "11:00",
-                        "14:30"
-                    ],
-                    [
-                        "17:00",
-                        "21:30"
-                    ]
-                ],
-                "Sat": [
-                    [
-                        "11:00",
-                        "14:30"
-                    ],
-                    [
-                        "17:00",
-                        "21:30"
-                    ]
-                ],
-                "Sun": [
-                    [
-                        "11:00",
-                        "14:30"
-                    ],
-                    [
-                        "17:00",
-                        "21:30"
-                    ]
-                ]
+                "Tue": [["11:00", "14:30"], ["17:00", "21:30"]],
+                "Wed": [["11:00", "14:30"], ["17:00", "21:30"]],
+                "Thu": [["11:00", "14:30"], ["17:00", "21:30"]],
+                "Fri": [["11:00", "14:30"], ["17:00", "21:30"]],
+                "Sat": [["11:00", "14:30"], ["17:00", "21:30"]],
+                "Sun": [["11:00", "14:30"], ["17:00", "21:30"]]
             }
         },
         {
@@ -2039,7 +1279,40 @@
             "country": "Singapore",
             "lat": 1.307283,
             "lng": 103.855189,
-            "rating": 5,
+            "rating": 4,
+            "wait": 5,
+            "diningSpot": "Coffee Shop",
+            "cuisine": "Chinese Food",
+            "dish": "Chicken Rice",
+            "foodType": "Rice",
+            "diet": "Any",
+            "price": 2,
+            "tag": [
+                "Hidden Gem"
+            ],
+            "imgs": [
+                "https://blogger.googleusercontent.com/img/a/AVvXsEiHTnlLQclMwHreCt39fa0En98llGnddh4VSpZURrdQwbe0jw7iV8VNjQ8ZvDduYdkW-qQH1NTzIYNS3w5iFA4YlVtZRWlLw9W02d_H0--44u_J21fwXdp3fZ1ZZoPSC0ufoP0lJWupLmvTip-H53n-INzfbdooKr-x-ZItCrGhEtAmhht5uh6V7NmVLkI=w480-h640",
+                "https://blogger.googleusercontent.com/img/a/AVvXsEjsfT14pTcyQvI3kc4HJmU7TR2LqzAlD9n-sAQrDQCnxg5HPLzM0CmovrKDG4WziXJSC8HSmqmMi08-80ZrC-jLnKc6FO4wf6tsNaDuDEw77KbZWfw2kAp0gsXfjMx_59SUsYy8iYZyOqsBJOCBzvqidBF2EQCVG32dwG3BcPlVR0HWv5Ut5cvYlXkXSEk=w480-h640"
+            ],
+            "address": "638 Veerasamy Rd, Yi He Eating House, #01-101, S(200638)",
+            "phone": "-",
+            "openHours": {
+                "Mon": ["11:30", "18:00"],
+                "Tue": ["11:30", "18:00"],
+                "Wed": ["11:30", "18:00"],
+                "Thu": ["11:30", "18:00"],
+                "Fri": ["11:30", "18:00"],
+                "Sat": ["11:30", "18:00"],
+                "Sun": ["11:30", "18:00"]
+            }
+        },
+        {
+            "FoodID": "925-CHICKEN-RICE",
+            "name": "925 Chicken Rice",
+            "country": "Singapore",
+            "lat": 1.333883,
+            "lng": 103.738998,
+            "rating": 4,
             "wait": 5,
             "diningSpot": "Coffee Shop",
             "cuisine": "Chinese Food",
@@ -2048,40 +1321,19 @@
             "diet": "Any",
             "price": 2,
             "imgs": [
-                "https://blogger.googleusercontent.com/img/a/AVvXsEiHTnlLQclMwHreCt39fa0En98llGnddh4VSpZURrdQwbe0jw7iV8VNjQ8ZvDduYdkW-qQH1NTzIYNS3w5iFA4YlVtZRWlLw9W02d_H0--44u_J21fwXdp3fZ1ZZoPSC0ufoP0lJWupLmvTip-H53n-INzfbdooKr-x-ZItCrGhEtAmhht5uh6V7NmVLkI=w480-h640",
-                "https://blogger.googleusercontent.com/img/a/AVvXsEjsfT14pTcyQvI3kc4HJmU7TR2LqzAlD9n-sAQrDQCnxg5HPLzM0CmovrKDG4WziXJSC8HSmqmMi08-80ZrC-jLnKc6FO4wf6tsNaDuDEw77KbZWfw2kAp0gsXfjMx_59SUsYy8iYZyOqsBJOCBzvqidBF2EQCVG32dwG3BcPlVR0HWv5Ut5cvYlXkXSEk=w480-h640"
+                "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjueUy7gGR4QYmztqmQxIg_CZVX8_QEcQMuoZRpb2kFvA9T3uFpp_RkyUxPCpv0yqwGi_knzyuui_66irP1NlgsNOwPIpLD9wKVygbWXnFj5psFRumCJYYZtC9cYinJYrS9ZkZrXEJR955WwQuO6T6X8mw07uGXycQcAflwgwwFQYnvkg/s1600/2020-06-30_12.05.06%20-%20White%20Chicken.jpg",
+                "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh2FdUvvEvk0b0hvYGe9Yqz2s4FiacRZld-6FjqkRjRlwEw8FojdvakZkI0z7eHiz8iGv470hdYukADNi3pedkQLn8LCyFBIH51dl9guONGouQT6eG6mGIl5gshhOA0ig8liSDL0ncpJGDt1XwS9c9ie5XAYbE8dS13a89quvpRQ8O9BQ/s1600/2020-10-14_12.29.44%20-%20Roast%20Chicken.jpg"
             ],
-            "address": "638 Veerasamy Rd, Yi He Eating House, #01-101, S(200638)",
+            "address": "132 Jurong Gateway Rd, #01-273, S(600132)",
             "phone": "-",
             "openHours": {
-                "Mon": [
-                    "11:30",
-                    "18:00"
-                ],
-                "Tue": [
-                    "11:30",
-                    "18:00"
-                ],
-                "Wed": [
-                    "11:30",
-                    "18:00"
-                ],
-                "Thu": [
-                    "11:30",
-                    "18:00"
-                ],
-                "Fri": [
-                    "11:30",
-                    "18:00"
-                ],
-                "Sat": [
-                    "11:30",
-                    "18:00"
-                ],
-                "Sun": [
-                    "11:30",
-                    "18:00"
-                ]
+                "Mon": ["10:10", "20:00"],
+                "Tue": ["10:10", "20:00"],
+                "Wed": ["10:10", "20:00"],
+                "Thu": ["10:10", "20:00"],
+                "Fri": ["10:10", "20:00"],
+                "Sat": ["10:10", "20:00"],
+                "Sun": ["10:10", "20:00"]
             }
         },
         {
@@ -2090,7 +1342,7 @@
             "country": "Singapore",
             "lat": 1.345696,
             "lng": 103.713077,
-            "rating": 5,
+            "rating": 4,
             "wait": 5,
             "diningSpot": "Hawker",
             "cuisine": "Chinese Food",
@@ -2098,6 +1350,9 @@
             "foodType": "Rice",
             "diet": "Any",
             "price": 2,
+            "tag": [
+                "Hidden Gem"
+            ],
             "imgs": [
                 "https://blogger.googleusercontent.com/img/a/AVvXsEjbDGLViu61-QkCU1yINDtySdDRpB3hUXmdRa_81Ql5y52wcO2lfNG8038lBMuUQCJQgITMeJnESuZQtRF6NbnROpXDdo5aEc-m8eXKsUbjmBTD2oqLu-7iPK5DZg-bgMB3yMcnaCFdc7oOCA-v6E2uKCWt-YVTSF_VrCdZF8teJD117tRmc58Meytk-Vs",
                 "https://blogger.googleusercontent.com/img/a/AVvXsEjFC4LX8p8h6V_ttY9m37zjJjNZDbxbg_jzC48zGmWXxECebGea2eEhVhjFCgZL847MTaJzH2_-wrFgTxCczIfpBPLRfOUepJQOP3B6Ii32v0i6597oBMr8VdrtwxmzN6h6p92qh8-k10MLEt0zr4VkRQCRC2LBH0NjHXsK5SbnzLLUgQKYdjvdq3t2kOM=w480-h640"
@@ -2106,31 +1361,44 @@
             "phone": "+65 9786 7919",
             "facebook": "https://www.facebook.com/xiangfengnasilemak/",
             "openHours": {
-                "Mon": [
-                    "07:30",
-                    "14:30"
-                ],
-                "Tue": [
-                    "07:30",
-                    "14:30"
-                ],
-                "Wed": [
-                    "07:30",
-                    "14:30"
-                ],
-                "Thu": [
-                    "07:30",
-                    "14:30"
-                ],
-                "Fri": [
-                    "07:30",
-                    "14:30"
-                ],
+                "Mon": ["07:30", "14:30"],
+                "Tue": ["07:30", "14:30"],
+                "Wed": ["07:30", "14:30"],
+                "Thu": ["07:30", "14:30"],
+                "Fri": ["07:30", "14:30"],
                 "Sat": "Closed",
-                "Sun": [
-                    "07:30",
-                    "14:30"
-                ]
+                "Sun": ["07:30", "14:30"]
+            }
+        },
+        {
+            "FoodID": "YONG-CHUN-WAN-TON",
+            "name": "Yong Chun Wan Ton Noodle",
+            "country": "Singapore",
+            "lat": 1.285179,
+            "lng": 103.822293,
+            "rating": 5,
+            "wait": 10,
+            "diningSpot": "Hawker",
+            "cuisine": "Chinese Food",
+            "dish": "Wanton Noodle",
+            "foodType": "Noodle",
+            "diet": "Any",
+            "price": 2,
+            "tag": [],
+            "imgs": [
+                "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjU1UXTLXfNRa8wyDi2oENjzqBcYLcjKXApfxPqZ5iXED8wwwAHvEhptkdzu7PV80Ap-q0prvmu0bEc-vf4ZhfiWRDuNRzrd6uuUQGKORs9dvPY4r3RiCg_VIXg0YGaI7Ef1bw_brbWnV9TGpbkREvGOeyy0TCa6jUcI9SwbNXJEo-1RDHkWNsq2dH7SI/w640-h480/2026-11-18_12.05.38.jpg",
+                "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifgBGWSNlMHem3uCMNabKOImN5GnLCzSN5GeanA6lGO0L3aaJoY-vT3uzYnLLfdNZ_ApKdaeyXu3RZmWcPsXJ15Rdb2OSgquKqvOD3R100UfPleUqwmj3cE3t8BXmmdG7Nwp3w8-ly19zKsCkwTP28ZB2xr6exrNyNSLRJ_6sZgBPUIdfc3xGOJL6CO_s/s1600/2026-11-18_11.52.22.jpg"
+            ],
+            "address": "15 Bukit Merah View, #01-56, S(151115)",
+            "phone": "+65 9786 7919",
+            "openHours": {
+                "Mon": ["05:30", "12:30"],
+                "Tue": ["05:30", "12:30"],
+                "Wed": ["05:30", "12:30"],
+                "Thu": "Closed",
+                "Fri": ["05:30", "12:30"],
+                "Sat": "Closed",
+                "Sun": ["05:30", "12:30"]
             }
         },
         {
@@ -2159,30 +1427,12 @@
             "phone": "+65 8920 4175",
             "openHours": {
                 "Mon": "Closed",
-                "Tue": [
-                    "16:30",
-                    "03:00"
-                ],
-                "Wed": [
-                    "16:30",
-                    "03:00"
-                ],
-                "Thu": [
-                    "16:30",
-                    "03:00"
-                ],
-                "Fri": [
-                    "16:30",
-                    "03:00"
-                ],
-                "Sat": [
-                    "16:30",
-                    "03:00"
-                ],
-                "Sun": [
-                    "16:30",
-                    "03:00"
-                ]
+                "Tue": ["16:30", "03:00"],
+                "Wed": ["16:30", "03:00"],
+                "Thu": ["16:30", "03:00"],
+                "Fri": ["16:30", "03:00"],
+                "Sat": ["16:30", "03:00"],
+                "Sun": ["16:30", "03:00"]
             }
         }
     ]
