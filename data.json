@@ -1,110 +1,6994 @@
 
-{
-    "stalls": [
-        {
-            "FoodID": "BLANCO-PRAWN-NOODLE-HOUSE",
-            "name": "Blanco Prawn Noodle House",
-            "country": "Singapore",
-            "lat": 1.396071,
-            "lng": 103.873012,
-            "rating": 3,
-            "wait": 5,
-            "diningSpot": "Hawker",
-            "cuisine": "Chinese Food",
-            "dish": "Prawn Noodle",
-            "foodType": "Noodle",
-            "diet": "Any",
-            "price": 2,
-            "imgs": [
-                "https://blogger.googleusercontent.com/img/a/AVvXsEge-As2SnFOqXRFjT5LAuYn0TXzv7LcnrKicrRk24a1jNR5vz_djwtPHcUPNlhtrKPv7f_ruK7F2lSqVavJC_H_Hhq7HWl-g0pzRCSaTmWm1ljL2zkygozkAWiV3xe0rGpIiTRIDowUGLrYgiRWFhsnuaxz4jode-ZnRkPAnSQN6Chwlfeg9VUq5XwZnbM",
-                "https://blogger.googleusercontent.com/img/a/AVvXsEgyiznl39QNYPUZen2Y4_QJd7NF8HdenU1PsNYNodLufTt2vGmYsoAY1ZeGZLljlifXykLcR8ZPhjlX-bKKVBwinHRHMFVklX9d-xLFGOd2qxpCeHSIJPRKdp-F9jU2_1dR4yR2jkHu4gM8VxRycSa4E6FLAqDf5W50Jfn7CU9ux68VxHdROzlpzpcBQNQ"
-            ],
-            "address": "235 Jalan Kayu, S(799459)",
-            "phone": "8920 4175",
-            "website": "",
-            "facebook": "",
-            "description": "",
-            "tag": [],
-            "openHours": {
-                "Mon": ["07:00", "16:00"],
-                "Tue": "Closed",
-                "Wed": ["09:00", "21:00"],
-                "Thu": ["09:00", "21:00"],
-                "Fri": ["09:00", "21:00"],
-                "Sat": ["09:00", "21:00"],
-                "Sun": "Closed"
-            },
-            "moreInfo": ""
-        },
-        {
-            "FoodID": "CARROT-CUBES",
-            "name": "Carrot Cubes",
-            "country": "Singapore",
-            "lat": 1.375677,
-            "lng": 103.900883,
-            "rating": 4,
-            "wait": 5,
-            "diningSpot": "Coffee Shop",
-            "cuisine": "Chinese Food",
-            "dish": "Carrot Cake",
-            "foodType": "",
-            "diet": "Any",
-            "price": 2,
-            "imgs": [
-                "https://blogger.googleusercontent.com/img/a/AVvXsEgyiznl39QNYPUZen2Y4_QJd7NF8HdenU1PsNYNodLufTt2vGmYsoAY1ZeGZLljlifXykLcR8ZPhjlX-bKKVBwinHRHMFVklX9d-xLFGOd2qxpCeHSIJPRKdp-F9jU2_1dR4yR2jkHu4gM8VxRycSa4E6FLAqDf5W50Jfn7CU9ux68VxHdROzlpzpcBQNQ"
-            ],
-            "address": "475 Upper Serangoon Crescent, Rong Yuan Coffeeshop, S(531475)",
-            "phone": "9188 7670",
-            "website": "",
-            "facebook": "https://www.facebook.com/carrotcubes/",
-            "description": "",
-            "tag": [],
-            "openHours": {
-                "Mon": "Closed",
-                "Tue": ["07:00", "14:45"],
-                "Wed": ["07:00", "14:45"],
-                "Thu": ["07:00", "14:45"],
-                "Fri": ["07:00", "14:45"],
-                "Sat": ["10:30", "15:00"],
-                "Sun": ["10:30", "15:00"]
-            },
-            "moreInfo": ""
-        },
-        {
-            "FoodID": "CHEY-SUA-CARROT-CAKE",
-            "name": "Chey Sua Carrot Cake, 青山菜头粿",
-            "country": "Singapore",
-            "lat": 1.3381,
-            "lng": 103.844727,
-            "rating": 5,
-            "wait": 5,
-            "diningSpot": "Hawker",
-            "cuisine": "Chinese Food",
-            "dish": "Carrot Cake",
-            "foodType": "",
-            "diet": "Any",
-            "price": 2,
-            "imgs": [
-                "https://blogger.googleusercontent.com/img/a/AVvXsEhJKI4BR0xR85geG73Zb1JXJpKXObJVspIbKDA9hUSFuda60xiuxHUZKxp6XvSrsC_gIMs1hyInD1MpZIkMnstQgj8zzDbfRcFHMBErfWsl5YBLmAo7Ke8LE1oFGddFJnf4dg1mGDeuqv7n7p1fT3y-thoQAM8UQQgMoxqz4eeDOLRwLJy4FGKLBHMmThE=w480-h640"
-            ],
-            "address": "127 Toa Payoh Lor 1, Market & Food Centre, #02-30, S(310127)",
-            "phone": "9188 7670",
-            "website": "",
-            "facebook": "https://www.facebook.com/p/Chey-Sua-Carrot-Cake-100057385842875/",
-            "description": "",
-            "tag": [
-                "Michelin Guide"
-            ],
-            "openHours": {
-                "Mon": "Closed",
-                "Tue": "Closed",
-                "Wed": ["06:30", "13:00"],
-                "Thu": ["06:30", "13:00"],
-                "Fri": ["06:30", "13:00"],
-                "Sat": ["10:30", "15:00"],
-                "Sun": ["10:30", "15:00"]
-            },
-            "moreInfo": ""
-        }
-    ]
+<!-- =========================================================
+     SMART FOOD MAP V2.1 - BLOGGER ICON FIX
+     BLOGGER / BLOGSPOT VERSION
+
+     FEATURES:
+     - Corrected JSON loading
+     - Automatic marker rendering
+     - Marker clustering
+     - Search by name, dish, cuisine and address
+     - Country, cuisine, food type and diet filters
+     - Searchable dish multi-select
+     - Rating, price and waiting time filters
+     - Opening hours with overnight support
+     - Singapore time zone
+     - Address search and current location
+     - Distance radius
+     - Google Maps and Waze navigation
+     - Full-screen image viewer
+     - Firebase Google authentication
+     - Cloud bookmarks and collections
+     - Mobile application layout
+     - Error handling
+========================================================= -->
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+
+<div style="display:none;">
+    <img alt="Smart Food Map" src="https://blogger.googleusercontent.com/img/a/AVvXsEhM95Fg0KW2gQfwpPOsu8HWrkjkPMqA7HsaVgUhauXfKvK8WOaRlRDNDfoSuHyWshRqo_1dk-ApwXSkzafHIB851ghW4F715QpSIZ5WSg5hevqDCRhmX2C2hnRePuCzVIhSwV4ZkfBl3JrWhc-EChlDke5guEPLIEeNZBcEy1kTyYM7w514TODoMDt1dxo" />
+</div>
+
+<style>
+
+/* =========================================================
+   GENERAL
+========================================================= */
+
+#foodApp,
+#foodApp *{
+    box-sizing:border-box;
 }
+
+#foodApp{
+    --ink:#152338;
+    --muted:#708198;
+    --blue:#246bfd;
+    --border:#e1e8f2;
+    --shadow:0 18px 55px rgba(28,52,87,.09);
+
+    position:relative;
+    width:100%;
+    margin:auto;
+    padding:18px;
+    background:#f5f7fb;
+    color:var(--ink);
+    font-family:Inter,"Segoe UI",Arial,sans-serif;
+    text-align:left;
+}
+
+#foodApp button{
+    font-family:inherit;
+    cursor:pointer;
+    border:0;
+    font-weight:650;
+}
+
+#foodApp button:disabled{
+    opacity:.55;
+    cursor:wait;
+}
+
+#foodApp input:not([type="checkbox"]),
+#foodApp select{
+    width:100%;
+    min-width:0;
+    height:46px;
+    padding:0 13px;
+    border:1px solid var(--border);
+    border-radius:13px;
+    background:white;
+    color:#34445b;
+    font-family:inherit;
+    font-size:13px;
+    margin:0;
+}
+
+#foodApp input:focus,
+#foodApp select:focus{
+    outline:none;
+    border-color:#72a0ff;
+    box-shadow:0 0 0 3px #246bfd18;
+}
+
+#foodApp input[type="checkbox"]{
+    appearance:auto!important;
+    -webkit-appearance:checkbox!important;
+    display:inline-block!important;
+    position:static!important;
+    opacity:1!important;
+    width:17px!important;
+    height:17px!important;
+    margin:0!important;
+    padding:0!important;
+}
+
+#foodApp [hidden]{
+    display:none!important;
+}
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+#foodApp .header{
+    padding:28px;
+    border-radius:25px;
+    background:linear-gradient(
+        130deg,
+        #142848,
+        #1b4380,
+        #296fe2
+    );
+    color:white;
+    box-shadow:0 20px 50px #183a7333;
+}
+
+#foodApp .heroTop{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
+}
+
+#foodApp .brandBlock{
+    flex:1;
+    min-width:0;
+}
+
+#foodApp .eyebrow{
+    display:inline-block;
+    padding:7px 12px;
+    border:1px solid #ffffff33;
+    border-radius:30px;
+    font-size:11px;
+    font-weight:bold;
+    background:#ffffff16;
+    color:#dce9ff;
+    text-transform:uppercase;
+    letter-spacing:1px;
+}
+
+#foodApp .title{
+    margin-top:12px;
+    font-size:35px;
+    line-height:1.2;
+    color:white;
+    font-weight:850;
+}
+
+#foodApp .sub{
+    margin-top:8px;
+    font-size:14px;
+    color:#dce9ff;
+    line-height:1.6;
+}
+
+#foodApp .accountBar{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:10px;
+    border:1px solid #ffffff33;
+    border-radius:17px;
+    background:#ffffff18;
+}
+
+#foodApp .accountIdentity{
+    display:flex;
+    align-items:center;
+    gap:9px;
+    cursor:pointer;
+}
+
+#foodApp .accountAvatar{
+    display:grid;
+    place-items:center;
+    width:42px;
+    height:42px;
+    flex-shrink:0;
+    overflow:hidden;
+    background:#ffffff25;
+    border-radius:12px;
+    font-size:22px;
+}
+
+#foodApp .accountAvatar img{
+    width:100%!important;
+    height:100%!important;
+    object-fit:cover;
+    margin:0!important;
+}
+
+#foodApp .accountLabel{
+    font-size:10px;
+    text-transform:uppercase;
+    color:#dce9ff;
+}
+
+#foodApp .accountText{
+    max-width:200px;
+    font-size:12px;
+    overflow:hidden;
+    white-space:nowrap;
+    text-overflow:ellipsis;
+}
+
+#foodApp .primaryBtn{
+    padding:10px 15px;
+    border-radius:11px;
+    background:white;
+    color:#204b91;
+}
+
+#foodApp .signOutBtn{
+    padding:10px;
+    border-radius:10px;
+    background:#ffffff25;
+    color:white;
+}
+
+#foodApp .bookmarkToolbar{
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+    margin-top:20px;
+    padding-top:17px;
+    border-top:1px solid #ffffff33;
+}
+
+#foodApp .navPill{
+    padding:10px 15px;
+    border:1px solid #ffffff25;
+    border-radius:11px;
+    background:#ffffff15;
+    color:white;
+    font-size:12px;
+}
+
+#foodApp .navPill.active{
+    background:white;
+    color:#245ccc;
+}
+
+/* =========================================================
+   SEARCH AND FILTERS
+========================================================= */
+
+#foodApp .filterBox{
+    margin-top:18px;
+    padding:18px;
+    border:1px solid #e7edf5;
+    border-radius:23px;
+    background:white;
+    box-shadow:var(--shadow);
+}
+
+#foodApp .filterArea,
+#foodApp .locationArea{
+    padding:17px;
+    border-radius:17px;
+    background:#f5f8fd;
+    border:1px solid #e9eff7;
+}
+
+#foodApp .locationArea{
+    margin-top:13px;
+}
+
+#foodApp .filterTitle{
+    font-size:18px;
+    font-weight:800;
+    margin-bottom:5px;
+}
+
+#foodApp .sectionHint{
+    font-size:12px;
+    color:var(--muted);
+    margin-bottom:12px;
+}
+
+#foodApp .filterGrid{
+    display:grid;
+    grid-template-columns:repeat(
+        auto-fit,
+        minmax(150px,1fr)
+    );
+    gap:10px;
+    margin-top:12px;
+}
+
+#foodApp #search{
+    height:50px;
+    font-size:14px;
+}
+
+#foodApp .tags{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin-top:15px;
+}
+
+#foodApp .tags label{
+    display:inline-flex!important;
+    align-items:center;
+    gap:6px;
+    padding:8px 11px;
+    border:1px solid #dce6f4;
+    border-radius:30px;
+    background:white;
+    color:#34516e;
+    cursor:pointer;
+    font-size:12px;
+}
+
+#foodApp .tags label:has(input:checked){
+    background:#246bfd;
+    color:white;
+    border-color:#246bfd;
+}
+
+#foodApp .tagIcon{
+    width:18px!important;
+    height:18px!important;
+    object-fit:contain;
+    border-radius:50%;
+    margin:0!important;
+}
+
+#foodApp .filterActions{
+    display:flex;
+    align-items:center;
+    justify-content:flex-end;
+    gap:8px;
+    margin-top:12px;
+}
+
+#foodApp .resetBtn{
+    padding:10px 15px;
+    border-radius:10px;
+    background:#e8eef7;
+    color:#476078;
+    font-size:12px;
+}
+
+/* =========================================================
+   DISH MULTI-SELECT
+========================================================= */
+
+#foodApp .multiSelect{
+    position:relative;
+    min-width:0;
+}
+
+#foodApp .multiSelectBtn{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    width:100%;
+    height:46px;
+    padding:0 12px;
+    border:1px solid var(--border);
+    border-radius:13px;
+    background:white;
+    color:#34445b;
+    font-weight:400;
+    font-size:13px;
+}
+
+#foodApp .multiSelectBtn.hasSelection{
+    color:#1565c0;
+    background:#edf4ff;
+    font-weight:bold;
+}
+
+#foodApp .multiSelectPanel{
+    position:absolute;
+    top:52px;
+    left:0;
+    z-index:10000;
+    display:none;
+    width:max-content;
+    min-width:100%;
+    max-width:300px;
+    max-height:310px;
+    overflow:auto;
+    padding:10px;
+    background:white;
+    border:1px solid var(--border);
+    border-radius:13px;
+    box-shadow:0 10px 30px #0003;
+}
+
+#foodApp .multiSelect.open .multiSelectPanel{
+    display:block;
+}
+
+#foodApp .dishSearch{
+    margin-bottom:8px!important;
+}
+
+#foodApp .dishOption{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    padding:9px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:12px;
+}
+
+#foodApp .dishOption:hover{
+    background:#edf4ff;
+}
+
+/* =========================================================
+   RATING DROPDOWN
+========================================================= */
+
+#foodApp .ratingDropdown{
+    position:relative;
+}
+
+#foodApp .ratingDropdownButton{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    width:100%;
+    height:46px;
+    padding:0 12px;
+    border:1px solid var(--border);
+    border-radius:13px;
+    background:white;
+    color:#34445b;
+    font-size:13px;
+    font-weight:400;
+}
+
+#foodApp .ratingDropdownMenu{
+    display:none;
+    position:absolute;
+    left:0;
+    top:52px;
+    min-width:100%;
+    width:max-content;
+    max-width:280px;
+    padding:6px;
+    border:1px solid var(--border);
+    border-radius:13px;
+    background:white;
+    box-shadow:0 10px 30px #0002;
+    z-index:10001;
+}
+
+#foodApp .ratingDropdown.open .ratingDropdownMenu{
+    display:block;
+}
+
+#foodApp .ratingOption{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    width:100%;
+    padding:11px;
+    border-radius:8px;
+    background:white;
+    color:#34445b;
+    font-size:12px;
+    font-weight:400;
+    text-align:left;
+}
+
+#foodApp .ratingOption:hover,
+#foodApp .ratingOption.active{
+    background:#edf4ff;
+    color:#245ccc;
+}
+
+#foodApp .ratingOptionLabel,
+#foodApp .ratingSelectedLabel{
+    display:flex;
+    align-items:center;
+    gap:6px;
+}
+
+/* =========================================================
+   LOCATION SEARCH
+========================================================= */
+
+#foodApp .addressSearchBox{
+    position:relative;
+}
+
+#foodApp .addressSuggestions{
+    display:none;
+    margin-top:7px;
+    max-height:240px;
+    overflow:auto;
+    border:1px solid var(--border);
+    border-radius:12px;
+    background:white;
+}
+
+#foodApp .addressSuggestion{
+    padding:12px;
+    border-bottom:1px solid #eee;
+    font-size:12px;
+    cursor:pointer;
+}
+
+#foodApp .addressSuggestion:hover{
+    background:#edf4ff;
+}
+
+#foodApp .locationButtons{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-top:10px;
+}
+
+#foodApp .locationBtn{
+    flex:1;
+    height:45px;
+    padding:0 10px;
+    border-radius:12px;
+    color:white;
+    font-size:12px;
+}
+
+#foodApp .searchAddressBtn{
+    background:#10a878;
+}
+
+#foodApp .currentLocationBtn{
+    background:#246bfd;
+}
+
+#foodApp .clearLocationBtn{
+    background:#e7edf5;
+    color:#40566f;
+}
+
+#foodApp #radiusContainer{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin-top:12px;
+}
+
+#foodApp #radiusContainer label{
+    white-space:nowrap;
+    font-size:12px;
+    font-weight:bold;
+}
+
+/* =========================================================
+   MAP
+========================================================= */
+
+#foodApp .mapWrap{
+    position:relative;
+    margin-top:18px;
+    padding:8px;
+    background:white;
+    border:1px solid #e7edf5;
+    border-radius:23px;
+    box-shadow:var(--shadow);
+}
+
+#foodApp #map{
+    width:100%;
+    height:72vh;
+    min-height:480px;
+    border-radius:16px;
+    z-index:1;
+}
+
+#foodApp .leaflet-container img,
+#foodApp .leaflet-marker-icon,
+#foodApp .leaflet-tile{
+    max-width:none!important;
+    max-height:none!important;
+    padding:0!important;
+    margin:0!important;
+    border:0!important;
+    box-shadow:none!important;
+}
+
+#foodApp .markerCountControl{
+    padding:10px 13px;
+    border-radius:11px;
+    background:white;
+    color:#23436f;
+    box-shadow:0 4px 15px #0002;
+    font-size:13px;
+    font-weight:bold;
+}
+
+#foodApp .foodMapAction button{
+    display:grid;
+    place-items:center;
+    width:36px;
+    height:36px;
+    padding:0;
+    border-radius:4px;
+    background:white;
+    color:#23436f;
+    font-size:21px;
+}
+
+#foodApp .foodMapAction button:hover{
+    background:#edf4ff;
+}
+
+#foodApp .userLocationDot{
+    width:24px;
+    height:24px;
+    background:#ef3333;
+    border:4px solid white;
+    border-radius:50%;
+    box-shadow:0 0 15px #f003;
+}
+
+#foodApp .mapError{
+    display:none;
+    position:absolute;
+    top:15px;
+    left:50%;
+    transform:translateX(-50%);
+    z-index:500;
+    width:calc(100% - 120px);
+    max-width:480px;
+    padding:12px;
+    border:1px solid #ffc7c7;
+    border-radius:12px;
+    background:#fff3f3;
+    color:#a32222;
+    font-size:12px;
+    box-shadow:0 4px 16px #0002;
+}
+
+#foodApp.mapFullscreen{
+    position:fixed!important;
+    inset:0!important;
+    width:100vw!important;
+    height:100dvh!important;
+    padding:0!important;
+    z-index:2147483000!important;
+    overflow:hidden;
+}
+
+#foodApp.mapFullscreen .header,
+#foodApp.mapFullscreen .filterBox{
+    display:none;
+}
+
+#foodApp.mapFullscreen .mapWrap{
+    width:100%;
+    height:100%;
+    margin:0;
+    padding:0;
+    border:0;
+    border-radius:0;
+}
+
+#foodApp.mapFullscreen #map{
+    height:100%;
+    min-height:0;
+    border-radius:0;
+}
+
+/* =========================================================
+   FOOD PREVIEW
+========================================================= */
+
+#foodApp #preview{
+    display:none;
+    position:absolute;
+    top:18px;
+    right:18px;
+    z-index:1000;
+    width:410px;
+    max-width:calc(100% - 36px);
+    max-height:90%;
+    overflow:auto;
+    border-radius:23px;
+    background:white;
+    box-shadow:0 20px 55px #0004;
+}
+
+#foodApp #previewClose{
+    position:absolute;
+    top:12px;
+    right:12px;
+    z-index:20;
+    width:38px;
+    height:38px;
+    border-radius:50%;
+    background:#111b;
+    color:white;
+    font-size:17px;
+}
+
+#foodApp .previewImage{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    position:relative;
+    width:100%;
+    height:260px;
+    overflow:hidden;
+    background:#eef3fa;
+}
+
+#foodApp .previewImage img{
+    display:block!important;
+    width:100%!important;
+    height:100%!important;
+    max-width:none!important;
+    max-height:none!important;
+    object-fit:contain!important;
+    margin:0!important;
+    padding:0!important;
+    border:0!important;
+    background:white;
+    cursor:zoom-in;
+}
+
+#foodApp .imageFallback{
+    font-size:65px;
+}
+
+#foodApp .arrow{
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    width:42px;
+    height:42px;
+    border-radius:50%;
+    background:#0009;
+    color:white;
+    font-size:24px;
+    z-index:5;
+}
+
+#foodApp .prev{
+    left:10px;
+}
+
+#foodApp .next{
+    right:10px;
+}
+
+#foodApp .counter{
+    position:absolute;
+    bottom:10px;
+    left:50%;
+    transform:translateX(-50%);
+    padding:5px 12px;
+    border-radius:20px;
+    background:#000b;
+    color:white;
+    font-size:12px;
+}
+
+#foodApp .previewBody{
+    padding:18px;
+}
+
+#foodApp .previewBody h2{
+    color:#18365e;
+    font-size:21px;
+    line-height:1.4;
+    margin:10px 0 14px;
+}
+
+#foodApp .bookmarkBtn{
+    width:100%;
+    min-height:44px;
+    padding:10px;
+    margin-bottom:10px;
+    border:1px solid #ffd6de;
+    border-radius:12px;
+    background:#fff3f5;
+    color:#d4465f;
+    font-size:13px;
+}
+
+#foodApp .bookmarkBtn.saved{
+    background:#ef4967;
+    color:white;
+}
+
+#foodApp .info,
+#foodApp .categoryCard,
+#foodApp .openHours{
+    margin-bottom:9px;
+    padding:11px;
+    border:1px solid #edf1f7;
+    border-radius:12px;
+    background:#f7faff;
+    color:#34445b;
+    font-size:13px;
+    line-height:1.6;
+}
+
+#foodApp .categoryCard{
+    padding:0;
+    overflow:hidden;
+}
+
+#foodApp .categoryCard summary{
+    padding:11px;
+    cursor:pointer;
+    font-weight:700;
+}
+
+#foodApp .categoryContent{
+    padding:0 11px 12px;
+}
+
+#foodApp .gps-link{
+    color:#1565c0;
+    text-decoration:underline;
+    cursor:pointer;
+}
+
+#foodApp .linkCard{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    text-decoration:none;
+    color:#245ccc;
+    font-weight:bold;
+}
+
+#foodApp .openNow{
+    color:#00a651;
+    font-weight:bold;
+}
+
+#foodApp .closed{
+    color:#d32f2f;
+    font-weight:bold;
+}
+
+#foodApp .hoursUnknown{
+    color:#8590a0;
+    font-weight:bold;
+}
+
+#foodApp .previewTags{
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px;
+    margin:13px 0;
+}
+
+#foodApp .previewTag{
+    padding:6px 10px;
+    border-radius:30px;
+    background:#edf3ff;
+    color:#245ccc;
+    font-size:11px;
+}
+
+#foodApp .moreInfoBtn{
+    display:block;
+    padding:12px;
+    border-radius:11px;
+    background:#246bfd;
+    color:white;
+    text-decoration:none;
+    text-align:center;
+    font-weight:bold;
+}
+
+#foodApp .reportBtn{
+    display:block;
+    width:100%;
+    margin-top:13px;
+    padding:10px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    background:white;
+    color:#777;
+    font-size:12px;
+}
+
+#foodApp .gps-menu{
+    position:fixed;
+    min-width:210px;
+    z-index:1000008;
+    overflow:hidden;
+    border-radius:12px;
+    background:white;
+    box-shadow:0 8px 25px #0004;
+}
+
+#foodApp .gps-menu button{
+    display:block;
+    width:100%;
+    padding:13px;
+    background:white;
+    text-align:left;
+    font-size:13px;
+}
+
+#foodApp .gps-menu button:hover{
+    background:#edf4ff;
+}
+
+/* =========================================================
+   IMAGE VIEWER
+========================================================= */
+
+#foodApp #imageViewer{
+    display:none;
+    position:fixed;
+    inset:0;
+    z-index:1000010;
+    align-items:center;
+    justify-content:center;
+    background:rgba(0,0,0,.96);
+}
+
+#foodApp #viewerImg{
+    width:auto!important;
+    height:auto!important;
+    max-width:94vw!important;
+    max-height:90dvh!important;
+    object-fit:contain;
+}
+
+#foodApp #viewerClose{
+    position:absolute;
+    top:20px;
+    right:20px;
+    z-index:10;
+    width:46px;
+    height:46px;
+    border-radius:50%;
+    background:white;
+    font-size:20px;
+}
+
+#foodApp .viewerArrow{
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    width:48px;
+    height:48px;
+    border-radius:50%;
+    background:#ffffff25;
+    color:white;
+    font-size:26px;
+}
+
+#foodApp #viewerCounter{
+    position:absolute;
+    bottom:20px;
+    left:50%;
+    transform:translateX(-50%);
+    color:white;
+    font-size:14px;
+}
+
+/* =========================================================
+   SAVED FOOD
+========================================================= */
+
+#foodApp #bookmarkListView{
+    display:none;
+    margin-top:18px;
+    padding:22px;
+    background:white;
+    border:1px solid #e7edf5;
+    border-radius:23px;
+    box-shadow:var(--shadow);
+}
+
+#foodApp .savedHeader{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    margin-bottom:15px;
+}
+
+#foodApp .savedTitle{
+    margin:0;
+    color:#172d49;
+    font-size:25px;
+    font-weight:850;
+}
+
+#foodApp .savedSubtitle{
+    margin-top:5px;
+    color:var(--muted);
+    font-size:12px;
+}
+
+#foodApp .savedMapShortcut{
+    padding:11px 13px;
+    border-radius:11px;
+    background:#edf3ff;
+    color:#245ccc;
+    white-space:nowrap;
+}
+
+#foodApp .collectionBar{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    overflow:auto;
+    margin:12px 0 18px;
+    padding:4px 0;
+}
+
+#foodApp .collectionChip{
+    padding:10px 13px;
+    border:1px solid #e1e8f2;
+    border-radius:30px;
+    background:#f5f8fd;
+    color:#40566f;
+    white-space:nowrap;
+    font-size:12px;
+}
+
+#foodApp .collectionChip.active{
+    background:#246bfd;
+    color:white;
+    border-color:#246bfd;
+}
+
+#foodApp .newCollectionBtn{
+    padding:10px 13px;
+    border:1px dashed #91ace3;
+    border-radius:30px;
+    background:#edf3ff;
+    color:#245ccc;
+    white-space:nowrap;
+}
+
+#foodApp .savedGrid{
+    display:grid;
+    grid-template-columns:repeat(
+        auto-fill,
+        minmax(230px,1fr)
+    );
+    gap:15px;
+}
+
+#foodApp .savedCard{
+    overflow:hidden;
+    border:1px solid #e1e8f2;
+    border-radius:17px;
+    background:white;
+    cursor:pointer;
+    transition:.18s;
+}
+
+#foodApp .savedCard:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 25px #0001;
+}
+
+#foodApp .savedCardImage{
+    position:relative;
+    display:grid;
+    place-items:center;
+    height:160px;
+    overflow:hidden;
+    background:#edf3ff;
+    font-size:40px;
+}
+
+#foodApp .savedCardImage img{
+    display:block!important;
+    width:100%!important;
+    height:100%!important;
+    max-width:none!important;
+    object-fit:cover!important;
+    margin:0!important;
+    padding:0!important;
+    border:0!important;
+}
+
+#foodApp .savedCardRemove{
+    position:absolute;
+    top:9px;
+    right:9px;
+    z-index:2;
+    width:36px;
+    height:36px;
+    border-radius:11px;
+    background:white;
+    color:#ef4967;
+    font-size:20px;
+}
+
+#foodApp .savedCardBody{
+    padding:14px;
+}
+
+#foodApp .savedStallName{
+    font-size:16px;
+    font-weight:800;
+    color:#1a304d;
+}
+
+#foodApp .savedAddress,
+#foodApp .savedMeta,
+#foodApp .savedDescription{
+    margin-top:6px;
+    font-size:12px;
+    line-height:1.5;
+    color:#64758b;
+}
+
+#foodApp .savedDishName{
+    margin-top:7px;
+    color:#245ccc;
+    font-size:12px;
+    font-weight:bold;
+}
+
+#foodApp .emptySaved{
+    grid-column:1/-1;
+    padding:45px 15px;
+    border:1px dashed #dbe4f0;
+    border-radius:17px;
+    text-align:center;
+    color:#60758a;
+    font-size:13px;
+}
+
+/* =========================================================
+   COLLECTION DIALOGS
+========================================================= */
+
+#foodApp .modalBackdrop{
+    display:none;
+    position:fixed;
+    inset:0;
+    z-index:1000005;
+    align-items:center;
+    justify-content:center;
+    padding:15px;
+    background:#0f1d3288;
+}
+
+#foodApp .modalBackdrop.open{
+    display:flex;
+}
+
+#foodApp .modal{
+    width:min(440px,100%);
+    max-height:85dvh;
+    overflow:auto;
+    padding:20px;
+    border-radius:21px;
+    background:white;
+    box-shadow:0 20px 60px #0004;
+}
+
+#foodApp .modalHeader{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+#foodApp .modalHeader h3{
+    margin:0;
+    font-size:20px;
+    color:#172d49;
+}
+
+#foodApp .modalClose{
+    width:35px;
+    height:35px;
+    border-radius:10px;
+    background:#edf1f7;
+    color:#40566f;
+}
+
+#foodApp .collectionChoice{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    padding:12px;
+    margin:7px 0;
+    border:1px solid #e1e8f2;
+    border-radius:12px;
+    background:#f7faff;
+    cursor:pointer;
+    font-size:13px;
+}
+
+#foodApp .collectionChoice:has(input:checked){
+    border-color:#7ca6ff;
+    background:#edf4ff;
+}
+
+#foodApp .modalActions{
+    display:flex;
+    gap:8px;
+    margin-top:15px;
+}
+
+#foodApp .modalActions button{
+    flex:1;
+    padding:12px;
+    border-radius:11px;
+    font-size:12px;
+}
+
+#foodApp .saveBtn{
+    background:#246bfd;
+    color:white;
+}
+
+#foodApp .cancelBtn{
+    background:#edf1f7;
+    color:#40566f;
+}
+
+#foodApp .collectionCreateRow{
+    display:flex;
+    gap:7px;
+    margin-top:12px;
+}
+
+#foodApp .collectionCreateRow input{
+    flex:1;
+}
+
+#foodApp .collectionCreateRow button{
+    padding:0 13px;
+    background:#edf3ff;
+    color:#245ccc;
+    border-radius:10px;
+}
+
+#foodApp .managerRow{
+    display:grid;
+    grid-template-columns:minmax(0,1fr) auto auto;
+    align-items:center;
+    gap:7px;
+    padding:10px 0;
+    border-bottom:1px solid #edf1f7;
+    font-size:12px;
+}
+
+#foodApp .managerRow button{
+    padding:8px;
+    border-radius:8px;
+    background:#edf1f7;
+    color:#40566f;
+    font-size:11px;
+}
+
+#foodApp .managerRow .deleteBtn{
+    background:#df5260;
+    color:white;
+}
+
+/* =========================================================
+   TOAST
+========================================================= */
+
+#foodApp .foodToast{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    z-index:1000012;
+    max-width:90vw;
+    padding:13px 17px;
+    border-radius:12px;
+    background:#183454;
+    color:white;
+    font-size:13px;
+    box-shadow:0 8px 30px #0003;
+    opacity:0;
+    transform:translateY(10px);
+    transition:.2s;
+    pointer-events:none;
+}
+
+#foodApp .foodToast.visible{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+#foodApp .mobileOnly,
+#foodApp .mobileNav,
+#foodApp .mobileFilterBackdrop{
+    display:none;
+}
+
+@media(max-width:850px){
+
+    #foodApp .heroTop{
+        flex-wrap:wrap;
+    }
+
+}
+
+@media(max-width:700px){
+
+    #foodApp{
+        padding:0;
+        width:100%;
+        min-height:100dvh;
+    }
+
+    #foodApp .header{
+        padding:10px;
+        border-radius:0;
+    }
+
+    #foodApp .heroTop{
+        flex-wrap:nowrap;
+        gap:6px;
+    }
+
+    #foodApp .eyebrow,
+    #foodApp .sub,
+    #foodApp .accountCopy,
+    #foodApp .bookmarkToolbar{
+        display:none!important;
+    }
+
+    #foodApp .title{
+        margin:0;
+        font-size:19px;
+        white-space:nowrap;
+    }
+
+    #foodApp .accountBar{
+        gap:5px;
+        padding:4px;
+    }
+
+    #foodApp .accountAvatar{
+        width:32px;
+        height:32px;
+        font-size:18px;
+    }
+
+    #foodApp .primaryBtn,
+    #foodApp .signOutBtn{
+        padding:8px;
+        font-size:10px;
+    }
+
+    #foodApp .mapWrap{
+        height:calc(100dvh - 65px);
+        margin:0;
+        padding:0;
+        border:0;
+        border-radius:0;
+    }
+
+    #foodApp #map{
+        width:100%;
+        height:100%;
+        min-height:0;
+        border-radius:0;
+    }
+
+    #foodApp .leaflet-bottom{
+        bottom:76px;
+    }
+
+    #foodApp .filterBox{
+        display:none;
+        position:fixed;
+        left:0;
+        right:0;
+        bottom:0;
+        z-index:1000001;
+        max-height:85dvh;
+        overflow:auto;
+        margin:0;
+        padding:48px 10px 90px;
+        border-radius:23px 23px 0 0;
+    }
+
+    #foodApp.mobileFiltersOpen .filterBox{
+        display:block!important;
+    }
+
+    #foodApp.mobileFiltersOpen .mobileFilterBackdrop{
+        display:block;
+        position:fixed;
+        inset:0;
+        background:#09182f77;
+        z-index:1000000;
+    }
+
+    #foodApp .mobileOnly{
+        display:block;
+    }
+
+    #foodApp .mobileFilterClose{
+        position:absolute;
+        top:9px;
+        right:12px;
+        width:35px;
+        height:35px;
+        border-radius:50%;
+        background:#edf1f7;
+        color:#40566f;
+    }
+
+    #foodApp .filterGrid{
+        grid-template-columns:repeat(2,minmax(0,1fr));
+        gap:8px;
+    }
+
+    #foodApp .filterArea,
+    #foodApp .locationArea{
+        padding:12px;
+    }
+
+    #foodApp .sectionHint{
+        display:none;
+    }
+
+    #foodApp .tags{
+        flex-wrap:nowrap;
+        overflow:auto;
+        padding-bottom:6px;
+    }
+
+    #foodApp .tags label{
+        white-space:nowrap;
+        flex-shrink:0;
+    }
+
+    #foodApp .locationButtons{
+        display:grid;
+        grid-template-columns:1fr 1fr;
+        gap:7px;
+    }
+
+    #foodApp .clearLocationBtn{
+        grid-column:1/-1;
+    }
+
+    #foodApp .mobileNav{
+        position:fixed;
+        bottom:calc(8px + env(safe-area-inset-bottom));
+        left:9px;
+        right:9px;
+        z-index:1000003;
+        display:grid;
+        grid-template-columns:repeat(4,minmax(0,1fr));
+        gap:4px;
+        padding:6px;
+        border:1px solid #e1e8f2;
+        border-radius:17px;
+        background:#fffffff5;
+        box-shadow:0 10px 35px #0003;
+    }
+
+    #foodApp .mobileNav button{
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        justify-content:center;
+        gap:4px;
+        min-height:49px;
+        border-radius:12px;
+        background:transparent;
+        color:#60758a;
+        font-size:10px;
+    }
+
+    #foodApp .mobileNav button.active{
+        background:#edf3ff;
+        color:#245ccc;
+    }
+
+    #foodApp .mobileNavIcon{
+        font-size:21px;
+        line-height:1;
+    }
+
+    #foodApp #preview{
+        position:fixed;
+        top:auto;
+        bottom:0;
+        left:6px;
+        right:6px;
+        width:auto;
+        max-width:none;
+        max-height:88dvh;
+        padding-bottom:78px;
+        border-radius:22px 22px 0 0;
+        z-index:999999;
+    }
+
+    #foodApp .previewImage{
+        height:210px;
+    }
+
+    #foodApp .previewBody{
+        padding:13px;
+    }
+
+    #foodApp #bookmarkListView{
+        position:fixed;
+        inset:60px 0 0;
+        z-index:999998;
+        margin:0;
+        padding:12px 10px 90px;
+        overflow:auto;
+        border:0;
+        border-radius:0;
+    }
+
+    #foodApp .savedTitle{
+        font-size:20px;
+    }
+
+    #foodApp .savedGrid{
+        grid-template-columns:1fr;
+        gap:10px;
+    }
+
+    #foodApp .savedCard{
+        display:grid;
+        grid-template-columns:110px minmax(0,1fr);
+    }
+
+    #foodApp .savedCardImage{
+        height:100%;
+        min-height:115px;
+    }
+
+    #foodApp .savedCardBody{
+        padding:11px;
+    }
+
+    #foodApp .savedStallName{
+        font-size:14px;
+    }
+
+    #foodApp .foodToast{
+        left:12px;
+        right:12px;
+        bottom:82px;
+        text-align:center;
+    }
+
+    #foodApp .multiSelectPanel,
+    #foodApp .ratingDropdownMenu{
+        width:100%;
+        min-width:0;
+        max-width:100%;
+    }
+
+    #foodApp.mapFullscreen .header{
+        display:block;
+    }
+
+    #foodApp.mapFullscreen .mapWrap{
+        height:calc(100dvh - 60px);
+    }
+}
+
+</style>
+
+<!-- =========================================================
+     APPLICATION HTML
+========================================================= -->
+
+<div id="foodApp">
+
+    <div class="header">
+
+        <div class="heroTop">
+
+            <div class="brandBlock">
+
+                <div class="eyebrow">
+                    📍 Singapore Food Discovery
+                </div>
+
+                <div class="title">
+                    🍜 Smart Food Map
+                </div>
+
+                <div class="sub">
+                    Never wonder what to eat again.
+                    Discover great food near you,
+                    save your favourites, and explore
+                    Singapore one delicious stop at a time.
+                </div>
+
+            </div>
+
+            <div class="accountBar">
+
+                <div class="accountIdentity"
+                     id="accountAccessButton"
+                     role="button"
+                     tabindex="0">
+
+                    <span class="accountAvatar"
+                          id="accountAvatar">♡</span>
+
+                    <div class="accountCopy">
+                        <div class="accountLabel">
+                            Your food collection
+                        </div>
+                        <div class="accountText"
+                             id="accountText">
+                            Sign in to save favourites
+                        </div>
+                    </div>
+
+                </div>
+
+                <button class="primaryBtn"
+                        id="signInBtn"
+                        onclick="signInWithGoogle()"
+                        type="button">
+                    Google
+                </button>
+
+                <button class="signOutBtn"
+                        id="signOutBtn"
+                        onclick="signOutUser()"
+                        type="button"
+                        hidden>
+                    Sign out
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="bookmarkToolbar"
+             id="bookmarkToolbar"
+             hidden>
+
+            <button class="navPill active"
+                    id="navAllFoodBtn"
+                    onclick="showAllFood()">
+                🧭 Explore all
+            </button>
+
+            <button class="navPill"
+                    id="navSavedListBtn"
+                    onclick="showBookmarksList()">
+                ♥ Saved list
+                (<span id="savedListCount">0</span>)
+            </button>
+
+            <button class="navPill"
+                    id="navSavedMapBtn"
+                    onclick="showBookmarksMap()">
+                📍 Saved map
+                (<span id="savedMapCount">0</span>)
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- SEARCH AND FILTER -->
+
+    <div class="mobileFilterBackdrop"
+         onclick="closeMobileFilters()"></div>
+
+    <div class="filterBox" id="filterBox">
+
+        <button class="mobileOnly mobileFilterClose"
+                onclick="closeMobileFilters()">
+            ✕
+        </button>
+
+        <div class="filterArea">
+
+            <div class="filterTitle">
+                🔎 Search &amp; Filter
+            </div>
+
+            <div class="sectionHint">
+                Find exactly what you are craving.
+            </div>
+
+            <input id="search"
+                   type="search"
+                   placeholder="Search food stall, dish or address..." />
+
+            <div class="filterGrid">
+
+                <select id="foodType">
+                    <option value="">Food Type</option>
+                </select>
+
+                <select id="country">
+                    <option value="">Country</option>
+                </select>
+
+                <select id="cuisine">
+                    <option value="">Cuisine</option>
+                </select>
+
+                <div class="multiSelect" id="dishFilter">
+
+                    <button class="multiSelectBtn"
+                            id="dishButton"
+                            type="button">
+                        🍜 Dish <span>▼</span>
+                    </button>
+
+                    <div class="multiSelectPanel">
+
+                        <input id="dishSearch"
+                               class="dishSearch"
+                               placeholder="Search dish..."
+                               type="text" />
+
+                        <div id="dishOptions"></div>
+
+                    </div>
+
+                </div>
+
+                <select id="diet">
+                    <option value="">Diet</option>
+                </select>
+
+                <select id="diningSpot">
+                    <option value="">Dining Spot</option>
+                </select>
+
+                <div class="ratingDropdown"
+                     id="ratingDropdown">
+
+                    <button class="ratingDropdownButton"
+                            id="ratingDropdownButton"
+                            onclick="toggleRatingDropdown()">
+
+                        <span class="ratingSelectedLabel"
+                              id="ratingSelectedLabel">
+                            Rating
+                        </span>
+
+                        <span>⌄</span>
+
+                    </button>
+
+                    <div class="ratingDropdownMenu"
+                         id="ratingDropdownMenu">
+                    </div>
+
+                    <input id="rating"
+                           type="hidden"
+                           value="0" />
+
+                </div>
+
+                <select id="wait">
+                    <option value="999">Waiting Time</option>
+                    <option value="5">≤5 min</option>
+                    <option value="10">≤10 min</option>
+                    <option value="20">≤20 min</option>
+                </select>
+
+                <select id="priceFilter">
+                    <option value="">All Prices</option>
+                    <option value="1">$</option>
+                    <option value="2">$$</option>
+                    <option value="3">$$$</option>
+                </select>
+
+                <select id="availability">
+                    <option value="">Availability</option>
+                    <option value="OpenNow">🟢 Open Now</option>
+                    <option value="Closed">🔴 Closed</option>
+                    <option value="OpenAt">🕒 Open At...</option>
+                </select>
+
+                <select id="openDay" hidden>
+                    <option value="Mon">Monday</option>
+                    <option value="Tue">Tuesday</option>
+                    <option value="Wed">Wednesday</option>
+                    <option value="Thu">Thursday</option>
+                    <option value="Fri">Friday</option>
+                    <option value="Sat">Saturday</option>
+                    <option value="Sun">Sunday</option>
+                </select>
+
+                <input id="openTime"
+                       type="time"
+                       hidden />
+
+            </div>
+
+            <div class="tags" id="tagOptions">
+
+                <label>
+                    <input class="tagFilter"
+                           type="checkbox"
+                           value="Michelin Guide" />
+
+                    <img class="tagIcon"
+                         alt="Michelin"
+                         src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbANMrdDA3GcF926I2kZ695qHwhKA8fT86Ig7VsN4Jpg&amp;s=10" />
+
+                    <span>Michelin Guide</span>
+                </label>
+
+                <label>
+                    <input class="tagFilter"
+                           type="checkbox"
+                           value="Budget" />
+                    💰 <span>Budget</span>
+                </label>
+
+                <label>
+                    <input class="tagFilter"
+                           type="checkbox"
+                           value="Hidden Gem" />
+                    ✨ <span>Hidden Gem</span>
+                </label>
+
+                <label>
+                    <input class="tagFilter"
+                           type="checkbox"
+                           value="Local Favourite" />
+                    ❤️ <span>Favourite</span>
+                </label>
+
+                <label>
+                    <input class="tagFilter"
+                           type="checkbox"
+                           value="Breakfast" />
+                    ☀️ <span>Breakfast</span>
+                </label>
+
+                <label>
+                    <input class="tagFilter"
+                           type="checkbox"
+                           value="Dinner" />
+                    🌙 <span>Dinner</span>
+                </label>
+
+                <label>
+                    <input class="tagFilter"
+                           type="checkbox"
+                           value="Supper" />
+                    🌕 <span>Supper</span>
+                </label>
+
+            </div>
+
+            <div class="filterActions">
+
+                <button class="resetBtn"
+                        onclick="resetFilters()">
+                    Reset Filters
+                </button>
+
+                <button class="resetBtn mobileOnly"
+                        onclick="closeMobileFilters()">
+                    Show Results
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- LOCATION -->
+
+        <div class="locationArea">
+
+            <div class="filterTitle">
+                📍 Find Food Near
+            </div>
+
+            <div class="sectionHint">
+                Search an address or use your current location.
+            </div>
+
+            <div class="addressSearchBox">
+
+                <input id="addressSearch"
+                       autocomplete="off"
+                       type="text"
+                       placeholder="Search address or postal code..." />
+
+                <div class="addressSuggestions"
+                     id="addressSuggestions">
+                </div>
+
+            </div>
+
+            <div class="locationButtons">
+
+                <button class="locationBtn searchAddressBtn"
+                        onclick="searchAddress()">
+                    🔎 Search Address
+                </button>
+
+                <button class="locationBtn currentLocationBtn"
+                        onclick="useLocation()">
+                    📍 Current Location
+                </button>
+
+                <button class="locationBtn clearLocationBtn"
+                        onclick="clearLocation()">
+                    Clear Location
+                </button>
+
+            </div>
+
+            <div id="radiusContainer" hidden>
+
+                <label>Within:</label>
+
+                <select id="radius">
+                    <option value="0">Any Distance</option>
+                    <option value="500">500 m</option>
+                    <option value="1000">1 km</option>
+                    <option value="2000">2 km</option>
+                    <option value="5000">5 km</option>
+                    <option value="10000">10 km</option>
+                </select>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- SAVED FOOD LIST -->
+
+    <div id="bookmarkListView">
+
+        <div class="savedHeader">
+
+            <div>
+                <h2 class="savedTitle">
+                    ♥ My saved food
+                </h2>
+                <div class="savedSubtitle"
+                     id="savedCollectionSummary">
+                </div>
+            </div>
+
+            <button class="savedMapShortcut"
+                    onclick="showBookmarksMap()">
+                📍 View on map
+            </button>
+
+        </div>
+
+        <input id="collectionSearchInput"
+               placeholder="Search collections..."
+               type="search" />
+
+        <div class="collectionBar"
+             id="collectionBar"></div>
+
+        <div class="savedGrid"
+             id="savedGrid"></div>
+
+    </div>
+
+    <!-- MAP -->
+
+    <div class="mapWrap" id="mapWrap">
+
+        <div id="map"></div>
+
+        <div class="mapError"
+             id="mapError"></div>
+
+        <div id="preview">
+
+            <button id="previewClose"
+                    onclick="closePreview()">
+                ✕
+            </button>
+
+            <div id="previewContent"></div>
+
+        </div>
+
+    </div>
+
+    <!-- IMAGE VIEWER -->
+
+    <div id="imageViewer">
+
+        <button id="viewerClose"
+                onclick="closeViewer()">
+            ✕
+        </button>
+
+        <button class="viewerArrow prev"
+                onclick="viewerPhoto(-1)">
+            ❮
+        </button>
+
+        <img id="viewerImg" alt="Food photo" />
+
+        <button class="viewerArrow next"
+                onclick="viewerPhoto(1)">
+            ❯
+        </button>
+
+        <div id="viewerCounter"></div>
+
+    </div>
+
+    <!-- SAVE COLLECTION DIALOG -->
+
+    <div class="modalBackdrop"
+         id="saveCollectionModal">
+
+        <div class="modal">
+
+            <div class="modalHeader">
+                <h3>Save to collection</h3>
+                <button class="modalClose"
+                        onclick="closeCollectionModal()">
+                    ✕
+                </button>
+            </div>
+
+            <div id="collectionModalFood"></div>
+
+            <div id="collectionChoices"></div>
+
+            <div class="collectionCreateRow">
+
+                <input id="newCollectionName"
+                       maxlength="40"
+                       placeholder="New collection name" />
+
+                <button onclick="createCollectionFromModal()">
+                    ＋ Create
+                </button>
+
+            </div>
+
+            <div class="modalActions">
+
+                <button class="cancelBtn"
+                        onclick="closeCollectionModal()">
+                    Cancel
+                </button>
+
+                <button class="saveBtn"
+                        onclick="saveCurrentToCollections()">
+                    Save selection
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- MANAGE COLLECTIONS -->
+
+    <div class="modalBackdrop"
+         id="collectionManagerModal">
+
+        <div class="modal">
+
+            <div class="modalHeader">
+
+                <h3>Manage Collections</h3>
+
+                <button class="modalClose"
+                        onclick="closeCollectionManager()">
+                    ✕
+                </button>
+
+            </div>
+
+            <div class="sectionHint">
+                Deleting a collection does not delete
+                the food saved in it.
+            </div>
+
+            <div id="collectionManagerList"></div>
+
+            <div class="modalActions">
+
+                <button class="saveBtn"
+                        onclick="openCollectionNameDialog()">
+                    ＋ Create collection
+                </button>
+
+                <button class="cancelBtn"
+                        onclick="closeCollectionManager()">
+                    Done
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- CREATE / RENAME COLLECTION -->
+
+    <div class="modalBackdrop"
+         id="collectionNameModal"
+         style="z-index:1000006">
+
+        <div class="modal">
+
+            <div class="modalHeader">
+
+                <h3 id="collectionNameTitle">
+                    Create collection
+                </h3>
+
+                <button class="modalClose"
+                        onclick="closeCollectionNameDialog()">
+                    ✕
+                </button>
+
+            </div>
+
+            <input id="collectionNameInput"
+                   maxlength="40"
+                   placeholder="Collection name" />
+
+            <div class="modalActions">
+
+                <button class="cancelBtn"
+                        onclick="closeCollectionNameDialog()">
+                    Cancel
+                </button>
+
+                <button class="saveBtn"
+                        onclick="saveCollectionNameDialog()">
+                    Save
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- MOBILE NAVIGATION -->
+
+    <nav class="mobileNav">
+
+        <button id="mobileMapBtn"
+                class="active"
+                onclick="mobileShowMap()">
+
+            <span class="mobileNavIcon">🗺️</span>
+            <span>Map</span>
+
+        </button>
+
+        <button id="mobileSearchBtn"
+                onclick="openMobileFilters()">
+
+            <span class="mobileNavIcon">🔎</span>
+            <span>Search</span>
+
+        </button>
+
+        <button id="mobileNearBtn"
+                onclick="mobileUseLocation()">
+
+            <span class="mobileNavIcon">◎</span>
+            <span>Near me</span>
+
+        </button>
+
+        <button id="mobileSavedBtn"
+                onclick="mobileShowSaved()">
+
+            <span class="mobileNavIcon">♥</span>
+            <span>Saved</span>
+
+        </button>
+
+    </nav>
+
+    <div class="foodToast"
+         id="foodToast"></div>
+
+</div>
+
+<!-- =========================================================
+     EXTERNAL LIBRARIES
+========================================================= -->
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+
+<script>
+(function(){
+
+"use strict";
+
+/* =========================================================
+   CONFIGURATION
+========================================================= */
+
+const DATA_URL =
+    "https://raw.githubusercontent.com/davehohaoyi/smart-food-map/main/data.json";
+
+const MICHELIN_LOGO =
+    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbANMrdDA3GcF926I2kZ695qHwhKA8fT86Ig7VsN4Jpg&s=10";
+
+const REPORT_URL =
+    "https://docs.google.com/forms/d/e/1FAIpQLSdO84xIgXcKMkQWUynyhx9h64o-YNoiaYEQUbhem3e1lgQESw/viewform";
+
+const DEFAULT_CENTER = [1.3521,103.8198];
+
+const DEFAULT_ZOOM = 12;
+
+const FOOD_DAYS = [
+    "Sun","Mon","Tue","Wed","Thu","Fri","Sat"
+];
+
+const DEFAULT_COLLECTIONS = [
+    {id:"favourites",name:"Favourites"},
+    {id:"want-to-try",name:"Want to Try"}
+];
+
+const DEFAULT_COLLECTION_ID = "favourites";
+
+/* =========================================================
+   STATE
+========================================================= */
+
+let map = null;
+let cluster = null;
+let data = [];
+let markerCounter = null;
+
+let userLat = null;
+let userLng = null;
+let userMarker = null;
+let radiusCircle = null;
+
+let current = null;
+let photoIndex = 0;
+
+let currentView = "all";
+let bookmarksMode = false;
+
+let foodAuth = null;
+let foodDb = null;
+let googleProvider = null;
+
+let signedInUser = null;
+let savedFood = {};
+let foodCollections = {};
+
+let savedFoodRef = null;
+let collectionsRef = null;
+
+let savedFoodUnsubscribe = null;
+let collectionsUnsubscribe = null;
+
+let activeCollectionId = "all";
+let pendingCollectionSelections = new Set();
+
+let editingCollectionId = null;
+let collectionSearchTerm = "";
+
+let activeGpsMenu = null;
+let toastTimer = null;
+let searchTimer = null;
+
+let initialized = false;
+let dataLoaded = false;
+let authReady = false;
+
+/* =========================================================
+   HELPERS
+========================================================= */
+
+const $ = id => document.getElementById(id);
+
+const app = () => $("foodApp");
+
+function value(id){
+    const element = $(id);
+    return element ? element.value : "";
+}
+
+function normalize(value){
+    return String(value == null ? "" : value)
+        .trim()
+        .toLowerCase();
+}
+
+function toArray(value){
+
+    if(value == null || value === ""){
+        return [];
+    }
+
+    return Array.isArray(value)
+        ? value
+        : [value];
+}
+
+function escapeHtml(value){
+
+    return String(value == null ? "" : value)
+        .replace(/[&<>"']/g, char => ({
+            "&":"&amp;",
+            "<":"&lt;",
+            ">":"&gt;",
+            '"':"&quot;",
+            "'":"&#39;"
+        }[char]));
+}
+
+function cleanFoodText(value){
+
+    const decoder = document.createElement("textarea");
+
+    let text = toArray(value).join(", ");
+
+    for(let i=0;i<2;i++){
+
+        decoder.innerHTML = text;
+
+        if(decoder.value === text){
+            break;
+        }
+
+        text = decoder.value;
+    }
+
+    return text.replace(/\s+/g," ").trim();
+}
+
+function fixUrl(value){
+
+    if(!value){
+        return "";
+    }
+
+    let url = String(value).trim();
+
+    if(!url){
+        return "";
+    }
+
+    if(url.startsWith("//")){
+        url = "https:" + url;
+    }
+
+    if(!/^[a-z][a-z0-9+.-]*:/i.test(url)){
+        url = "https://" + url;
+    }
+
+    try{
+
+        const parsed = new URL(url);
+
+        return ["http:","https:"].includes(parsed.protocol)
+            ? parsed.href
+            : "";
+
+    }catch(error){
+
+        return "";
+    }
+}
+
+function titleCase(value){
+
+    return String(value)
+        .replace(/([a-z])([A-Z])/g,"$1 $2")
+        .replace(/\b\w/g,c => c.toUpperCase());
+}
+
+function validCoordinates(food){
+
+    if(!food ||
+       food.lat == null ||
+       food.lng == null ||
+       String(food.lat).trim() === "" ||
+       String(food.lng).trim() === ""){
+        return false;
+    }
+
+    const lat = Number(food.lat);
+    const lng = Number(food.lng);
+
+    return Number.isFinite(lat) &&
+           Number.isFinite(lng) &&
+           Math.abs(lat) <= 90 &&
+           Math.abs(lng) <= 180;
+}
+
+function matches(value,selected){
+
+    if(!selected){
+        return true;
+    }
+
+    return toArray(value).some(item =>
+        normalize(item) === normalize(selected)
+    );
+}
+
+function getFoodImages(food){
+
+    return [
+        ...new Set([
+            ...toArray(food.imgs),
+            ...toArray(food.img)
+        ].map(fixUrl).filter(Boolean))
+    ];
+}
+
+function getFoodDishName(food){
+
+    return cleanFoodText(
+        food.dish || food.foodType || ""
+    );
+}
+
+function getFoodDescription(food){
+
+    return cleanFoodText(
+        food.description ||
+        food.summary ||
+        food.desc ||
+        [
+            food.cuisine,
+            food.foodType,
+            food.diningSpot
+        ].filter(Boolean).join(" \u00B7 ")
+    );
+}
+
+function showFoodToast(message,icon){
+
+    const toast = $("foodToast");
+
+    toast.textContent =
+        (icon || "\u2713") + " " + message;
+
+    toast.classList.add("visible");
+
+    clearTimeout(toastTimer);
+
+    toastTimer = setTimeout(() => {
+
+        toast.classList.remove("visible");
+
+    },2800);
+}
+
+function showMapError(message){
+
+    $("mapError").textContent = message;
+    $("mapError").style.display = "block";
+
+    console.error("Smart Food Map:",message);
+}
+
+function clearMapError(){
+
+    $("mapError").style.display = "none";
+}
+
+function refreshMapSize(){
+
+    if(!map){
+        return;
+    }
+
+    requestAnimationFrame(() => {
+        map.invalidateSize();
+    });
+
+    setTimeout(() => {
+        map.invalidateSize();
+    },200);
+}
+
+/* =========================================================
+   NORMALIZE OLD AND NEW JSON FORMATS
+========================================================= */
+
+function normalizeFood(food){
+
+    const result = {
+
+        ...food,
+
+        name:cleanFoodText(
+            food.name || "Unnamed food"
+        ),
+
+        lat:Number(food.lat),
+
+        lng:Number(food.lng),
+
+        country:cleanFoodText(
+            food.country || "Singapore"
+        ),
+
+        imgs:getFoodImages(food),
+
+        tag:[
+            ...new Set([
+                ...toArray(food.tag),
+                ...toArray(food.tags)
+            ].map(cleanFoodText).filter(Boolean))
+        ],
+
+        rating:Number(food.rating) || 0,
+
+        wait:
+            food.wait == null ||
+            food.wait === ""
+                ? null
+                : Number(food.wait),
+
+        price:Number(food.price) || 0
+
+    };
+
+    [
+        "cuisine",
+        "foodType",
+        "diet",
+        "diningSpot",
+        "dish"
+    ].forEach(key => {
+
+        const items = toArray(food[key])
+            .map(item => titleCase(cleanFoodText(item)))
+            .filter(Boolean);
+
+        result[key] = Array.isArray(food[key])
+            ? items
+            : items[0] || "";
+
+    });
+
+    return result;
+}
+
+/* =========================================================
+   MAP INITIALIZATION
+========================================================= */
+
+function initializeMap(){
+
+    if(typeof L === "undefined"){
+        throw new Error("Leaflet could not be loaded.");
+    }
+
+    if(typeof L.markerClusterGroup !== "function"){
+        throw new Error("Marker clustering library could not be loaded.");
+    }
+
+    map = L.map("map",{
+        zoomControl:true,
+        scrollWheelZoom:true,
+        preferCanvas:true
+    }).setView(DEFAULT_CENTER,DEFAULT_ZOOM);
+
+    L.tileLayer(
+        "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+        {
+            maxZoom:19,
+            attribution:
+                '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+        }
+    ).addTo(map);
+
+    cluster = L.markerClusterGroup({
+        removeOutsideVisibleBounds:true,
+        showCoverageOnHover:false,
+        spiderfyOnMaxZoom:true,
+        maxClusterRadius:55
+    });
+
+    map.addLayer(cluster);
+
+    const counterControl = L.control({
+        position:"topleft"
+    });
+
+    counterControl.onAdd = function(){
+
+        markerCounter = L.DomUtil.create(
+            "div",
+            "markerCountControl"
+        );
+
+        markerCounter.textContent = "\uD83C\uDF5C Loading food...";
+
+        L.DomEvent.disableClickPropagation(markerCounter);
+
+        return markerCounter;
+    };
+
+    counterControl.addTo(map);
+
+    addMapButton(
+        "\u25CE",
+        "Use current location",
+        "topleft",
+        useLocation
+    );
+
+    addMapButton(
+        "\u26F6",
+        "Toggle full screen",
+        "topright",
+        toggleMapFullscreen
+    );
+
+    addMapButton(
+        "\u2302",
+        "Reset map view",
+        "topright",
+        fitFoodMarkers
+    );
+
+    map.on("click",function(){
+
+        closePreview();
+        closeGpsMenu();
+
+    });
+
+    refreshMapSize();
+}
+
+function addMapButton(symbol,title,position,handler){
+
+    const control = L.control({position});
+
+    control.onAdd = function(){
+
+        const box = L.DomUtil.create(
+            "div",
+            "leaflet-bar foodMapAction"
+        );
+
+        const button = L.DomUtil.create(
+            "button",
+            "",
+            box
+        );
+
+        button.type = "button";
+        button.textContent = symbol;
+        button.title = title;
+
+        button.setAttribute("aria-label",title);
+
+        L.DomEvent.disableClickPropagation(box);
+        L.DomEvent.disableScrollPropagation(box);
+
+        L.DomEvent.on(button,"click",function(event){
+
+            L.DomEvent.stop(event);
+
+            handler();
+
+        });
+
+        return box;
+    };
+
+    control.addTo(map);
+}
+
+function fitFoodMarkers(){
+
+    if(!map || !cluster){
+        return;
+    }
+
+    const bounds = cluster.getBounds();
+
+    if(bounds.isValid()){
+
+        map.fitBounds(bounds.pad(.12),{
+            maxZoom:16
+        });
+
+    }else{
+
+        map.setView(DEFAULT_CENTER,DEFAULT_ZOOM);
+    }
+}
+
+function toggleMapFullscreen(){
+
+    const opening =
+        !app().classList.contains("mapFullscreen");
+
+    app().classList.toggle(
+        "mapFullscreen",
+        opening
+    );
+
+    document.body.style.overflow =
+        opening ? "hidden" : "";
+
+    refreshMapSize();
+}
+
+/* =========================================================
+   LOAD GITHUB JSON
+========================================================= */
+
+async function loadData(){
+
+    try{
+
+        clearMapError();
+
+        if(markerCounter){
+            markerCounter.textContent = "\uD83C\uDF5C Loading food...";
+        }
+
+        console.log(
+            "Smart Food Map: Loading JSON",
+            DATA_URL
+        );
+
+        const response = await fetch(
+            DATA_URL + "?v=" + Date.now(),
+            {
+                cache:"no-store"
+            }
+        );
+
+        if(!response.ok){
+
+            throw new Error(
+                "GitHub HTTP error " + response.status
+            );
+        }
+
+        const rawText = await response.text();
+
+        let json;
+
+        try{
+
+            json = JSON.parse(rawText);
+
+        }catch(error){
+
+            throw new Error(
+                "Invalid JSON: " + error.message
+            );
+        }
+
+        if(!json || !Array.isArray(json.stalls)){
+
+            throw new Error(
+                "data.json must contain a stalls array."
+            );
+        }
+
+        data = json.stalls
+            .filter(validCoordinates)
+            .map(normalizeFood);
+
+        const skipped =
+            json.stalls.length - data.length;
+
+        if(skipped){
+
+            console.warn(
+                skipped,
+                "food stalls skipped due to invalid GPS coordinates."
+            );
+        }
+
+        dataLoaded = true;
+
+        console.log(
+            "Smart Food Map:",
+            data.length,
+            "food stalls loaded successfully."
+        );
+
+        buildFilters();
+
+        render();
+
+        renderSavedList();
+
+        if(data.length && currentView === "all"){
+
+            fitFoodMarkers();
+        }
+
+        if(!data.length){
+
+            showMapError(
+                "JSON loaded, but no valid food stalls were found."
+            );
+        }
+
+        refreshMapSize();
+
+    }catch(error){
+
+        dataLoaded = false;
+
+        console.error(
+            "Smart Food Map loading failed:",
+            error
+        );
+
+        if(markerCounter){
+
+            markerCounter.textContent =
+                "\u26A0\uFE0F Data loading failed";
+        }
+
+        showMapError(error.message);
+    }
+}
+
+/* =========================================================
+   BUILD FILTERS
+========================================================= */
+
+function buildFilters(){
+
+    fillFilter("country","country","Country");
+
+    fillFilter("cuisine","cuisine","Cuisine");
+
+    fillFilter("diet","diet","Diet");
+
+    fillFilter(
+        "diningSpot",
+        "diningSpot",
+        "Dining Spot"
+    );
+
+    fillFilter(
+        "foodType",
+        "foodType",
+        "Food Type"
+    );
+
+    buildDishFilter();
+
+    updateSpecialFilterCounts();
+
+    updateTagCounts();
+}
+
+function fillFilter(id,key,placeholder){
+
+    const select = $(id);
+
+    const previous = select.value;
+
+    const counts = new Map();
+
+    data.forEach(food => {
+
+        const unique = new Set(
+            toArray(food[key]).filter(Boolean)
+        );
+
+        unique.forEach(item => {
+
+            counts.set(
+                item,
+                (counts.get(item) || 0) + 1
+            );
+
+        });
+
+    });
+
+    select.replaceChildren(
+        new Option(placeholder,"")
+    );
+
+    [...counts.entries()]
+        .sort((a,b) =>
+            String(a[0]).localeCompare(String(b[0]))
+        )
+        .forEach(([item,count]) => {
+
+            select.add(
+                new Option(
+                    `${item} (${count})`,
+                    item
+                )
+            );
+
+        });
+
+    if([...select.options].some(o => o.value === previous)){
+
+        select.value = previous;
+    }
+}
+
+/* =========================================================
+   DISH MULTI-SELECT
+========================================================= */
+
+function buildDishFilter(){
+
+    const previous = new Set(
+        getSelectedDishes()
+    );
+
+    const dishes = new Set();
+
+    data.forEach(food => {
+
+        toArray(food.dish).forEach(dish => {
+
+            if(dish){
+                dishes.add(dish);
+            }
+
+        });
+
+    });
+
+    const container = $("dishOptions");
+
+    container.replaceChildren();
+
+    [...dishes]
+        .sort((a,b) => a.localeCompare(b))
+        .forEach(dish => {
+
+            const label =
+                document.createElement("label");
+
+            label.className = "dishOption";
+
+            const input =
+                document.createElement("input");
+
+            input.type = "checkbox";
+            input.className = "dishFilter";
+            input.value = dish;
+            input.checked = previous.has(dish);
+
+            const text =
+                document.createElement("span");
+
+            const count = data.filter(food =>
+                matches(food.dish,dish)
+            ).length;
+
+            text.textContent =
+                `${dish} (${count})`;
+
+            input.addEventListener("change",() => {
+
+                updateDishButton();
+
+                render();
+
+            });
+
+            label.append(input,text);
+
+            container.appendChild(label);
+
+        });
+
+    updateDishButton();
+}
+
+function getSelectedDishes(){
+
+    return [
+        ...app().querySelectorAll(
+            ".dishFilter:checked"
+        )
+    ].map(input => input.value);
+}
+
+function updateDishButton(){
+
+    const selected = getSelectedDishes();
+
+    const button = $("dishButton");
+
+    button.classList.toggle(
+        "hasSelection",
+        selected.length > 0
+    );
+
+    const count = data.filter(food =>
+
+        selected.some(dish =>
+            matches(food.dish,dish)
+        )
+
+    ).length;
+
+    button.innerHTML = selected.length
+        ? `\uD83C\uDF5C Dish (${count}) <span>\u25BC</span>`
+        : "\uD83C\uDF5C Dish <span>\u25BC</span>";
+}
+
+/* =========================================================
+   RATING FILTER
+========================================================= */
+
+function ratingLabel(rating){
+
+    const labels = [
+        "Rating",
+        "\u2B50 Poor",
+        "\u2B50\u2B50 Fair",
+        "\u2B50\u2B50\u2B50 Good",
+        "\u2B50\u2B50\u2B50\u2B50 Excellent",
+        `<img class="tagIcon"
+              src="${escapeHtml(MICHELIN_LOGO)}"
+              alt="Michelin"> Michelin Guide`
+    ];
+
+    return labels[rating] || "Rating";
+}
+
+function toggleRatingDropdown(){
+
+    $("ratingDropdown")
+        .classList.toggle("open");
+}
+
+function chooseFoodRating(rating){
+
+    $("rating").value = String(rating);
+
+    $("ratingSelectedLabel").innerHTML =
+        ratingLabel(Number(rating));
+
+    $("ratingDropdown")
+        .classList.remove("open");
+
+    updateRatingOptions();
+
+    render();
+}
+
+function updateRatingOptions(){
+
+    const menu = $("ratingDropdownMenu");
+
+    menu.replaceChildren();
+
+    for(let rating=0;rating<=5;rating++){
+
+        const count = data.filter(food =>
+            rating === 0 ||
+            Number(food.rating) === rating
+        ).length;
+
+        const button =
+            document.createElement("button");
+
+        button.type = "button";
+
+        button.className =
+            "ratingOption" +
+            (
+                Number(value("rating")) === rating
+                    ? " active"
+                    : ""
+            );
+
+        button.innerHTML = `
+
+            <span class="ratingOptionLabel">
+
+                ${rating === 0
+                    ? "All ratings"
+                    : ratingLabel(rating)}
+
+            </span>
+
+            <span>(${count})</span>
+
+        `;
+
+        button.onclick = () => {
+
+            chooseFoodRating(rating);
+
+        };
+
+        menu.appendChild(button);
+    }
+}
+
+/* =========================================================
+   FILTER COUNTS
+========================================================= */
+
+function updateTagCounts(){
+
+    app().querySelectorAll(".tagFilter")
+        .forEach(input => {
+
+            const count = data.filter(food =>
+                matches(food.tag,input.value)
+            ).length;
+
+            const span =
+                input.parentElement.querySelector("span");
+
+            if(span){
+
+                const label =
+                    input.value === "Local Favourite"
+                        ? "Favourite"
+                        : input.value;
+
+                span.textContent =
+                    `${label} (${count})`;
+            }
+
+        });
+}
+
+function updateSpecialFilterCounts(){
+
+    updateRatingOptions();
+
+    [5,10,20].forEach(wait => {
+
+        const count = data.filter(food =>
+            food.wait !== null &&
+            Number.isFinite(food.wait) &&
+            food.wait <= wait
+        ).length;
+
+        const option = [...$("wait").options]
+            .find(o => Number(o.value) === wait);
+
+        if(option){
+
+            option.textContent =
+                `\u2264${wait} min (${count})`;
+        }
+
+    });
+
+    [1,2,3].forEach(price => {
+
+        const count = data.filter(food =>
+            Number(food.price) === price
+        ).length;
+
+        const option = [...$("priceFilter").options]
+            .find(o => Number(o.value) === price);
+
+        if(option){
+
+            option.textContent =
+                "$".repeat(price) +
+                ` (${count})`;
+        }
+
+    });
+
+    const clock = foodClockNow();
+
+    let open = 0;
+    let closed = 0;
+
+    data.forEach(food => {
+
+        const status = foodOpenStatus(
+            food,
+            clock.day,
+            clock.time
+        );
+
+        if(status === true){
+            open++;
+        }
+
+        if(status === false){
+            closed++;
+        }
+
+    });
+
+    $("availability")
+        .querySelector('option[value="OpenNow"]')
+        .textContent =
+            `\uD83D\uDFE2 Open Now (${open})`;
+
+    $("availability")
+        .querySelector('option[value="Closed"]')
+        .textContent =
+            `\uD83D\uDD34 Closed (${closed})`;
+}
+
+/* =========================================================
+   OPENING HOURS ENGINE
+========================================================= */
+
+function foodClockNow(){
+
+    const parts = new Intl.DateTimeFormat(
+        "en-GB",
+        {
+            timeZone:"Asia/Singapore",
+            weekday:"short",
+            hour:"2-digit",
+            minute:"2-digit",
+            hourCycle:"h23"
+        }
+    ).formatToParts(new Date());
+
+    const part = name =>
+        parts.find(p => p.type === name)?.value;
+
+    return {
+        day:part("weekday"),
+        time:part("hour") + ":" + part("minute")
+    };
+}
+
+function foodMinutes(value){
+
+    const match = String(value || "")
+        .trim()
+        .match(/^(\d{1,2}):(\d{2})(?::(\d{2}))?$/);
+
+    if(!match){
+        return NaN;
+    }
+
+    const h = Number(match[1]);
+    const m = Number(match[2]);
+    const s = Number(match[3] || 0);
+
+    if(
+        h > 24 ||
+        m > 59 ||
+        s > 59 ||
+        (h === 24 && (m !== 0 || s !== 0))
+    ){
+        return NaN;
+    }
+
+    return h * 60 + m + s / 60;
+}
+
+function foodPeriods(value){
+
+    if(value == null || value === ""){
+        return null;
+    }
+
+    if(typeof value === "string"){
+
+        const text = normalize(value);
+
+        if([
+            "closed",
+            "close",
+            "off",
+            "not open",
+            "-"
+        ].includes(text)){
+            return [];
+        }
+
+        if([
+            "24 hours",
+            "24hrs",
+            "24hr",
+            "24h",
+            "24/7",
+            "open 24 hours",
+            "open 24hrs"
+        ].includes(text)){
+            return [[0,1440]];
+        }
+
+        const fragments = value
+            .split(/[,;]+/)
+            .map(s => s.trim())
+            .filter(Boolean);
+
+        const ranges = fragments.map(fragment => {
+
+            const match = fragment.match(
+                /^(\d{1,2}:\d{2})\s*(?:-|\u2013|\u2014|to)\s*(\d{1,2}:\d{2})$/i
+            );
+
+            return match
+                ? [
+                    foodMinutes(match[1]),
+                    foodMinutes(match[2])
+                ]
+                : null;
+
+        });
+
+        return ranges.length &&
+               ranges.every(
+                   p => p && p.every(Number.isFinite)
+               )
+            ? ranges
+            : null;
+    }
+
+    if(!Array.isArray(value)){
+        return null;
+    }
+
+    if(!value.length){
+        return [];
+    }
+
+    if(
+        value.length === 1 &&
+        typeof value[0] === "string"
+    ){
+
+        return foodPeriods(value[0]);
+    }
+
+    const periods = Array.isArray(value[0])
+        ? value
+        : [value];
+
+    const ranges = periods.map(period => {
+
+        if(!Array.isArray(period) || period.length !== 2){
+            return null;
+        }
+
+        return [
+            foodMinutes(period[0]),
+            foodMinutes(period[1])
+        ];
+
+    });
+
+    return ranges.every(
+        p => p && p.every(Number.isFinite)
+    )
+        ? ranges
+        : null;
+}
+
+function getDayHours(hours,day){
+
+    const key = Object.keys(hours).find(key =>
+
+        normalize(key).slice(0,3) ===
+        normalize(day).slice(0,3)
+
+    );
+
+    return key ? hours[key] : null;
+}
+
+function foodOpenStatus(food,day,time){
+
+    const hours = food.openHours;
+
+    if(!hours || typeof hours !== "object"){
+        return null;
+    }
+
+    const minute = foodMinutes(time);
+
+    const dayIndex = FOOD_DAYS.findIndex(d =>
+        normalize(d) === normalize(day).slice(0,3)
+    );
+
+    if(dayIndex < 0 || !Number.isFinite(minute)){
+        return null;
+    }
+
+    const today = foodPeriods(
+        getDayHours(hours,FOOD_DAYS[dayIndex])
+    );
+
+    const yesterday = foodPeriods(
+        getDayHours(
+            hours,
+            FOOD_DAYS[(dayIndex + 6) % 7]
+        )
+    );
+
+    if(
+        yesterday &&
+        yesterday.some(([open,close]) =>
+            open > close && minute < close
+        )
+    ){
+        return true;
+    }
+
+    if(
+        today &&
+        today.some(([open,close]) => {
+
+            if(open === close){
+                return true;
+            }
+
+            if(open < close){
+
+                return minute >= open &&
+                       minute < close;
+            }
+
+            return minute >= open;
+
+        })
+    ){
+        return true;
+    }
+
+    if(today === null || yesterday === null){
+        return null;
+    }
+
+    return false;
+}
+
+function foodSelectedClock(){
+
+    if(value("availability") === "OpenAt"){
+
+        return {
+            day:value("openDay"),
+            time:value("openTime")
+        };
+    }
+
+    return foodClockNow();
+}
+
+function checkOpen(food){
+
+    const clock = foodSelectedClock();
+
+    return foodOpenStatus(
+        food,
+        clock.day,
+        clock.time
+    ) === true;
+}
+
+function formatHours(hours){
+
+    if(hours == null){
+        return "Unknown";
+    }
+
+    if(Array.isArray(hours)){
+
+        if(!hours.length){
+            return "Closed";
+        }
+
+        if(Array.isArray(hours[0])){
+
+            return hours.map(period =>
+                period.join(" - ")
+            ).join(", ");
+        }
+
+        return hours.join(" - ");
+    }
+
+    return titleCase(hours);
+}
+
+/* =========================================================
+   MAIN RENDER FUNCTION
+========================================================= */
+
+function render(){
+
+    if(!map || !cluster || !dataLoaded){
+        return;
+    }
+
+    if(bookmarksMode){
+
+        renderBookmarkedMarkers(false);
+
+        return;
+    }
+
+    const searchText = normalize(
+        value("search")
+    );
+
+    const selectedCountry = value("country");
+    const selectedCuisine = value("cuisine");
+    const selectedDiet = value("diet");
+    const selectedDining = value("diningSpot");
+    const selectedFoodType = value("foodType");
+
+    const selectedRating = Number(
+        value("rating") || 0
+    );
+
+    const selectedWait = Number(
+        value("wait") || 999
+    );
+
+    const selectedPrice = value("priceFilter");
+
+    const selectedRadius = Number(
+        value("radius") || 0
+    );
+
+    const selectedAvailability =
+        value("availability");
+
+    const selectedDishes = getSelectedDishes();
+
+    const selectedTags = [
+        ...app().querySelectorAll(
+            ".tagFilter:checked"
+        )
+    ].map(input => input.value);
+
+    const markers = [];
+
+    const clock = foodSelectedClock();
+
+    data.forEach(food => {
+
+        if(!validCoordinates(food)){
+            return;
+        }
+
+        const searchableText = normalize([
+
+            food.name,
+            food.dish,
+            food.cuisine,
+            food.foodType,
+            food.address,
+            food.country,
+            food.description,
+            food.tag
+
+        ].flat().filter(Boolean).join(" "));
+
+        if(
+            searchText &&
+            !searchableText.includes(searchText)
+        ){
+            return;
+        }
+
+        if(!matches(food.country,selectedCountry)){
+            return;
+        }
+
+        if(!matches(food.cuisine,selectedCuisine)){
+            return;
+        }
+
+        if(!matches(food.diet,selectedDiet)){
+            return;
+        }
+
+        if(!matches(food.diningSpot,selectedDining)){
+            return;
+        }
+
+        if(!matches(food.foodType,selectedFoodType)){
+            return;
+        }
+
+        if(
+            selectedDishes.length &&
+            !selectedDishes.some(dish =>
+                matches(food.dish,dish)
+            )
+        ){
+            return;
+        }
+
+        if(
+            selectedRating > 0 &&
+            Number(food.rating) !== selectedRating
+        ){
+            return;
+        }
+
+        if(
+            selectedWait < 999 &&
+            (
+                food.wait == null ||
+                !Number.isFinite(food.wait) ||
+                food.wait > selectedWait
+            )
+        ){
+            return;
+        }
+
+        if(
+            selectedPrice &&
+            Number(food.price) !== Number(selectedPrice)
+        ){
+            return;
+        }
+
+        if(
+            selectedTags.length &&
+            !selectedTags.every(tag =>
+                matches(food.tag,tag)
+            )
+        ){
+            return;
+        }
+
+        if(
+            userLat !== null &&
+            userLng !== null &&
+            selectedRadius > 0
+        ){
+
+            const distance = getDistance(
+                userLat,
+                userLng,
+                food.lat,
+                food.lng
+            );
+
+            if(distance > selectedRadius){
+                return;
+            }
+        }
+
+        if(
+            selectedAvailability === "OpenNow" ||
+            selectedAvailability === "OpenAt"
+        ){
+
+            if(
+                foodOpenStatus(
+                    food,
+                    clock.day,
+                    clock.time
+                ) !== true
+            ){
+                return;
+            }
+        }
+
+        if(selectedAvailability === "Closed"){
+
+            if(
+                foodOpenStatus(
+                    food,
+                    clock.day,
+                    clock.time
+                ) !== false
+            ){
+                return;
+            }
+        }
+
+        const marker = L.marker(
+            [food.lat,food.lng],
+            {
+                title:food.name,
+                bubblingMouseEvents:false
+            }
+        );
+
+        marker.on("click",() => {
+
+            openPreview(food);
+
+        });
+
+        markers.push(marker);
+
+    });
+
+    cluster.clearLayers();
+
+    cluster.addLayers(markers);
+
+    if(markerCounter){
+
+        markerCounter.textContent =
+            `\uD83C\uDF5C Food (${markers.length})`;
+    }
+
+    console.log(
+        "Smart Food Map:",
+        markers.length,
+        "markers displayed out of",
+        data.length
+    );
+}
+
+/* =========================================================
+   FILTER RESET
+========================================================= */
+
+function resetFilters(){
+
+    $("search").value = "";
+
+    [
+        "country",
+        "cuisine",
+        "foodType",
+        "diet",
+        "diningSpot",
+        "priceFilter",
+        "availability"
+    ].forEach(id => {
+
+        $(id).value = "";
+
+    });
+
+    $("wait").value = "999";
+
+    $("rating").value = "0";
+
+    $("ratingSelectedLabel").innerHTML = "Rating";
+
+    $("openDay").hidden = true;
+    $("openTime").hidden = true;
+
+    $("dishSearch").value = "";
+
+    app().querySelectorAll(
+        ".tagFilter,.dishFilter"
+    ).forEach(input => {
+
+        input.checked = false;
+
+    });
+
+    app().querySelectorAll(".dishOption")
+        .forEach(option => {
+
+            option.style.display = "";
+
+        });
+
+    $("radius").value = "0";
+
+    updateCircle();
+
+    updateDishButton();
+
+    updateRatingOptions();
+
+    render();
+
+    showFoodToast("Filters reset");
+}
+
+/* =========================================================
+   DISTANCE
+========================================================= */
+
+function getDistance(lat1,lng1,lat2,lng2){
+
+    const R = 6371000;
+
+    const radians = degrees =>
+        degrees * Math.PI / 180;
+
+    const dLat = radians(lat2-lat1);
+    const dLng = radians(lng2-lng1);
+
+    const a =
+
+        Math.sin(dLat/2) ** 2 +
+
+        Math.cos(radians(lat1)) *
+        Math.cos(radians(lat2)) *
+        Math.sin(dLng/2) ** 2;
+
+    const safeA = Math.min(1,Math.max(0,a));
+
+    return R * 2 * Math.atan2(
+        Math.sqrt(safeA),
+        Math.sqrt(1-safeA)
+    );
+}
+
+/* =========================================================
+   ADDRESS SEARCH
+========================================================= */
+
+let lastAddressRequest = 0;
+
+const addressCache = new Map();
+
+async function searchAddress(){
+
+    const query = value("addressSearch").trim();
+
+    if(!query){
+
+        showFoodToast("Please enter an address","!");
+
+        return;
+    }
+
+    const box = $("addressSuggestions");
+
+    box.replaceChildren();
+
+    box.style.display = "block";
+
+    box.textContent = "Searching...";
+
+    try{
+
+        let results = addressCache.get(
+            normalize(query)
+        );
+
+        if(!results){
+
+            if(Date.now() - lastAddressRequest < 1100){
+
+                box.textContent =
+                    "Please try again in a moment.";
+
+                return;
+            }
+
+            lastAddressRequest = Date.now();
+
+            const url =
+                "https://nominatim.openstreetmap.org/search" +
+                "?format=jsonv2" +
+                "&limit=5" +
+                "&countrycodes=sg" +
+                "&q=" + encodeURIComponent(query);
+
+            const response = await fetch(url);
+
+            if(!response.ok){
+
+                throw new Error(
+                    "Address search returned HTTP " +
+                    response.status
+                );
+            }
+
+            results = await response.json();
+
+            addressCache.set(
+                normalize(query),
+                results
+            );
+        }
+
+        box.replaceChildren();
+
+        if(!Array.isArray(results) || !results.length){
+
+            box.textContent = "Address not found.";
+
+            return;
+        }
+
+        results.forEach(result => {
+
+            const item =
+                document.createElement("div");
+
+            item.className = "addressSuggestion";
+
+            item.textContent = result.display_name;
+
+            item.onclick = () => {
+
+                $("addressSearch").value =
+                    result.display_name;
+
+                box.style.display = "none";
+
+                closeMobileFilters();
+
+                setUserLocation(
+                    Number(result.lat),
+                    Number(result.lon),
+                    result.display_name
+                );
+            };
+
+            box.appendChild(item);
+
+        });
+
+    }catch(error){
+
+        box.textContent =
+            "Unable to search address: " +
+            error.message;
+
+        console.error(error);
+    }
+}
+
+/* =========================================================
+   CURRENT LOCATION
+========================================================= */
+
+function useLocation(){
+
+    if(!navigator.geolocation){
+
+        showFoodToast(
+            "Geolocation is not supported.",
+            "!"
+        );
+
+        return;
+    }
+
+    showFoodToast("Finding your location...","\uD83D\uDCCD");
+
+    navigator.geolocation.getCurrentPosition(
+
+        position => {
+
+            closeMobileFilters();
+
+            setUserLocation(
+
+                position.coords.latitude,
+
+                position.coords.longitude,
+
+                "Your current location"
+
+            );
+
+        },
+
+        error => {
+
+            showFoodToast(
+                "Location unavailable: " +
+                error.message,
+                "!"
+            );
+
+        },
+
+        {
+            enableHighAccuracy:true,
+            timeout:15000,
+            maximumAge:30000
+        }
+
+    );
+}
+
+function setUserLocation(lat,lng,address){
+
+    if(!map || !validCoordinates({lat,lng})){
+        return;
+    }
+
+    showAllFood();
+
+    userLat = lat;
+    userLng = lng;
+
+    $("radiusContainer").hidden = false;
+
+    if(userMarker){
+
+        map.removeLayer(userMarker);
+    }
+
+    const icon = L.divIcon({
+        html:'<div class="userLocationDot"></div>',
+        className:"",
+        iconSize:[24,24],
+        iconAnchor:[12,12]
+    });
+
+    userMarker = L.marker(
+        [lat,lng],
+        {
+            icon,
+            draggable:true
+        }
+    ).addTo(map);
+
+    userMarker.bindPopup(
+
+        "<b>\uD83D\uDCCD Selected location</b><br>" +
+
+        escapeHtml(
+            address ||
+            `${lat.toFixed(6)}, ${lng.toFixed(6)}`
+        )
+
+    );
+
+    userMarker.on("dragend",event => {
+
+        const point = event.target.getLatLng();
+
+        userLat = point.lat;
+        userLng = point.lng;
+
+        userMarker.setPopupContent(
+
+            "<b>\uD83D\uDCCD Selected location</b><br>" +
+
+            escapeHtml(
+                userLat.toFixed(6) + ", " +
+                userLng.toFixed(6)
+            )
+
+        );
+
+        updateCircle();
+
+        render();
+
+    });
+
+    updateCircle();
+
+    map.setView([lat,lng],16);
+
+    render();
+
+    setMobileNavActive("mobileNearBtn");
+}
+
+function updateCircle(){
+
+    if(!map){
+        return;
+    }
+
+    if(radiusCircle){
+
+        map.removeLayer(radiusCircle);
+
+        radiusCircle = null;
+    }
+
+    const radius = Number(value("radius"));
+
+    if(
+        userLat === null ||
+        userLng === null ||
+        radius <= 0
+    ){
+        return;
+    }
+
+    radiusCircle = L.circle(
+        [userLat,userLng],
+        {
+            radius,
+            color:"#ef4444",
+            fillOpacity:.10,
+            interactive:false
+        }
+    ).addTo(map);
+}
+
+function clearLocation(){
+
+    if(map && userMarker){
+
+        map.removeLayer(userMarker);
+    }
+
+    if(map && radiusCircle){
+
+        map.removeLayer(radiusCircle);
+    }
+
+    userLat = null;
+    userLng = null;
+    userMarker = null;
+    radiusCircle = null;
+
+    $("radius").value = "0";
+
+    $("radiusContainer").hidden = true;
+
+    $("addressSearch").value = "";
+
+    $("addressSuggestions").style.display = "none";
+
+    render();
+
+    showFoodToast("Location cleared");
+}
+
+/* =========================================================
+   FOOD PREVIEW
+========================================================= */
+
+function openPreview(food){
+
+    current = food;
+
+    photoIndex = 0;
+
+    $("preview").style.display = "block";
+
+    drawPreview();
+}
+
+function closePreview(){
+
+    $("preview").style.display = "none";
+
+    closeGpsMenu();
+}
+
+function drawPreview(){
+
+    if(!current){
+        return;
+    }
+
+    const food = current;
+
+    const imgs = getFoodImages(food);
+
+    if(photoIndex >= imgs.length){
+        photoIndex = 0;
+    }
+
+    const clock = foodClockNow();
+
+    const status = foodOpenStatus(
+        food,
+        clock.day,
+        clock.time
+    );
+
+    const statusHtml = status === true
+
+        ? '<span class="openNow">\uD83D\uDFE2 Open Now</span>'
+
+        : status === false
+
+            ? '<span class="closed">\uD83D\uDD34 Closed Now</span>'
+
+            : '<span class="hoursUnknown">\u26AA Unknown</span>';
+
+    const opening = FOOD_DAYS
+        .slice(1)
+        .concat("Sun")
+        .map(day => `
+
+            <div style="
+                display:flex;
+                justify-content:space-between;
+                gap:12px;
+                margin:5px 0;
+            ">
+
+                <b>${day}</b>
+
+                <span>
+                    ${escapeHtml(
+                        formatHours(
+                            getDayHours(
+                                food.openHours || {},
+                                day
+                            )
+                        )
+                    )}
+                </span>
+
+            </div>
+
+        `).join("");
+
+    const ratingDescriptions = [
+        "",
+        "Poor",
+        "Fair",
+        "Good",
+        "Excellent",
+        "Michelin Guide"
+    ];
+
+    const rating = Number(food.rating) || 0;
+
+    const price = Number(food.price) || 0;
+
+    const phone = String(food.phone || "").trim();
+
+    const tags = [
+        ...new Set(
+            toArray(food.tag || food.tags)
+                .map(cleanFoodText)
+                .filter(Boolean)
+        )
+    ];
+
+    const description = cleanFoodText(
+        food.description ||
+        food.summary ||
+        food.desc ||
+        ""
+    );
+
+    const website = fixUrl(food.website);
+    const facebook = fixUrl(food.facebook);
+    const moreInfo = fixUrl(food.moreInfo);
+
+    const saved = isCurrentBookmarked();
+
+    $("previewContent").innerHTML = `
+
+        <div class="previewImage">
+
+            ${imgs.length
+
+                ? `<img src="${escapeHtml(imgs[photoIndex])}"
+                        alt="${escapeHtml(food.name)}"
+                        onclick="openViewer()" />`
+
+                : '<span class="imageFallback">\uD83C\uDF5C</span>'
+
+            }
+
+            ${imgs.length > 1 ? `
+
+                <button class="arrow prev"
+                        onclick="changePhoto(-1)">
+                    \u2039
+                </button>
+
+                <button class="arrow next"
+                        onclick="changePhoto(1)">
+                    \u203A
+                </button>
+
+                <div class="counter">
+                    ${photoIndex+1} / ${imgs.length}
+                </div>
+
+            ` : ""}
+
+        </div>
+
+        <div class="previewBody">
+
+            <button class="bookmarkBtn ${saved ? "saved" : ""}"
+                    onclick="toggleBookmark()">
+
+                ${saved
+                    ? "\u2665 Saved \u2014 manage collections"
+                    : "\u2661 Save to a collection"}
+
+            </button>
+
+            <h2>\uD83C\uDF74 ${escapeHtml(food.name)}</h2>
+
+            ${description
+                ? `<div class="info">${escapeHtml(description)}</div>`
+                : ""}
+
+            <div class="info">
+
+                <b>\u2B50 Rating:</b>
+
+                ${rating || "-"}
+
+                ${rating
+                    ? "(" + escapeHtml(ratingDescriptions[rating] || "") + ")"
+                    : ""}
+
+            </div>
+
+            <div class="info">
+
+                <b>\uD83D\uDCB2 Price:</b>
+
+                ${price
+                    ? "$".repeat(Math.min(3,Math.max(1,Math.floor(price))))
+                    : "-"}
+
+            </div>
+
+            <div class="info">
+
+                <b>\u23F1 Waiting:</b>
+
+                ${food.wait == null
+                    ? "Unknown"
+                    : escapeHtml(food.wait) + " min"}
+
+            </div>
+
+            <details class="categoryCard">
+
+                <summary>
+                    \uD83D\uDCCD Address:
+                    ${escapeHtml(food.address || "-")}
+                </summary>
+
+                <div class="categoryContent">
+
+                    <b>GPS Coordinates:</b>
+
+                    <span class="gps-link"
+                          onclick="showGpsMenu(event,${Number(food.lat)},${Number(food.lng)})">
+
+                        ${Number(food.lat).toFixed(6)},
+                        ${Number(food.lng).toFixed(6)}
+
+                    </span>
+
+                </div>
+
+            </details>
+
+            <div class="info">
+
+                <b>\uD83D\uDCDE Phone:</b>
+
+                ${phone && phone !== "-"
+
+                    ? `<a href="tel:${escapeHtml(phone.replace(/[^0-9+]/g,""))}">
+                        ${escapeHtml(phone)}
+                       </a>`
+
+                    : "-"
+
+                }
+
+            </div>
+
+            <div class="info">
+
+                <b>\uD83C\uDF7D Dining Spot:</b>
+
+                ${escapeHtml(
+                    cleanFoodText(food.diningSpot) || "-"
+                )}
+
+            </div>
+
+            <details class="categoryCard">
+
+                <summary>\uD83C\uDF5C Food Category</summary>
+
+                <div class="categoryContent">
+
+                    <div>
+                        \uD83C\uDF0F <b>Country:</b>
+                        ${escapeHtml(food.country || "-")}
+                    </div>
+
+                    <div>
+                        \uD83C\uDF0F <b>Cuisine:</b>
+                        ${escapeHtml(cleanFoodText(food.cuisine) || "-")}
+                    </div>
+
+                    <div>
+                        \uD83C\uDF5C <b>Dish:</b>
+                        ${escapeHtml(cleanFoodText(food.dish) || "-")}
+                    </div>
+
+                    <div>
+                        \uD83C\uDF5A <b>Food Type:</b>
+                        ${escapeHtml(cleanFoodText(food.foodType) || "-")}
+                    </div>
+
+                    <div>
+                        \uD83E\uDD57 <b>Diet:</b>
+                        ${escapeHtml(cleanFoodText(food.diet) || "-")}
+                    </div>
+
+                </div>
+
+            </details>
+
+            ${website ? `
+
+                <a class="info linkCard"
+                   href="${escapeHtml(website)}"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    \uD83C\uDF10 Website <span>\u2197</span>
+
+                </a>
+
+            ` : ""}
+
+            ${facebook ? `
+
+                <a class="info linkCard"
+                   href="${escapeHtml(facebook)}"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    \uD83D\uDCD8 Facebook <span>\u2197</span>
+
+                </a>
+
+            ` : ""}
+
+            <div style="
+                display:flex;
+                align-items:center;
+                justify-content:space-between;
+                gap:8px;
+                margin:16px 0 8px;
+            ">
+
+                <b>\uD83D\uDD52 Opening Hours</b>
+
+                <span style="font-size:12px;">
+                    ${statusHtml}
+                </span>
+
+            </div>
+
+            <div class="openHours">
+                ${opening}
+            </div>
+
+            ${tags.length ? `
+
+                <div class="previewTags">
+
+                    ${tags.map(tag =>
+
+                        `<span class="previewTag">
+                            ${escapeHtml(tag)}
+                        </span>`
+
+                    ).join("")}
+
+                </div>
+
+            ` : ""}
+
+            ${moreInfo ? `
+
+                <a class="moreInfoBtn"
+                   href="${escapeHtml(moreInfo)}"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    \uD83D\uDCD6 More Info
+
+                </a>
+
+            ` : ""}
+
+            <button class="reportBtn"
+                    onclick="reportInaccuracy()">
+
+                \u26A0\uFE0F Report Data Inaccuracy
+
+            </button>
+
+        </div>
+
+    `;
+}
+
+/* =========================================================
+   IMAGE GALLERY
+========================================================= */
+
+function changePhoto(step){
+
+    if(!current){
+        return;
+    }
+
+    const imgs = getFoodImages(current);
+
+    if(!imgs.length){
+        return;
+    }
+
+    photoIndex = (
+        photoIndex + step + imgs.length
+    ) % imgs.length;
+
+    drawPreview();
+}
+
+function openViewer(){
+
+    if(!current){
+        return;
+    }
+
+    const imgs = getFoodImages(current);
+
+    if(!imgs.length){
+        return;
+    }
+
+    $("imageViewer").style.display = "flex";
+
+    $("viewerImg").src = imgs[photoIndex];
+
+    $("viewerCounter").textContent =
+        `${photoIndex+1} / ${imgs.length}`;
+}
+
+function closeViewer(){
+
+    $("imageViewer").style.display = "none";
+}
+
+function viewerPhoto(step){
+
+    changePhoto(step);
+
+    openViewer();
+}
+
+/* =========================================================
+   GPS MENU
+========================================================= */
+
+function closeGpsMenu(){
+
+    if(activeGpsMenu){
+
+        activeGpsMenu.remove();
+
+        activeGpsMenu = null;
+    }
+}
+
+function showGpsMenu(event,lat,lng){
+
+    event.stopPropagation();
+
+    closeGpsMenu();
+
+    const menu =
+        document.createElement("div");
+
+    menu.className = "gps-menu";
+
+    const links = [
+
+        {
+            label:"\uD83D\uDCCD Open in Google Maps",
+            url:
+                "https://www.google.com/maps?q=" +
+                lat + "," + lng
+        },
+
+        {
+            label:"\uD83D\uDE97 Open in Waze",
+            url:
+                "https://www.waze.com/ul?ll=" +
+                lat + "," + lng +
+                "&navigate=yes"
+        }
+
+    ];
+
+    links.forEach(link => {
+
+        const button =
+            document.createElement("button");
+
+        button.textContent = link.label;
+
+        button.onclick = () => {
+
+            window.open(
+                link.url,
+                "_blank",
+                "noopener,noreferrer"
+            );
+
+            closeGpsMenu();
+
+        };
+
+        menu.appendChild(button);
+
+    });
+
+    app().appendChild(menu);
+
+    activeGpsMenu = menu;
+
+    const width = menu.offsetWidth;
+    const height = menu.offsetHeight;
+
+    menu.style.left = Math.max(
+        5,
+        Math.min(event.clientX,window.innerWidth-width-5)
+    ) + "px";
+
+    menu.style.top = Math.max(
+        5,
+        Math.min(event.clientY,window.innerHeight-height-5)
+    ) + "px";
+}
+
+/* =========================================================
+   REPORT DATA INACCURACY
+========================================================= */
+
+function reportInaccuracy(){
+
+    if(!current){
+        return;
+    }
+
+    const details = [
+
+        current.FoodID || "No FoodID",
+
+        current.name || "Unknown food",
+
+        current.address || "No address"
+
+    ].join(" | ");
+
+    window.open(
+
+        REPORT_URL +
+        "?usp=pp_url&entry.1035824572=" +
+        encodeURIComponent(details),
+
+        "_blank",
+
+        "noopener,noreferrer"
+
+    );
+}
+
+/* =========================================================
+   FIREBASE CONFIGURATION
+========================================================= */
+
+const firebaseConfig = {
+
+    apiKey:"AIzaSyA9KGAuS41_GPiGc6ikzXplxp080-4CigM",
+
+    authDomain:"smart-food-map-e6a57.firebaseapp.com",
+
+    projectId:"smart-food-map-e6a57",
+
+    storageBucket:"smart-food-map-e6a57.firebasestorage.app",
+
+    messagingSenderId:"482500368731",
+
+    appId:"1:482500368731:android:cf34025f1e026ae5bc227e"
+
+};
+
+function initializeFirebase(){
+
+    try{
+
+        if(typeof firebase === "undefined"){
+
+            throw new Error(
+                "Firebase library unavailable."
+            );
+        }
+
+        const firebaseApp = firebase.apps.find(
+            item => item.name === "smartFoodMap"
+        ) || firebase.initializeApp(
+            firebaseConfig,
+            "smartFoodMap"
+        );
+
+        foodAuth = firebaseApp.auth();
+
+        foodDb = firebaseApp.firestore();
+
+        googleProvider =
+            new firebase.auth.GoogleAuthProvider();
+
+        foodAuth.onAuthStateChanged(
+            handleAuthState
+        );
+
+    }catch(error){
+
+        console.error(
+            "Firebase initialization failed:",
+            error
+        );
+
+        showFoodToast(
+            "Cloud bookmarks are unavailable.",
+            "!"
+        );
+
+        // The map continues working without Firebase.
+    }
+}
+
+function firestoreTimestamp(){
+
+    return firebase.firestore.FieldValue
+        .serverTimestamp();
+}
+
+function handleFirestoreError(error){
+
+    console.error("Firestore error:",error);
+
+    if(error.code === "permission-denied"){
+
+        showFoodToast(
+            "Firestore permission denied. Check your security rules.",
+            "!"
+        );
+
+        return;
+    }
+
+    showFoodToast(
+        error.message || "Cloud storage error",
+        "!"
+    );
+}
+
+/* =========================================================
+   GOOGLE AUTHENTICATION
+========================================================= */
+
+async function signInWithGoogle(){
+
+    if(!foodAuth){
+
+        showFoodToast("Firebase is unavailable.","!");
+
+        return false;
+    }
+
+    try{
+
+        await foodAuth.signInWithPopup(
+            googleProvider
+        );
+
+        return true;
+
+    }catch(error){
+
+        if(error.code !== "auth/popup-closed-by-user"){
+
+            showFoodToast(
+                "Sign-in failed: " + error.message,
+                "!"
+            );
+        }
+
+        return false;
+    }
+}
+
+async function signOutUser(){
+
+    if(!foodAuth){
+        return;
+    }
+
+    try{
+
+        await foodAuth.signOut();
+
+        showFoodToast("Signed out");
+
+    }catch(error){
+
+        showFoodToast(error.message,"!");
+    }
+}
+
+function handleAccountHeart(){
+
+    if(signedInUser){
+
+        showBookmarksList();
+
+    }else{
+
+        signInWithGoogle();
+    }
+}
+
+function handleAuthState(user){
+
+    authReady = false;
+
+    signedInUser = user;
+
+    if(savedFoodUnsubscribe){
+
+        savedFoodUnsubscribe();
+    }
+
+    if(collectionsUnsubscribe){
+
+        collectionsUnsubscribe();
+    }
+
+    savedFoodUnsubscribe = null;
+    collectionsUnsubscribe = null;
+
+    savedFoodRef = null;
+    collectionsRef = null;
+
+    savedFood = {};
+    foodCollections = {};
+
+    activeCollectionId = "all";
+
+    closeCollectionModal();
+    closeCollectionManager();
+    closeCollectionNameDialog();
+
+    $("signInBtn").hidden = !!user;
+
+    $("signOutBtn").hidden = !user;
+
+    $("bookmarkToolbar").hidden = !user;
+
+    if(!user){
+
+        $("accountAvatar").textContent = "\u2661";
+
+        $("accountText").textContent =
+            "Sign in to save favourites";
+
+        showAllFood();
+
+        renderCollectionBar();
+
+        renderSavedList();
+
+        if(current && $("preview").style.display === "block"){
+
+            drawPreview();
+        }
+
+        return;
+    }
+
+    $("accountText").textContent =
+        user.displayName ||
+        user.email ||
+        "Signed-in user";
+
+    const avatar = fixUrl(user.photoURL);
+
+    if(avatar){
+
+        $("accountAvatar").innerHTML =
+            `<img src="${escapeHtml(avatar)}"
+                  alt="Account avatar" />`;
+
+    }else{
+
+        $("accountAvatar").textContent =
+            (
+                user.displayName ||
+                user.email ||
+                "U"
+            ).charAt(0).toUpperCase();
+    }
+
+    const userRef = foodDb
+        .collection("users")
+        .doc(user.uid);
+
+    savedFoodRef = userRef.collection("bookmarks");
+
+    collectionsRef = userRef.collection("collections");
+
+    const currentUid = user.uid;
+
+    let bookmarksLoaded = false;
+
+    let collectionsLoaded = false;
+
+    function checkAuthReady(){
+
+        if(signedInUser?.uid !== currentUid){
+            return;
+        }
+
+        authReady = bookmarksLoaded &&
+                    collectionsLoaded;
+    }
+
+    userRef.set(
+        {
+            uid:user.uid,
+            displayName:user.displayName || "",
+            email:user.email || "",
+            lastSeenAt:firestoreTimestamp()
+        },
+        {
+            merge:true
+        }
+    ).catch(handleFirestoreError);
+
+    collectionsUnsubscribe =
+        collectionsRef.onSnapshot(
+
+            snapshot => {
+
+                if(signedInUser?.uid !== currentUid){
+                    return;
+                }
+
+                const next = {};
+
+                snapshot.forEach(doc => {
+
+                    next[doc.id] = doc.data();
+
+                });
+
+                foodCollections = next;
+
+                collectionsLoaded = true;
+
+                checkAuthReady();
+
+                renderCollectionBar();
+
+                renderSavedList();
+
+                if(
+                    $("saveCollectionModal")
+                    .classList.contains("open")
+                ){
+
+                    renderCollectionChoices();
+                }
+
+                if(
+                    $("collectionManagerModal")
+                    .classList.contains("open")
+                ){
+
+                    renderCollectionManager();
+                }
+            },
+
+            handleFirestoreError
+
+        );
+
+    savedFoodUnsubscribe =
+        savedFoodRef.onSnapshot(
+
+            snapshot => {
+
+                if(signedInUser?.uid !== currentUid){
+                    return;
+                }
+
+                const next = {};
+
+                snapshot.forEach(doc => {
+
+                    next[doc.id] = doc.data();
+
+                });
+
+                savedFood = next;
+
+                bookmarksLoaded = true;
+
+                checkAuthReady();
+
+                renderCollectionBar();
+
+                renderSavedList();
+
+                if(bookmarksMode){
+
+                    renderBookmarkedMarkers(false);
+                }
+
+                if(
+                    current &&
+                    $("preview").style.display === "block"
+                ){
+
+                    drawPreview();
+                }
+
+            },
+
+            handleFirestoreError
+
+        );
+
+    const defaultRefs = DEFAULT_COLLECTIONS.map(
+        folder => userRef
+            .collection("collections")
+            .doc(folder.id)
+    );
+
+    foodDb.runTransaction(async transaction => {
+
+        const profile = await transaction.get(userRef);
+
+        if(
+            profile.exists &&
+            profile.data().foodCollectionsInitialized
+        ){
+            return;
+        }
+
+        const existing = [];
+
+        for(const ref of defaultRefs){
+
+            existing.push(
+                await transaction.get(ref)
+            );
+        }
+
+        existing.forEach((snapshot,index) => {
+
+            if(!snapshot.exists){
+
+                transaction.set(
+                    defaultRefs[index],
+                    {
+                        name:DEFAULT_COLLECTIONS[index].name,
+                        createdAt:firestoreTimestamp(),
+                        system:false
+                    }
+                );
+            }
+
+        });
+
+        transaction.set(
+
+            userRef,
+
+            {
+                foodCollectionsInitialized:true
+            },
+
+            {
+                merge:true
+            }
+
+        );
+
+    }).catch(handleFirestoreError);
+}
+
+/* =========================================================
+   BOOKMARK KEYS
+========================================================= */
+
+function legacyBookmarkKey(food){
+
+    const raw = [
+
+        food.name || "food",
+
+        food.lat || "",
+
+        food.lng || ""
+
+    ].join("|");
+
+    const bytes = new TextEncoder()
+        .encode(raw);
+
+    let binary = "";
+
+    bytes.forEach(byte => {
+
+        binary += String.fromCharCode(byte);
+
+    });
+
+    return btoa(binary)
+        .replace(/\+/g,"-")
+        .replace(/\//g,"_")
+        .replace(/=+$/g,"");
+}
+
+function bookmarkKey(food){
+
+    const foodID = String(
+        food.FoodID || ""
+    ).trim().toUpperCase();
+
+    const safeID = foodID
+        .replace(/[.#$\[\]\/]/g,"-")
+        .replace(/[^A-Z0-9_-]+/g,"-")
+        .replace(/^-+|-+$/g,"");
+
+    return safeID
+        ? "foodid-" + safeID
+        : legacyBookmarkKey(food);
+}
+
+function bookmarkKeys(food){
+
+    return [
+        ...new Set([
+            bookmarkKey(food),
+            legacyBookmarkKey(food)
+        ])
+    ];
+}
+
+function savedBookmarkKey(food){
+
+    if(food._savedBookmarkKey){
+
+        return food._savedBookmarkKey;
+    }
+
+    const direct = bookmarkKeys(food).find(key =>
+        Object.prototype.hasOwnProperty.call(
+            savedFood,
+            key
+        )
+    );
+
+    if(direct){
+        return direct;
+    }
+
+    const match = Object.entries(savedFood)
+        .find(([key,record]) =>
+
+            normalize(record.name) ===
+            normalize(food.name) &&
+
+            Math.abs(Number(record.lat)-food.lat) < .000001 &&
+
+            Math.abs(Number(record.lng)-food.lng) < .000001
+
+        );
+
+    return match ? match[0] : bookmarkKey(food);
+}
+
+function savedBookmarkRecord(food){
+
+    return savedFood[
+        savedBookmarkKey(food)
+    ] || null;
+}
+
+function isCurrentBookmarked(){
+
+    return !!(
+        current &&
+        savedBookmarkRecord(current)
+    );
+}
+
+async function toggleBookmark(){
+
+    if(!current){
+        return;
+    }
+
+    if(!signedInUser){
+
+        const success =
+            await signInWithGoogle();
+
+        if(!success){
+            return;
+        }
+
+        showFoodToast(
+            "Signed in. Tap Save again.",
+            "\u2665"
+        );
+
+        return;
+    }
+
+    if(!authReady){
+
+        showFoodToast(
+            "Your collections are still loading.",
+            "!"
+        );
+
+        return;
+    }
+
+    openCollectionModal();
+}
+
+/* =========================================================
+   COLLECTIONS
+========================================================= */
+
+function getCollectionName(id){
+
+    if(id === "all"){
+        return "All saved food";
+    }
+
+    return foodCollections[id]?.name ||
+        DEFAULT_COLLECTIONS.find(
+            folder => folder.id === id
+        )?.name ||
+        "Collection";
+}
+
+function bookmarkBelongsToCollection(bookmark,id){
+
+    if(id === "all"){
+        return true;
+    }
+
+    return bookmark.collections?.[id] === true;
+}
+
+function collectionFoodCount(id){
+
+    return Object.values(savedFood)
+        .filter(bookmark =>
+            bookmarkBelongsToCollection(bookmark,id)
+        ).length;
+}
+
+function sortedCollections(){
+
+    return Object.entries(foodCollections)
+        .sort((a,b) => {
+
+            const indexA = DEFAULT_COLLECTIONS
+                .findIndex(folder => folder.id === a[0]);
+
+            const indexB = DEFAULT_COLLECTIONS
+                .findIndex(folder => folder.id === b[0]);
+
+            if(indexA !== -1 || indexB !== -1){
+
+                if(indexA === -1){
+                    return 1;
+                }
+
+                if(indexB === -1){
+                    return -1;
+                }
+
+                return indexA-indexB;
+            }
+
+            return String(a[1].name || "")
+                .localeCompare(
+                    String(b[1].name || "")
+                );
+
+        });
+}
+
+function renderCollectionBar(){
+
+    const bar = $("collectionBar");
+
+    bar.replaceChildren();
+
+    if(!signedInUser){
+        return;
+    }
+
+    if(
+        activeCollectionId !== "all" &&
+        !foodCollections[activeCollectionId]
+    ){
+
+        activeCollectionId = "all";
+    }
+
+    const folders = [
+
+        ["all",{name:"All saved"}],
+
+        ...sortedCollections().filter(
+            ([id,folder]) =>
+                normalize(folder.name)
+                    .includes(collectionSearchTerm)
+        )
+
+    ];
+
+    folders.forEach(([id,folder]) => {
+
+        const button =
+            document.createElement("button");
+
+        button.className =
+
+            "collectionChip" +
+
+            (
+                activeCollectionId === id
+                    ? " active"
+                    : ""
+            );
+
+        button.textContent =
+
+            (id === "all" ? "\uD83D\uDDC2 " : "\uD83D\uDCC1 ") +
+
+            folder.name +
+
+            ` (${collectionFoodCount(id)})`;
+
+        button.onclick = () => {
+
+            selectCollection(id);
+
+        };
+
+        bar.appendChild(button);
+
+    });
+
+    const create =
+        document.createElement("button");
+
+    create.className = "newCollectionBtn";
+
+    create.textContent = "\uFF0B New collection";
+
+    create.onclick = () => {
+
+        openCollectionNameDialog();
+
+    };
+
+    const manage =
+        document.createElement("button");
+
+    manage.className = "collectionChip";
+
+    manage.textContent = "\u2699 Manage";
+
+    manage.onclick = openCollectionManager;
+
+    bar.append(create,manage);
+}
+
+function selectCollection(id){
+
+    activeCollectionId = id;
+
+    renderCollectionBar();
+
+    renderSavedList();
+
+    if(bookmarksMode){
+
+        renderBookmarkedMarkers(true);
+    }
+}
+
+async function createCollection(name){
+
+    name = String(name || "")
+        .trim()
+        .replace(/\s+/g," ")
+        .slice(0,40);
+
+    if(!signedInUser || !collectionsRef || !name){
+        return null;
+    }
+
+    if(
+        Object.values(foodCollections).some(folder =>
+            normalize(folder.name) === normalize(name)
+        )
+    ){
+
+        showFoodToast(
+            "Collection name already exists",
+            "!"
+        );
+
+        return null;
+    }
+
+    const ref = collectionsRef.doc();
+
+    await ref.set({
+
+        name,
+
+        createdAt:firestoreTimestamp()
+
+    });
+
+    foodCollections[ref.id] = {name};
+
+    renderCollectionBar();
+
+    return ref.id;
+}
+
+/* =========================================================
+   COLLECTION SAVE DIALOG
+========================================================= */
+
+function openCollectionModal(){
+
+    if(!current){
+        return;
+    }
+
+    $("collectionModalFood").textContent =
+        current.name;
+
+    $("newCollectionName").value = "";
+
+    const record = savedBookmarkRecord(current);
+
+    const memberships = record?.collections;
+
+    pendingCollectionSelections = new Set(
+
+        memberships
+
+            ? Object.keys(memberships)
+                .filter(id =>
+                    memberships[id] === true &&
+                    foodCollections[id]
+                )
+
+            : foodCollections[DEFAULT_COLLECTION_ID]
+
+                ? [DEFAULT_COLLECTION_ID]
+
+                : []
+
+    );
+
+    renderCollectionChoices();
+
+    $("saveCollectionModal")
+        .classList.add("open");
+}
+
+function closeCollectionModal(){
+
+    $("saveCollectionModal")
+        .classList.remove("open");
+
+    pendingCollectionSelections = new Set();
+}
+
+function renderCollectionChoices(){
+
+    const area = $("collectionChoices");
+
+    area.replaceChildren();
+
+    sortedCollections().forEach(([id,folder]) => {
+
+        const label =
+            document.createElement("label");
+
+        label.className = "collectionChoice";
+
+        const checkbox =
+            document.createElement("input");
+
+        checkbox.type = "checkbox";
+
+        checkbox.checked =
+            pendingCollectionSelections.has(id);
+
+        checkbox.onchange = () => {
+
+            if(checkbox.checked){
+
+                pendingCollectionSelections.add(id);
+
+            }else{
+
+                pendingCollectionSelections.delete(id);
+            }
+
+        };
+
+        const name =
+            document.createElement("span");
+
+        name.textContent = "\uD83D\uDCC1 " + folder.name;
+
+        label.append(checkbox,name);
+
+        area.appendChild(label);
+
+    });
+}
+
+async function createCollectionFromModal(){
+
+    try{
+
+        const id = await createCollection(
+            value("newCollectionName")
+        );
+
+        if(id){
+
+            $("newCollectionName").value = "";
+
+            pendingCollectionSelections.add(id);
+
+            renderCollectionChoices();
+
+            showFoodToast("Collection created","\uD83D\uDCC1");
+        }
+
+    }catch(error){
+
+        handleFirestoreError(error);
+    }
+}
+
+async function saveCurrentToCollections(){
+
+    if(
+        !signedInUser ||
+        !savedFoodRef ||
+        !current
+    ){
+        return;
+    }
+
+    const food = current;
+
+    const selected = [
+        ...pendingCollectionSelections
+    ].filter(id => foodCollections[id]);
+
+    if(!selected.length){
+
+        showFoodToast(
+            "Choose at least one collection",
+            "!"
+        );
+
+        return;
+    }
+
+    const key = bookmarkKey(food);
+
+    const existingKey = savedBookmarkKey(food);
+
+    const existing = savedFood[existingKey];
+
+    const memberships = {};
+
+    selected.forEach(id => {
+
+        memberships[id] = true;
+
+    });
+
+    const bookmark = {
+
+        key,
+
+        foodID:String(food.FoodID || ""),
+
+        name:food.name || "Unnamed food",
+
+        lat:Number(food.lat),
+
+        lng:Number(food.lng),
+
+        rating:Number(food.rating) || null,
+
+        price:Number(food.price) || null,
+
+        address:cleanFoodText(food.address),
+
+        dishName:getFoodDishName(food),
+
+        description:getFoodDescription(food),
+
+        cuisine:cleanFoodText(food.cuisine),
+
+        foodType:cleanFoodText(food.foodType),
+
+        diningSpot:cleanFoodText(food.diningSpot),
+
+        img:getFoodImages(food)[0] || "",
+
+        collections:memberships,
+
+        savedAt:
+            existing?.savedAt ||
+            firestoreTimestamp()
+
+    };
+
+    try{
+
+        const batch = foodDb.batch();
+
+        batch.set(
+            savedFoodRef.doc(key),
+            bookmark
+        );
+
+        if(existing && existingKey !== key){
+
+            batch.delete(
+                savedFoodRef.doc(existingKey)
+            );
+        }
+
+        await batch.commit();
+
+        closeCollectionModal();
+
+        showFoodToast(
+            `Saved to ${selected.length} collection(s)`,
+            "\u2665"
+        );
+
+    }catch(error){
+
+        handleFirestoreError(error);
+    }
+}
+
+/* =========================================================
+   MANAGE COLLECTIONS
+========================================================= */
+
+function openCollectionManager(){
+
+    renderCollectionManager();
+
+    $("collectionManagerModal")
+        .classList.add("open");
+}
+
+function closeCollectionManager(){
+
+    $("collectionManagerModal")
+        .classList.remove("open");
+}
+
+function renderCollectionManager(){
+
+    const list = $("collectionManagerList");
+
+    list.replaceChildren();
+
+    sortedCollections().forEach(([id,folder]) => {
+
+        const row =
+            document.createElement("div");
+
+        row.className = "managerRow";
+
+        const name =
+            document.createElement("span");
+
+        name.textContent = folder.name;
+
+        const rename =
+            document.createElement("button");
+
+        rename.textContent = "Rename";
+
+        rename.onclick = () => {
+
+            openCollectionNameDialog(id);
+
+        };
+
+        const remove =
+            document.createElement("button");
+
+        remove.className = "deleteBtn";
+
+        remove.textContent = "Delete";
+
+        remove.onclick = () => {
+
+            deleteCollection(id);
+
+        };
+
+        row.append(name,rename,remove);
+
+        list.appendChild(row);
+
+    });
+}
+
+function openCollectionNameDialog(id){
+
+    editingCollectionId = id || null;
+
+    $("collectionNameTitle").textContent =
+        editingCollectionId
+            ? "Rename collection"
+            : "Create collection";
+
+    $("collectionNameInput").value =
+        editingCollectionId
+            ? getCollectionName(editingCollectionId)
+            : "";
+
+    $("collectionNameModal")
+        .classList.add("open");
+
+    setTimeout(() => {
+
+        $("collectionNameInput").focus();
+
+        $("collectionNameInput").select();
+
+    },50);
+}
+
+function closeCollectionNameDialog(){
+
+    $("collectionNameModal")
+        .classList.remove("open");
+
+    editingCollectionId = null;
+}
+
+async function saveCollectionNameDialog(){
+
+    const name = value("collectionNameInput")
+        .trim()
+        .replace(/\s+/g," ")
+        .slice(0,40);
+
+    if(!name || !signedInUser){
+        return;
+    }
+
+    if(
+        Object.entries(foodCollections)
+            .some(([id,folder]) =>
+
+                id !== editingCollectionId &&
+
+                normalize(folder.name) === normalize(name)
+
+            )
+    ){
+
+        showFoodToast(
+            "Collection name already exists",
+            "!"
+        );
+
+        return;
+    }
+
+    try{
+
+        if(editingCollectionId){
+
+            await collectionsRef
+                .doc(editingCollectionId)
+                .update({name});
+
+        }else{
+
+            const id = await createCollection(name);
+
+            if(!id){
+                return;
+            }
+        }
+
+        closeCollectionNameDialog();
+
+        showFoodToast("Collection saved");
+
+    }catch(error){
+
+        handleFirestoreError(error);
+    }
+}
+
+async function deleteCollection(id){
+
+    if(!signedInUser || !id){
+        return;
+    }
+
+    if(!confirm(
+        `Delete "${getCollectionName(id)}"? ` +
+        "Saved food will remain in All saved food."
+    )){
+        return;
+    }
+
+    try{
+
+        const operations = [];
+
+        Object.entries(savedFood)
+            .forEach(([key,bookmark]) => {
+
+                if(bookmark.collections?.[id]){
+
+                    const remaining = {
+                        ...bookmark.collections
+                    };
+
+                    delete remaining[id];
+
+                    operations.push({
+
+                        ref:savedFoodRef.doc(key),
+
+                        data:{
+                            collections:remaining
+                        }
+
+                    });
+                }
+
+            });
+
+        for(
+            let start=0;
+            start<operations.length;
+            start+=450
+        ){
+
+            const batch = foodDb.batch();
+
+            operations
+                .slice(start,start+450)
+                .forEach(operation => {
+
+                    batch.update(
+                        operation.ref,
+                        operation.data
+                    );
+
+                });
+
+            await batch.commit();
+        }
+
+        await collectionsRef.doc(id).delete();
+
+        if(activeCollectionId === id){
+
+            activeCollectionId = "all";
+        }
+
+        showFoodToast("Collection deleted");
+
+    }catch(error){
+
+        handleFirestoreError(error);
+    }
+}
+
+/* =========================================================
+   SAVED FOOD DATA
+========================================================= */
+
+function getSavedDataItems(){
+
+    return Object.entries(savedFood)
+
+        .filter(([key,bookmark]) =>
+
+            bookmarkBelongsToCollection(
+                bookmark,
+                activeCollectionId
+            )
+
+        )
+
+        .map(([key,bookmark]) => {
+
+            const foodID = normalize(
+                bookmark.foodID
+            );
+
+            const source = data.find(food =>
+
+                bookmarkKeys(food).includes(key) ||
+
+                (
+                    foodID &&
+                    normalize(food.FoodID) === foodID
+                ) ||
+
+                (
+                    normalize(food.name) ===
+                    normalize(bookmark.name) &&
+
+                    Math.abs(food.lat-Number(bookmark.lat)) < .000001 &&
+
+                    Math.abs(food.lng-Number(bookmark.lng)) < .000001
+                )
+
+            );
+
+            const food = source
+
+                ? {...source}
+
+                : {
+
+                    FoodID:bookmark.foodID || "",
+
+                    name:bookmark.name || "Unnamed food",
+
+                    lat:Number(bookmark.lat),
+
+                    lng:Number(bookmark.lng),
+
+                    rating:bookmark.rating,
+
+                    price:bookmark.price,
+
+                    address:bookmark.address,
+
+                    description:bookmark.description,
+
+                    dish:bookmark.dishName,
+
+                    cuisine:bookmark.cuisine,
+
+                    foodType:bookmark.foodType,
+
+                    diningSpot:bookmark.diningSpot,
+
+                    imgs:bookmark.img
+                        ? [bookmark.img]
+                        : []
+
+                };
+
+            food._savedBookmarkKey = key;
+
+            return food;
+
+        });
+}
+
+/* =========================================================
+   SAVED FOOD LIST
+========================================================= */
+
+function renderSavedList(){
+
+    const grid = $("savedGrid");
+
+    const foods = getSavedDataItems();
+
+    const total = Object.keys(savedFood).length;
+
+    $("savedListCount").textContent = total;
+
+    $("savedMapCount").textContent = total;
+
+    $("savedCollectionSummary").textContent =
+
+        `${foods.length} place(s) in ` +
+
+        getCollectionName(activeCollectionId);
+
+    grid.replaceChildren();
+
+    if(!signedInUser){
+
+        grid.innerHTML = `
+
+            <div class="emptySaved">
+
+                \uD83D\uDD10 Sign in with Google to view
+                your saved food.
+
+                <br><br>
+
+                <button class="primaryBtn"
+                        onclick="signInWithGoogle()">
+                    Sign in
+                </button>
+
+            </div>
+
+        `;
+
+        return;
+    }
+
+    if(!authReady){
+
+        grid.innerHTML = `
+
+            <div class="emptySaved">
+                Loading your food collections...
+            </div>
+
+        `;
+
+        return;
+    }
+
+    if(!foods.length){
+
+        grid.innerHTML = `
+
+            <div class="emptySaved">
+
+                \uD83C\uDF5C No saved food in this collection.
+
+                <br><br>
+
+                Open a food stall on the map and
+                choose Save to a collection.
+
+            </div>
+
+        `;
+
+        return;
+    }
+
+    foods.forEach(food => {
+
+        const key = food._savedBookmarkKey;
+
+        const image = getFoodImages(food)[0];
+
+        const card =
+            document.createElement("article");
+
+        card.className = "savedCard";
+
+        card.tabIndex = 0;
+
+        card.setAttribute("role","button");
+
+        card.innerHTML = `
+
+            <div class="savedCardImage">
+
+                ${image
+
+                    ? `<img src="${escapeHtml(image)}"
+                            alt="${escapeHtml(food.name)}"
+                            loading="lazy" />`
+
+                    : "\uD83C\uDF5C"
+
+                }
+
+                <button class="savedCardRemove"
+                        title="Remove bookmark">
+                    \u2665
+                </button>
+
+            </div>
+
+            <div class="savedCardBody">
+
+                <div class="savedStallName">
+                    ${escapeHtml(food.name)}
+                </div>
+
+                <div class="savedAddress">
+
+                    \uD83D\uDCCD ${escapeHtml(
+                        food.address ||
+                        "Address not available"
+                    )}
+
+                </div>
+
+                <div class="savedDishName">
+
+                    \uD83C\uDF5C ${escapeHtml(getFoodDishName(food))}
+
+                </div>
+
+                <div class="savedDescription">
+
+                    ${escapeHtml(getFoodDescription(food))}
+
+                </div>
+
+                <div class="savedMeta">
+
+                    \u2B50 ${escapeHtml(food.rating || "-")}
+
+                    \u00B7
+
+                    ${Number(food.price) > 0
+                        ? "$".repeat(
+                            Math.min(3,Math.floor(Number(food.price)))
+                          )
+                        : "-"}
+
+                </div>
+
+            </div>
+
+        `;
+
+        card.onclick = () => {
+
+            openSavedFood(key);
+
+        };
+
+        card.onkeydown = event => {
+
+            if(
+                event.target === card &&
+                (event.key === "Enter" || event.key === " ")
+            ){
+
+                event.preventDefault();
+
+                openSavedFood(key);
+            }
+
+        };
+
+        card.querySelector(".savedCardRemove")
+            .onclick = event => {
+
+                event.stopPropagation();
+
+                removeSavedBookmark(key);
+
+            };
+
+        grid.appendChild(card);
+
+    });
+}
+
+async function removeSavedBookmark(key){
+
+    if(!savedFoodRef || !key){
+        return;
+    }
+
+    try{
+
+        await savedFoodRef.doc(key).delete();
+
+        showFoodToast(
+            "Removed from saved food",
+            "\u2661"
+        );
+
+    }catch(error){
+
+        handleFirestoreError(error);
+    }
+}
+
+/* =========================================================
+   SAVED FOOD MAP
+========================================================= */
+
+function renderBookmarkedMarkers(fit){
+
+    if(!map || !cluster){
+        return;
+    }
+
+    const foods = getSavedDataItems()
+        .filter(validCoordinates);
+
+    const markers = foods.map(food => {
+
+        const marker = L.marker(
+
+            [Number(food.lat),Number(food.lng)],
+
+            {
+                title:food.name,
+                bubblingMouseEvents:false
+            }
+
+        );
+
+        marker.on("click",() => {
+
+            openPreview(food);
+
+        });
+
+        return marker;
+
+    });
+
+    cluster.clearLayers();
+
+    cluster.addLayers(markers);
+
+    if(markerCounter){
+
+        markerCounter.textContent =
+
+            `\u2665 ${getCollectionName(activeCollectionId)} ` +
+
+            `(${markers.length})`;
+    }
+
+    if(fit && markers.length){
+
+        fitFoodMarkers();
+    }
+}
+
+function openSavedFood(key){
+
+    const food = getSavedDataItems()
+        .find(item =>
+            item._savedBookmarkKey === key
+        );
+
+    if(!food || !validCoordinates(food)){
+
+        showFoodToast(
+            "Saved food has no valid location.",
+            "!"
+        );
+
+        return;
+    }
+
+    showBookmarksMap(false);
+
+    refreshMapSize();
+
+    map.setView(
+        [Number(food.lat),Number(food.lng)],
+        16
+    );
+
+    openPreview(food);
+}
+
+/* =========================================================
+   VIEW NAVIGATION
+========================================================= */
+
+function setActiveBookmarkNav(view){
+
+    const buttons = {
+
+        all:"navAllFoodBtn",
+
+        list:"navSavedListBtn",
+
+        map:"navSavedMapBtn"
+
+    };
+
+    Object.entries(buttons)
+        .forEach(([key,id]) => {
+
+            $(id).classList.toggle(
+                "active",
+                key === view
+            );
+
+        });
+}
+
+function showAllFood(){
+
+    currentView = "all";
+
+    bookmarksMode = false;
+
+    $("bookmarkListView").style.display = "none";
+
+    $("mapWrap").style.display = "block";
+
+    $("filterBox").hidden = false;
+
+    setActiveBookmarkNav("all");
+
+    setMobileNavActive("mobileMapBtn");
+
+    render();
+
+    refreshMapSize();
+}
+
+function showBookmarksList(){
+
+    currentView = "list";
+
+    bookmarksMode = false;
+
+    closePreview();
+
+    closeMobileFilters();
+
+    $("filterBox").hidden = true;
+
+    $("mapWrap").style.display = "none";
+
+    $("bookmarkListView").style.display = "block";
+
+    setActiveBookmarkNav("list");
+
+    setMobileNavActive("mobileSavedBtn");
+
+    renderCollectionBar();
+
+    renderSavedList();
+}
+
+function showBookmarksMap(fit=true){
+
+    if(!signedInUser){
+
+        signInWithGoogle();
+
+        return;
+    }
+
+    if(!map || !cluster){
+
+        showFoodToast("The map is not ready.","!");
+
+        return;
+    }
+
+    currentView = "map";
+
+    bookmarksMode = true;
+
+    closePreview();
+
+    $("filterBox").hidden = true;
+
+    $("bookmarkListView").style.display = "none";
+
+    $("mapWrap").style.display = "block";
+
+    setActiveBookmarkNav("map");
+
+    setMobileNavActive("mobileSavedBtn");
+
+    refreshMapSize();
+
+    renderBookmarkedMarkers(false);
+
+    if(fit){
+
+        requestAnimationFrame(() => {
+
+            map.invalidateSize();
+
+            fitFoodMarkers();
+
+        });
+    }
+}
+
+/* =========================================================
+   MOBILE NAVIGATION
+========================================================= */
+
+function setMobileNavActive(id){
+
+    app().querySelectorAll(".mobileNav button")
+        .forEach(button => {
+
+            button.classList.toggle(
+                "active",
+                button.id === id
+            );
+
+        });
+}
+
+function openMobileFilters(){
+
+    showAllFood();
+
+    closePreview();
+
+    app().classList.add("mobileFiltersOpen");
+
+    setMobileNavActive("mobileSearchBtn");
+
+    document.body.style.overflow = "hidden";
+}
+
+function closeMobileFilters(){
+
+    app().classList.remove("mobileFiltersOpen");
+
+    document.body.style.overflow =
+
+        app().classList.contains("mapFullscreen")
+            ? "hidden"
+            : "";
+
+    setMobileNavActive(
+
+        currentView === "all"
+
+            ? "mobileMapBtn"
+
+            : "mobileSavedBtn"
+
+    );
+
+    refreshMapSize();
+}
+
+function mobileShowMap(){
+
+    closeMobileFilters();
+
+    closePreview();
+
+    showAllFood();
+}
+
+function mobileUseLocation(){
+
+    closeMobileFilters();
+
+    useLocation();
+}
+
+function mobileShowSaved(){
+
+    closeMobileFilters();
+
+    showBookmarksList();
+}
+
+/* =========================================================
+   EVENT HANDLERS
+========================================================= */
+
+function bindEvents(){
+
+    $("search").addEventListener("input",() => {
+
+        clearTimeout(searchTimer);
+
+        searchTimer = setTimeout(render,180);
+
+    });
+
+    [
+        "country",
+        "cuisine",
+        "diet",
+        "foodType",
+        "diningSpot",
+        "wait",
+        "priceFilter",
+        "openDay",
+        "openTime"
+    ].forEach(id => {
+
+        $(id).addEventListener(
+            "change",
+            render
+        );
+
+    });
+
+    $("availability")
+        .addEventListener("change",() => {
+
+            const openAt =
+                value("availability") === "OpenAt";
+
+            $("openDay").hidden = !openAt;
+
+            $("openTime").hidden = !openAt;
+
+            if(openAt && !value("openTime")){
+
+                const clock = foodClockNow();
+
+                $("openDay").value = clock.day;
+
+                $("openTime").value = clock.time;
+            }
+
+            render();
+
+        });
+
+    $("radius")
+        .addEventListener("change",() => {
+
+            updateCircle();
+
+            render();
+
+        });
+
+    app().querySelectorAll(".tagFilter")
+        .forEach(input => {
+
+            input.addEventListener(
+                "change",
+                render
+            );
+
+        });
+
+    $("dishButton")
+        .addEventListener("click",() => {
+
+            $("dishFilter")
+                .classList.toggle("open");
+
+        });
+
+    $("dishSearch")
+        .addEventListener("input",() => {
+
+            const query = normalize(
+                value("dishSearch")
+            );
+
+            app().querySelectorAll(".dishOption")
+                .forEach(option => {
+
+                    option.style.display =
+
+                        normalize(option.textContent)
+                            .includes(query)
+
+                            ? "flex"
+
+                            : "none";
+
+                });
+
+        });
+
+    $("addressSearch")
+        .addEventListener("keydown",event => {
+
+            if(event.key === "Enter"){
+
+                event.preventDefault();
+
+                searchAddress();
+            }
+
+        });
+
+    $("accountAccessButton")
+        .addEventListener(
+            "click",
+            handleAccountHeart
+        );
+
+    $("accountAccessButton")
+        .addEventListener("keydown",event => {
+
+            if(event.key === "Enter" || event.key === " "){
+
+                event.preventDefault();
+
+                handleAccountHeart();
+            }
+
+        });
+
+    $("collectionSearchInput")
+        .addEventListener("input",() => {
+
+            collectionSearchTerm = normalize(
+                value("collectionSearchInput")
+            );
+
+            renderCollectionBar();
+
+        });
+
+    $("newCollectionName")
+        .addEventListener("keydown",event => {
+
+            if(event.key === "Enter"){
+
+                event.preventDefault();
+
+                createCollectionFromModal();
+            }
+
+        });
+
+    $("collectionNameInput")
+        .addEventListener("keydown",event => {
+
+            if(event.key === "Enter"){
+
+                event.preventDefault();
+
+                saveCollectionNameDialog();
+            }
+
+        });
+
+    document.addEventListener("click",event => {
+
+        if(!$("dishFilter").contains(event.target)){
+
+            $("dishFilter")
+                .classList.remove("open");
+        }
+
+        if(!$("ratingDropdown").contains(event.target)){
+
+            $("ratingDropdown")
+                .classList.remove("open");
+        }
+
+        if(
+            activeGpsMenu &&
+            !activeGpsMenu.contains(event.target)
+        ){
+
+            closeGpsMenu();
+        }
+
+        [
+            ["saveCollectionModal",closeCollectionModal],
+
+            ["collectionManagerModal",closeCollectionManager],
+
+            ["collectionNameModal",closeCollectionNameDialog]
+
+        ].forEach(([id,handler]) => {
+
+            if(event.target === $(id)){
+
+                handler();
+            }
+
+        });
+
+    });
+
+    document.addEventListener("keydown",event => {
+
+        if($("imageViewer").style.display === "flex"){
+
+            if(event.key === "ArrowLeft"){
+
+                viewerPhoto(-1);
+
+                return;
+            }
+
+            if(event.key === "ArrowRight"){
+
+                viewerPhoto(1);
+
+                return;
+            }
+        }
+
+        if(event.key !== "Escape"){
+            return;
+        }
+
+        if($("imageViewer").style.display === "flex"){
+
+            closeViewer();
+
+            return;
+        }
+
+        if($("collectionNameModal").classList.contains("open")){
+
+            closeCollectionNameDialog();
+
+            return;
+        }
+
+        if($("saveCollectionModal").classList.contains("open")){
+
+            closeCollectionModal();
+
+            return;
+        }
+
+        if($("collectionManagerModal").classList.contains("open")){
+
+            closeCollectionManager();
+
+            return;
+        }
+
+        if(app().classList.contains("mobileFiltersOpen")){
+
+            closeMobileFilters();
+
+            return;
+        }
+
+        if($("dishFilter").classList.contains("open")){
+
+            $("dishFilter").classList.remove("open");
+
+            return;
+        }
+
+        if($("ratingDropdown").classList.contains("open")){
+
+            $("ratingDropdown").classList.remove("open");
+
+            return;
+        }
+
+        if($("preview").style.display === "block"){
+
+            closePreview();
+
+            return;
+        }
+
+        if(app().classList.contains("mapFullscreen")){
+
+            toggleMapFullscreen();
+        }
+
+    });
+
+    window.addEventListener(
+        "resize",
+        refreshMapSize
+    );
+
+    if(typeof ResizeObserver !== "undefined"){
+
+        const observer = new ResizeObserver(() => {
+
+            if(map && $("map").offsetWidth > 0){
+
+                map.invalidateSize({
+                    pan:false
+                });
+            }
+
+        });
+
+        observer.observe($("map"));
+    }
+
+    setInterval(() => {
+
+        if(!dataLoaded){
+            return;
+        }
+
+        updateSpecialFilterCounts();
+
+        if(
+            value("availability") === "OpenNow" ||
+            value("availability") === "Closed"
+        ){
+
+            render();
+        }
+
+    },60000);
+}
+
+/* =========================================================
+   EXPOSE HTML BUTTON FUNCTIONS
+========================================================= */
+
+Object.assign(window,{
+
+    signInWithGoogle,
+    signOutUser,
+    showAllFood,
+    showBookmarksList,
+    showBookmarksMap,
+
+    openMobileFilters,
+    closeMobileFilters,
+    mobileShowMap,
+    mobileUseLocation,
+    mobileShowSaved,
+
+    resetFilters,
+    toggleRatingDropdown,
+    chooseFoodRating,
+
+    searchAddress,
+    useLocation,
+    clearLocation,
+
+    closePreview,
+    openViewer,
+    closeViewer,
+    viewerPhoto,
+    changePhoto,
+
+    showGpsMenu,
+    reportInaccuracy,
+
+    toggleBookmark,
+    closeCollectionModal,
+    createCollectionFromModal,
+    saveCurrentToCollections,
+
+    openCollectionManager,
+    closeCollectionManager,
+    openCollectionNameDialog,
+    closeCollectionNameDialog,
+    saveCollectionNameDialog,
+
+    removeSavedBookmark,
+    toggleMapFullscreen,
+
+    reloadFoodData:loadData
+
+});
+
+/* =========================================================
+   START APPLICATION
+========================================================= */
+
+function initializeApp(){
+
+    if(initialized){
+        return;
+    }
+
+    if(!app() || !$("map")){
+        return;
+    }
+
+    initialized = true;
+
+    console.log(
+        "Smart Food Map V2.0 initializing..."
+    );
+
+    try{
+
+        initializeMap();
+
+        bindEvents();
+
+        // Load the food map independently of Firebase.
+        loadData();
+
+        // Firebase errors will not prevent food markers loading.
+        initializeFirebase();
+
+    }catch(error){
+
+        showMapError(error.message);
+
+        console.error(
+            "Smart Food Map initialization failed:",
+            error
+        );
+    }
+}
+
+if(document.readyState === "loading"){
+
+    document.addEventListener(
+        "DOMContentLoaded",
+        initializeApp,
+        {
+            once:true
+        }
+    );
+
+}else{
+
+    initializeApp();
+}
+
+})();
+</script>
